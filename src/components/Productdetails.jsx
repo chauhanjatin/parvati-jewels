@@ -127,7 +127,11 @@ function Productdetails({ setInquiryState }) {
   // Assemble product information (excluding Product Name & Category)
   const isExcludedKey = (k) => {
     const lower = String(k).trim().toLowerCase();
-    return lower === "product name" || lower === "productname" || lower === "category";
+    return (
+      lower === "product name" ||
+      lower === "productname" ||
+      lower === "category"
+    );
   };
 
   const rawProdInfo = productDetails?.productInformation || {};
@@ -140,7 +144,7 @@ function Productdetails({ setInquiryState }) {
 
   const rawAccentStones = productDetails?.accentStones || {};
   const accentEntries = Object.entries(rawAccentStones).filter(
-    ([k]) => !isExcludedKey(k)
+    ([k]) => !isExcludedKey(k),
   );
 
   const productDisplayName =
@@ -278,7 +282,7 @@ function Productdetails({ setInquiryState }) {
             </h1>
             {(product.sku || product.slug) && (
               <p className="text-[13px] md:text-[14px] 2xl:text-[15px] text-gray-500 font-medium tracking-wider uppercase mb-4">
-                 {product.sku || product.slug?.toUpperCase()}
+                {product.sku || product.slug?.toUpperCase()}
               </p>
             )}
 
@@ -292,7 +296,8 @@ function Productdetails({ setInquiryState }) {
                   {selectedColor === "pt950"
                     ? "Platinum (pt950)"
                     : `${selectedKarat.toUpperCase()} ${
-                        METAL_OPTIONS.find((m) => m.id === selectedColor)?.name || "White Gold"
+                        METAL_OPTIONS.find((m) => m.id === selectedColor)
+                          ?.name || "White Gold"
                       }`}
                 </span>
               </div>
@@ -373,13 +378,14 @@ function Productdetails({ setInquiryState }) {
                       selectedColor === "pt950"
                         ? "Platinum (pt950)"
                         : `${selectedKarat.toUpperCase()} ${
-                            METAL_OPTIONS.find((m) => m.id === selectedColor)?.name || "White Gold"
+                            METAL_OPTIONS.find((m) => m.id === selectedColor)
+                              ?.name || "White Gold"
                           }`,
                   },
                 })
               }
               className="w-full bg-[#1A1A1A] text-white py-3.5 xl:py-4 text-[16px] 2xl:text-[20px] font-medium hover:bg-[#12798C] transition-colors 2xl:mb-8 xl:mb-6 mb-6 cursor-pointer tracking-wider uppercase mt-5"
-            >                        
+            >
               Inquiry
             </button>
 
@@ -395,11 +401,21 @@ function Productdetails({ setInquiryState }) {
                       </h4>
                       <div className="space-y-2 text-[14px] 2xl:text-[15px]">
                         {prodInfoEntries.map(([key, val]) => {
-                          const isTotalWeight = key.toLowerCase().includes("total weight");
+                          const isTotalWeight = key
+                            .toLowerCase()
+                            .includes("total weight");
                           return (
                             <div key={key} className="text-[#1A1A1A]">
-                              <span className="font-normal text-[#1A1A1A]">{key}:</span>{" "}
-                              <span className={isTotalWeight ? "font-bold text-[#1A1A1A]" : "text-[#333333]"}>
+                              <span className="font-normal text-[#1A1A1A]">
+                                {key}:
+                              </span>{" "}
+                              <span
+                                className={
+                                  isTotalWeight
+                                    ? "font-bold text-[#1A1A1A]"
+                                    : "text-[#333333]"
+                                }
+                              >
                                 {val}
                               </span>
                             </div>
@@ -417,11 +433,21 @@ function Productdetails({ setInquiryState }) {
                       </h4>
                       <div className="space-y-2 text-[14px] 2xl:text-[15px]">
                         {accentEntries.map(([key, val]) => {
-                          const isTotalWeight = key.toLowerCase().includes("total weight");
+                          const isTotalWeight = key
+                            .toLowerCase()
+                            .includes("total weight");
                           return (
                             <div key={key} className="text-[#1A1A1A]">
-                              <span className="font-normal text-[#1A1A1A]">{key}:</span>{" "}
-                              <span className={isTotalWeight ? "font-bold text-[#12798C]" : "text-[#333333]"}>
+                              <span className="font-normal text-[#1A1A1A]">
+                                {key}:
+                              </span>{" "}
+                              <span
+                                className={
+                                  isTotalWeight
+                                    ? "font-bold text-[#12798C]"
+                                    : "text-[#333333]"
+                                }
+                              >
                                 {val}
                               </span>
                             </div>
@@ -438,7 +464,6 @@ function Productdetails({ setInquiryState }) {
               Please note weights, gem colours and sizes are approximate and may
               vary slightly.
             </p>
-
           </ScrollReveal>
         </div>
       </div>

@@ -436,8 +436,7 @@ function Home({ setInquiryState }) {
                   </Link>
                 </ScrollReveal>
               </div>
-            </div>
-            
+            </div>                        
           </div>
         </div>
       </section>

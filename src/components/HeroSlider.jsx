@@ -5,7 +5,8 @@ const slides = [
   {
     id: 1,
     image: "/assets/dummy-data/hero-bg/hero-bg1.png",
-    title: "Make Every Moment Shine",
+    titleLine1: "MAKE EVERY",
+    titleLine2: "MOMENT SHINE",
     description:
       "Beautifully crafted rings designed to celebrate your unique style and unforgettable moments.",
     buttonText: "EXPLORE RINGS",
@@ -14,7 +15,8 @@ const slides = [
   {
     id: 2,
     image: "/assets/dummy-data/hero-bg/hero-bg2.png",
-    title: "A Spark of Something Special",
+    titleLine1: "A SPARK OF",
+    titleLine2: "SOMETHING SPECIAL",
     description:
       "Make every moment meaningful with beautifully designed pendants that speak from the heart.",
     buttonText: "SHOP PENDANTS",
@@ -23,7 +25,8 @@ const slides = [
   {
     id: 3,
     image: "/assets/dummy-data/hero-bg/hero-bg3.png",
-    title: "Grace That Shines Forever",
+    titleLine1: "GRACE THAT",
+    titleLine2: "SHINES FOREVER",
     description:
       "Elevate your elegance with exquisite necklaces that make every occasion unforgettable.",
     buttonText: "DISCOVER NECKLACES",
@@ -32,7 +35,8 @@ const slides = [
   {
     id: 4,
     image: "/assets/dummy-data/hero-bg/hero-bg4.png",
-    title: "Elegance in Every Detail",
+    titleLine1: "ELEGANCE IN",
+    titleLine2: "EVERY DETAIL",
     description:
       "Discover earrings that add a touch of sophistication and sparkle to every moment.",
     buttonText: "EXPLORE EARRINGS",
@@ -75,7 +79,8 @@ export default function HeroSlider() {
   };
 
   const handleTouchEnd = () => {
-    if (touchStartXRef.current === null || touchEndXRef.current === null) return;
+    if (touchStartXRef.current === null || touchEndXRef.current === null)
+      return;
     const distance = touchStartXRef.current - touchEndXRef.current;
     if (distance > 50) {
       nextSlide();
@@ -126,15 +131,20 @@ export default function HeroSlider() {
 
             {/* Content Container positioned on right side */}
             <div className="container mx-auto px-6 sm:px-10 lg:px-16 xl:px-20 h-full relative z-20 flex items-center justify-end">
-              <div className="w-full md:w-[50%] lg:w-[48%] xl:w-[44%] 2xl:w-[40%] flex flex-col items-center text-center text-white py-12 md:py-0">
+              <div className="w-full md:w-[54%] lg:w-[50%] xl:w-[48%] 2xl:w-[46%] flex flex-col items-center text-center text-white py-12 md:py-0">
                 {isActive && (
                   <>
-                    {/* Animated Heading */}
+                    {/* Animated Heading (Two Lines) */}
                     <h1
                       key={`title-${current}`}
-                      className="font-bellefair text-[30px] sm:text-[40px] md:text-[46px] lg:text-[54px] xl:text-[64px] 2xl:text-[72px] leading-[1.08] text-white uppercase tracking-wider mb-3 sm:mb-4 lg:mb-5 max-w-[480px] animate-hero-fade-in-up"
+                      className="font-bellefair text-[28px] sm:text-[36px] md:text-[42px] lg:text-[50px] xl:text-[60px] 2xl:text-[68px] leading-[1.12] text-white uppercase tracking-wider mb-3 sm:mb-4 lg:mb-5 max-w-[650px] animate-hero-fade-in-up"
                     >
-                      {slide.title}
+                      <span className="block whitespace-nowrap">
+                        {slide.titleLine1}
+                      </span>
+                      <span className="block whitespace-nowrap">
+                        {slide.titleLine2}
+                      </span>
                     </h1>
 
                     {/* Animated Subtitle */}
@@ -149,7 +159,7 @@ export default function HeroSlider() {
                     <Link
                       key={`btn-${current}`}
                       to={slide.link}
-                      className="inline-block bg-white text-[#0C758C] hover:bg-transparent hover:text-white border-2 border-white transition-all duration-300 font-medium text-[12px] sm:text-[13px] md:text-[14px] xl:text-[15px] tracking-[0.2em] uppercase px-8 sm:px-10 py-3 sm:py-3.5 shadow-lg cursor-pointer animate-hero-fade-in-up animation-delay-300"
+                      className="inline-block bg-white text-[#0C758C] hover:bg-transparent hover:text-white border-2 border-white transition-all duration-300 font-semibold text-[12px] sm:text-[13px] md:text-[14px] xl:text-[15px] tracking-[0.2em] uppercase px-8 sm:px-10 py-3 sm:py-3.5 shadow-lg cursor-pointer animate-hero-fade-in-up animation-delay-300 "
                     >
                       {slide.buttonText}
                     </Link>
