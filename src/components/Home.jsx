@@ -479,7 +479,6 @@ function Home({ setInquiryState }) {
         </div>
       </section>
 
-   
 
       {/* Most Popular */}
       <section className="xl:mt-24 lg:mt-16 md:mt-14 mt-10 w-full overflow-hidden">
