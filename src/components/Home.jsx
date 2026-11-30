@@ -4,7 +4,7 @@ import CTA from "./CTA";
 import ScrollReveal from "./ScrollReveal";
 import { fetchJson } from "../lib/api";
 import { productImageUrl } from "../lib/productImage";
-import heroImg from "../assets/hero-img.png";
+import HeroSlider from "./HeroSlider";
 import classyEarrings from "../assets/classy-earrings.png";
 import stuningRings from "../assets/stunning-rings.png";
 import elegantNecklace from "../assets/elegant-necklace.png";
@@ -170,49 +170,8 @@ function Home({ setInquiryState }) {
 
   return (
     <div className="w-full flex flex-col lg:pb-16 pb-8 3xl:pb-8">
-      {/* Hero */}
-      <section className="relative 3xl:h-[745px] 2xl:h-[794px] xl:h-[675px] lg:h-[498px] h-[365px] flex items-center overflow-hidden bg-[#227b8e]">
-        <div className="absolute left-0 top-0 z-0 h-full w-[40%] bg-[#AAD1D8] blur-[100px]"></div>
-        <ScrollReveal
-          animation="fade-right"
-          duration={1000}
-          className="absolute z-0 w-[432px] lg:w-[590px] xl:w-[800px] 2xl:w-[941px] 3xl:w-[59%]"
-        >
-          <img src={heroImg} alt="heroImg" />
-        </ScrollReveal>
-        <div className="absolute inset-0 bg-black/40 md:hidden z-[5]"></div>
-        <div className="container mx-auto px-6 relative z-10">
-          <div className="justify-end px-6 flex">
-            <ScrollReveal
-              animation="fade-left"
-              duration={900}
-              delay={200}
-              className="w-full md:w-1/2 flex flex-col items-center text-white mt-12 md:mt-0 relative z-10"
-            >
-              <p className="xl:text-[28px] lg:text-[25px] md:text-[20px] text-[18px] lg:mb-7 mb-5 uppercase">
-                New Arrivals
-              </p>
-              <h1 className="font-bellefair text-[40px] md:text-[50px] lg:text-[56px] xl:text-[64px] 2xl:text-[92px] leading-[100%] lg:mb-7 mb-5 text-center">
-                TIMELESS
-                <br />
-                BRILLIANCE
-              </h1>
-              <p className="text-[11px] md:text-[13px] lg:text-[18px] xl:text-[20px] lg:mb-8 mb-6 font-light text-center">
-                Life is made up of many gorgeous moments—big and small.
-                Celebrate a life well lived in the most radiant way.
-              </p>
-              <button
-                onClick={() =>
-                  setInquiryState({ isOpen: true, type: "general" })
-                }
-                className="bg-white text-[#0C758C] xl:px-8 px-6 xl:py-3 py-2 text-[14px] lg:text-[16px] font-medium hover:bg-transparent hover:text-white hover:border hover:border-white transition-colors border border-transparent cursor-pointer"
-              >
-                Inquiry
-              </button>
-            </ScrollReveal>
-          </div>
-        </div>
-      </section>
+      {/* Hero Slider */}
+      <HeroSlider />
 
       {/* Our Beyond Ordinary Section (3 cards per line, 2 lines = 6 cards) */}
       <section className="w-full lg:pt-20 md:pt-16 pt-12 lg:pb-16 md:pb-12 pb-8 bg-white">
@@ -223,18 +182,17 @@ function Home({ setInquiryState }) {
               OUR BEYOND ORDINARY
             </h2>
           </ScrollReveal>
+
           <ScrollReveal animation="fade-up" delay={100}>
             <p className="text-[#1A1A1A] text-[12px] md:text-[15px] xl:text-[20px] xl:mb-14 mb-12">
-            A Shape for Every Love Story
+              A Shape for Every Love Story
             </p>
           </ScrollReveal>
 
           {/* 6 Cards Grid: 3 cards per line, 2 lines */}
           <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
             {artDecoProducts.slice(0, 6).map((item, index) => {
-              const imgUrl = productImageUrl(
-                item.primaryImage || item.image,
-              );
+              const imgUrl = productImageUrl(item.primaryImage || item.image);
               const displayName =
                 item.productDetails?.productInformation?.["Product Name"] ||
                 item.name ||
@@ -247,7 +205,6 @@ function Home({ setInquiryState }) {
                   delay={(index % 3) * 120}
                   className="flex flex-col"
                 >
-                  
                   <Link
                     to={`/products/${item.slug}`}
                     state={{ category: "rings" }}
@@ -284,7 +241,11 @@ function Home({ setInquiryState }) {
           </div>
 
           {/* Bottom View All Button */}
-          <ScrollReveal animation="fade-up" delay={200} className="mt-10 sm:mt-12 lg:mt-14 text-center">
+          <ScrollReveal
+            animation="fade-up"
+            delay={200}
+            className="mt-10 sm:mt-12 lg:mt-14 text-center"
+          >
             <Link
               to="/category/rings?subCategory=art-deco"
               className="inline-block border border-black px-8 py-2.5 text-[13px] md:text-[14px] tracking-wider font-normal text-black hover:bg-[#0C758C] hover:border-[#0C758C] hover:text-white transition-all uppercase"
@@ -295,14 +256,15 @@ function Home({ setInquiryState }) {
         </div>
       </section>
 
-         {/* Explore Diamonds */}
-         <section className="bg-[#FFF8EF] lg:mt-24 mt-20 xl:py-[100px] lg:py-[50px] md:py-[40px] py-[20px]">
+      {/* Explore Diamonds */}
+      <section className="bg-[#FFF8EF] lg:mt-24 mt-20 xl:py-[100px] lg:py-[50px] md:py-[40px] py-[20px]">
         <div className="container mx-auto px-6 text-center">
           <ScrollReveal animation="fade-up">
             <h2 className="font-bellefair text-[#1A1A1A] text-[26px] md:text-[40px] xl:text-[48px] mb-2 uppercase">
               Explore Diamonds
             </h2>
           </ScrollReveal>
+
           <ScrollReveal animation="fade-up" delay={100}>
             <p className="text-[#1A1A1A] text-[12px] md:text-[15px] xl:text-[20px] xl:mb-14 mb-12">
               Shop Diamonds by Shape
@@ -357,7 +319,7 @@ function Home({ setInquiryState }) {
               <div className="flex flex-row 3xl:gap-[20px] 2xl:gap-[30px] gap-[20px]">
                 <ScrollReveal animation="zoom-in" delay={100}>
                   <Link to="/category/earrings">
-                    <div className="bg-[#d7edf4] rounded-lg relative overflow-hidden flex justify-end 3xl:w-[240px] xl:w-[235px] 2xl:w-[253px] group">
+                    <div className="bg-[#d7edf4]  relative overflow-hidden flex justify-end 3xl:w-[240px] xl:w-[235px] 2xl:w-[253px] group">
                       <img
                         src={classyEarrings}
                         alt=""
@@ -372,7 +334,7 @@ function Home({ setInquiryState }) {
 
                 <ScrollReveal animation="zoom-in" delay={200}>
                   <Link to="/category/rings">
-                    <div className="bg-[#d8dcde] rounded-lg relative overflow-hidden flex justify-end 3xl:w-[240px] xl:w-[235px] 2xl:w-[253px] group">
+                    <div className="bg-[#d8dcde]  relative overflow-hidden flex justify-end 3xl:w-[240px] xl:w-[235px] 2xl:w-[253px] group">
                       <img
                         src={stuningRings}
                         alt=""
@@ -388,7 +350,7 @@ function Home({ setInquiryState }) {
 
               <ScrollReveal animation="fade-up" delay={250}>
                 <Link to="/diamonds">
-                  <div className="bg-[#e0dbd6] rounded-lg relative overflow-hidden flex justify-end 3xl:w-[500px] xl:w-[490px] 2xl:w-[536px] group">
+                  <div className="bg-[#e0dbd6]  relative overflow-hidden flex justify-end 3xl:w-[500px] xl:w-[490px] 2xl:w-[536px] group">
                     <img
                       src={diamondsImg}
                       alt=""
@@ -404,7 +366,7 @@ function Home({ setInquiryState }) {
 
             <ScrollReveal animation="fade-up" delay={300}>
               <Link to="/category/necklace">
-                <div className="bg-[#eae7ee] rounded-lg relative overflow-hidden flex justify-end 3xl:w-[280px] xl:w-[250px] 2xl:w-[304px] h-full group">
+                <div className="bg-[#eae7ee]  relative overflow-hidden flex justify-end 3xl:w-[280px] xl:w-[250px] 2xl:w-[304px] h-full group">
                   <img
                     src={elegantNecklace}
                     alt=""
@@ -430,7 +392,7 @@ function Home({ setInquiryState }) {
             <div className="flex flex-col 3xl:gap-[20px] 2xl:gap-[30px] gap-[20px]">
               <ScrollReveal animation="fade-up" delay={350}>
                 <Link to="/category/bracelets">
-                  <div className="bg-[#e4dfdb] rounded-lg relative overflow-hidden flex justify-end 3xl:w-[503px] xl:w-[500px] 2xl:w-[540px] group">
+                  <div className="bg-[#e4dfdb]  relative overflow-hidden flex justify-end 3xl:w-[503px] xl:w-[500px] 2xl:w-[540px] group">
                     <img
                       src={gorgeousBracelets}
                       alt=""
@@ -446,7 +408,7 @@ function Home({ setInquiryState }) {
               <div className="flex flex-row 3xl:gap-[20px] 2xl:gap-[30px] gap-[20px]">
                 <ScrollReveal animation="zoom-in" delay={400}>
                   <Link to="/">
-                    <div className="bg-[#e5decc] rounded-lg relative overflow-hidden flex justify-end 3xl:w-[242px] xl:w-[240px] 2xl:w-[255px] group">
+                    <div className="bg-[#e5decc]  relative overflow-hidden flex justify-end 3xl:w-[242px] xl:w-[240px] 2xl:w-[255px] group">
                       <img
                         src={gifts}
                         alt=""
@@ -461,7 +423,7 @@ function Home({ setInquiryState }) {
 
                 <ScrollReveal animation="zoom-in" delay={500}>
                   <Link to="/category/pendant">
-                    <div className="bg-[#e6e6e6] rounded-lg relative overflow-hidden flex justify-end 3xl:w-[242px] xl:w-[240px] 2xl:w-[255px] group">
+                    <div className="bg-[#e6e6e6]  relative overflow-hidden flex justify-end 3xl:w-[242px] xl:w-[240px] 2xl:w-[255px] group">
                       <img
                         src={daintyPendants}
                         alt=""
@@ -475,10 +437,10 @@ function Home({ setInquiryState }) {
                 </ScrollReveal>
               </div>
             </div>
+            
           </div>
         </div>
       </section>
-
 
       {/* Most Popular */}
       <section className="xl:mt-24 lg:mt-16 md:mt-14 mt-10 w-full overflow-hidden">
@@ -488,6 +450,7 @@ function Home({ setInquiryState }) {
               Most Popular
             </h2>
           </ScrollReveal>
+
           <ScrollReveal animation="fade-up" delay={100}>
             <p className="text-[#1A1A1A] text-[12px] md:text-[15px] xl:text-[20px] xl:mb-14 mb-12">
               Selected specially for you
@@ -499,7 +462,6 @@ function Home({ setInquiryState }) {
             delay={200}
             className="flex flex-col lg:flex-row items-center justify-between w-full max-w-[1440px] gap-4 xl:gap-8 mx-auto relative"
           >
-           
             {/* Desktop Prev Button */}
             <button
               onClick={prevSlide}
@@ -619,7 +581,6 @@ function Home({ setInquiryState }) {
                 />
               </svg>
             </button>
-
           </ScrollReveal>
         </div>
       </section>

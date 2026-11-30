@@ -101,7 +101,7 @@ function Diamond() {
         <ScrollReveal
           animation="fade-left"
           duration={900}
-          delay={150}
+          delay={150} 
           className="absolute z-0 w-[336px] md:w-[404px] lg:w-[462px] xl:w-[580px] 2xl:w-[672px] 3xl:w-[42%] right-[2%] xl:right-[5%] 2xl:right-[12%] 3xl:right-[6%] opacity-40 md:opacity-100"
         >
           <img src={diamondHero} alt="diamondHero" />

@@ -72,3 +72,26 @@ body {
 .animate-shimmer-line {
   animation: shimmerLine 1.4s infinite cubic-bezier(0.4, 0, 0.2, 1);
 }
+
+@keyframes heroFadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-fade-in-up {
+  animation: heroFadeInUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animation-delay-150 {
+  animation-delay: 150ms;
+}
+
+.animation-delay-300 {
+  animation-delay: 300ms;
+}
