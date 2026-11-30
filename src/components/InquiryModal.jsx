@@ -457,7 +457,7 @@ const InquiryModal = ({ inquiryState, setInquiryState }) => {
 
                   {(product?.sku || product?.slug) && (
                     <p className="text-[12px] 2xl:text-[13px] text-gray-500 font-medium uppercase tracking-wider mb-1.5">
-                      SKU: {product?.sku || product?.slug?.toUpperCase()}
+                       {product?.sku || product?.slug?.toUpperCase()}
                     </p>
                   )}
 

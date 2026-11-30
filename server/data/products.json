@@ -1520,10 +1520,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/demo.png",
+    "image": "/assets/dummy-data/ring/ET/PJR-601-Round-Full/1.png",
     "additionalImages": [
-      "../assets/dummy-data/demo2.png",
-      "../assets/dummy-data/demo3.png"
+      "/assets/dummy-data/ring/ET/PJR-601-Round-Full/2.png",
+      "/assets/dummy-data/ring/ET/PJR-601-Round-Full/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -1658,10 +1658,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/demo.png",
+    "image": "/assets/dummy-data/ring/ET/PJR-605-Round-Full-Et-Double/1.png",
     "additionalImages": [
-      "../assets/dummy-data/demo2.png",
-      "../assets/dummy-data/demo3.png"
+      "/assets/dummy-data/ring/ET/PJR-605-Round-Full-Et-Double/2.png",
+      "/assets/dummy-data/ring/ET/PJR-605-Round-Full-Et-Double/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -1727,10 +1727,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/demo.png",
+    "image": "/assets/dummy-data/ring/ET/PJR-608-Half/1.png",
     "additionalImages": [
-      "../assets/dummy-data/demo2.png",
-      "../assets/dummy-data/demo3.png"
+      "/assets/dummy-data/ring/ET/PJR-608-Half/2.png",
+      "/assets/dummy-data/ring/ET/PJR-608-Half/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -2000,10 +2000,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/demo.png",
+    "image": "/assets/dummy-data/ring/ET/PJR-615-7stone/1.png",
     "additionalImages": [
-      "../assets/dummy-data/demo2.png",
-      "../assets/dummy-data/demo3.png"
+      "/assets/dummy-data/ring/ET/PJR-615-7stone/2.png",
+      "/assets/dummy-data/ring/ET/PJR-615-7stone/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -2069,10 +2069,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/demo.png",
+    "image": "/assets/dummy-data/ring/ET/PJR-618-Half/1.png",
     "additionalImages": [
-      "../assets/dummy-data/demo2.png",
-      "../assets/dummy-data/demo3.png"
+      "/assets/dummy-data/ring/ET/PJR-618-Half/2.png",
+      "/assets/dummy-data/ring/ET/PJR-618-Half/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -2138,10 +2138,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/demo.png",
+    "image": "/assets/dummy-data/ring/ET/PJR-630-Round-5stone/1.png",
     "additionalImages": [
-      "../assets/dummy-data/demo2.png",
-      "../assets/dummy-data/demo3.png"
+      "/assets/dummy-data/ring/ET/PJR-630-Round-5stone/2.png",
+      "/assets/dummy-data/ring/ET/PJR-630-Round-5stone/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -2415,10 +2415,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/demo.png",
+    "image": "/assets/dummy-data/ring/HALO-RING/PJR-540-Oval/1.png",
     "additionalImages": [
-      "../assets/dummy-data/demo2.png",
-      "../assets/dummy-data/demo3.png"
+      "/assets/dummy-data/ring/HALO-RING/PJR-540-Oval/2.png",
+      "/assets/dummy-data/ring/HALO-RING/PJR-540-Oval/3.png"
     ],
     "specifications": {
       "stone_shape": "Oval",
@@ -2484,10 +2484,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/demo.png",
+    "image": "/assets/dummy-data/ring/HALO-RING/PJR-579-Cushion/1.png",
     "additionalImages": [
-      "../assets/dummy-data/demo2.png",
-      "../assets/dummy-data/demo3.png"
+      "/assets/dummy-data/ring/HALO-RING/PJR-579-Cushion/2.png",
+      "/assets/dummy-data/ring/HALO-RING/PJR-579-Cushion/3.png"
     ],
     "specifications": {
       "stone_shape": "Cushion",
@@ -4195,10 +4195,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/GER-1SH-38/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/GER-1SH-38/2.png",
+      "/assets/dummy-data/earring/halo-earring/GER-1SH-38/3.png",
+      "/assets/dummy-data/earring/halo-earring/GER-1SH-38/4.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -4258,10 +4259,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/PJE-55-Round/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/PJE-55-Round/2.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-55-Round/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -4321,10 +4322,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/PJE-61-Round/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/PJE-61-Round/2.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-61-Round/3.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-61-Round/4.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -4384,10 +4386,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/PJE-62-Emerald/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/PJE-62-Emerald/2.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-62-Emerald/3.png"
     ],
     "specifications": {
       "stone_shape": "Emerald",
@@ -4447,10 +4449,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/PJE-75-Emerald/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/PJE-75-Emerald/2.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-75-Emerald/3.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-75-Emerald/4.png"
     ],
     "specifications": {
       "stone_shape": "Emerald",
@@ -4510,10 +4513,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/PJE-82-Round/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/PJE-82-Round/2.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-82-Round/3.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-82-Round/4.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -4573,10 +4577,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/PJE-86-Emerald/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/PJE-86-Emerald/2.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-86-Emerald/3.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-86-Emerald/4.png"
     ],
     "specifications": {
       "stone_shape": "Emerald",
@@ -5014,10 +5019,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-CS-12/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-CS-12/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-CS-12/3.png"
     ],
     "specifications": {
       "stone_shape": "Cushion",
@@ -5077,10 +5082,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-CS-13/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-CS-13/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-CS-13/3.png"
     ],
     "specifications": {
       "stone_shape": "Cushion",
@@ -5140,10 +5145,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-CS-16/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-CS-16/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-CS-16/3.png"
     ],
     "specifications": {
       "stone_shape": "Cushion",
@@ -5203,10 +5208,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-CS-50/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-CS-50/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-CS-50/3.png"
     ],
     "specifications": {
       "stone_shape": "Cushion",
@@ -5266,10 +5271,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-EM-18/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-EM-18/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-EM-18/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5329,10 +5334,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-EM-40/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-EM-40/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-EM-40/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5392,10 +5397,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-MQ-11/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-MQ-11/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-MQ-11/3.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-MQ-11/4.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5455,10 +5461,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-MQ-32/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-MQ-32/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-MQ-32/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5518,10 +5524,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-MQ-43/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-MQ-43/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-MQ-43/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5581,10 +5587,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-OCT-21/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-OCT-21/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-OCT-21/3.png"
     ],
     "specifications": {
       "stone_shape": "Emerald",
@@ -5644,10 +5650,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-OV-51/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-OV-51/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-OV-51/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5707,10 +5713,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-PE-10/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-PE-10/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-PE-10/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5770,10 +5776,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-PE-18/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-PE-18/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-PE-18/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5833,10 +5839,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/GER-PE-62/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/GER-PE-62/2.png",
+      "/assets/dummy-data/earring/hoop-earring/GER-PE-62/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5896,10 +5902,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/PJE-57-Round/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/PJE-57-Round/2.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-57-Round/3.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-57-Round/4.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -5959,10 +5966,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/PJE-59-Pear/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/PJE-59-Pear/2.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-59-Pear/3.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-59-Pear/4.png"
     ],
     "specifications": {
       "stone_shape": "Pear",
@@ -6022,10 +6030,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/PJE-64-Round/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/PJE-64-Round/2.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-64-Round/3.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-64-Round/4.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -6085,10 +6094,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/PJE-66-Bug/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/PJE-66-Bug/2.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-66-Bug/3.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-66-Bug/4.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -6148,10 +6158,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/PJE-68-Bug/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/PJE-68-Bug/2.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-68-Bug/3.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-68-Bug/4.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -10456,10 +10467,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/cross-pendant/PJP-212-Round/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/cross-pendant/PJP-212-Round/2.png",
+      "/assets/dummy-data/pendant/cross-pendant/PJP-212-Round/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -10519,10 +10530,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC1/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC1/2.png",
+      "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC1/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -10582,11 +10593,8 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
-    "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
-    ],
+    "image": "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC2/1.png",
+    "additionalImages": [],
     "specifications": {
       "stone_shape": "Round",
       "productInformation": {
@@ -10645,10 +10653,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC3/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC3/2.png",
+      "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC3/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -10708,10 +10716,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC4/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC4/2.png",
+      "/assets/dummy-data/pendant/cross-pendant/PJP-213-LC4/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -10771,10 +10779,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/cross-pendant/PJP-215-A15-(1)/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/cross-pendant/PJP-215-A15-(1)/2.png",
+      "/assets/dummy-data/pendant/cross-pendant/PJP-215-A15-(1)/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -10834,10 +10842,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/cross-pendant/PJP-215-A15-(2)/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/cross-pendant/PJP-215-A15-(2)/2.png",
+      "/assets/dummy-data/pendant/cross-pendant/PJP-215-A15-(2)/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -10897,10 +10905,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/cross-pendant/PJP-215-A15-(3)/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/cross-pendant/PJP-215-A15-(3)/2.png",
+      "/assets/dummy-data/pendant/cross-pendant/PJP-215-A15-(3)/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -10960,10 +10968,9 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/halo-pendant/PJP-111-Blue-CS/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/halo-pendant/PJP-111-Blue-CS/2.png"
     ],
     "specifications": {
       "stone_shape": "Cushion",
@@ -11023,10 +11030,9 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/halo-pendant/PJP-111-Emerald/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/halo-pendant/PJP-111-Emerald/2.png"
     ],
     "specifications": {
       "stone_shape": "Emerald",
@@ -11086,10 +11092,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/halo-pendant/PJP-202-Cushion/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/halo-pendant/PJP-202-Cushion/2.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-202-Cushion/3.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-202-Cushion/4.png"
     ],
     "specifications": {
       "stone_shape": "Cushion",
@@ -11149,10 +11156,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/halo-pendant/PJP-203-Cushion/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/halo-pendant/PJP-203-Cushion/2.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-203-Cushion/3.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-203-Cushion/4.png"
     ],
     "specifications": {
       "stone_shape": "Cushion",
@@ -11212,10 +11220,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/halo-pendant/PJP-204-Emerald/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/halo-pendant/PJP-204-Emerald/2.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-204-Emerald/3.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-204-Emerald/4.png"
     ],
     "specifications": {
       "stone_shape": "Emerald",
@@ -11275,10 +11284,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/halo-pendant/PJP-205-Emerald/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/halo-pendant/PJP-205-Emerald/2.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-205-Emerald/3.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-205-Emerald/4.png"
     ],
     "specifications": {
       "stone_shape": "Emerald",
@@ -11338,10 +11348,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/halo-pendant/PJP-206-Oval/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/halo-pendant/PJP-206-Oval/2.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-206-Oval/3.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-206-Oval/4.png"
     ],
     "specifications": {
       "stone_shape": "Oval",
@@ -11401,10 +11412,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/halo-pendant/PJP-207-Oval/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/halo-pendant/PJP-207-Oval/2.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-207-Oval/3.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-207-Oval/4.png"
     ],
     "specifications": {
       "stone_shape": "Oval",
@@ -11464,10 +11476,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/halo-pendant/PJP-208-Pear/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/halo-pendant/PJP-208-Pear/2.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-208-Pear/3.png",
+      "/assets/dummy-data/pendant/halo-pendant/PJP-208-Pear/4.png"
     ],
     "specifications": {
       "stone_shape": "Pear",
@@ -12472,10 +12485,9 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-66/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-66/2.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -12535,10 +12547,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-139/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-139/2.png",
+      "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-139/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -12598,10 +12610,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-140/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-140/2.png",
+      "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-140/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",
@@ -12661,10 +12673,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "../assets/dummy-data/pendant1.webp",
+    "image": "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-141/1.png",
     "additionalImages": [
-      "../assets/dummy-data/pendant2.webp",
-      "../assets/dummy-data/pendant3.webp"
+      "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-141/2.png",
+      "/assets/dummy-data/pendant/two-stone-pendant/GPD-1MX-141/3.png"
     ],
     "specifications": {
       "stone_shape": "Round",

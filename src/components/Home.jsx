@@ -499,6 +499,7 @@ function Home({ setInquiryState }) {
             delay={200}
             className="flex flex-col lg:flex-row items-center justify-between w-full max-w-[1440px] gap-4 xl:gap-8 mx-auto relative"
           >
+           
             {/* Desktop Prev Button */}
             <button
               onClick={prevSlide}
@@ -618,6 +619,7 @@ function Home({ setInquiryState }) {
                 />
               </svg>
             </button>
+
           </ScrollReveal>
         </div>
       </section>

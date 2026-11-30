@@ -278,7 +278,7 @@ function Productdetails({ setInquiryState }) {
             </h1>
             {(product.sku || product.slug) && (
               <p className="text-[13px] md:text-[14px] 2xl:text-[15px] text-gray-500 font-medium tracking-wider uppercase mb-4">
-                SKU: {product.sku || product.slug?.toUpperCase()}
+                 {product.sku || product.slug?.toUpperCase()}
               </p>
             )}
 
@@ -421,7 +421,7 @@ function Productdetails({ setInquiryState }) {
                           return (
                             <div key={key} className="text-[#1A1A1A]">
                               <span className="font-normal text-[#1A1A1A]">{key}:</span>{" "}
-                              <span className={isTotalWeight ? "font-bold text-[#1A1A1A]" : "text-[#333333]"}>
+                              <span className={isTotalWeight ? "font-bold text-[#12798C]" : "text-[#333333]"}>
                                 {val}
                               </span>
                             </div>
