@@ -11,6 +11,7 @@ const PRODUCTS_JSON_PATH = path.join(__dirname, '..', 'data', 'products.json');
 const SPECIAL_EARRING_TO_SLUG = {
   'PJE-66-Bug': 'pje-66-bag',
   'PJE-68-Bug': 'pje-68-bag',
+  'GER-50V-34': 'ger-5ov-34',
 };
 
 function normalizeSlug(s) {
@@ -92,17 +93,32 @@ async function syncEarringImages() {
 
       const primaryImg = `/assets/dummy-data/earring/${sub}/${item}/${files[0]}`;
       const additionalImgs = files.slice(1).map(f => `/assets/dummy-data/earring/${sub}/${item}/${f}`);
+      const desiredImgs = [primaryImg, ...additionalImgs];
+
+      // Update in database only if changed
+      const dbProduct = await withDbRetry(() =>
+        prisma.product.findUnique({
+          where: { slug: prod.slug },
+          include: { images: { orderBy: { sortOrder: 'asc' } } },
+        })
+      );
+
+      const jsonMatches =
+        prod.image === primaryImg &&
+        JSON.stringify(prod.additionalImages || []) === JSON.stringify(additionalImgs);
+      const dbMatches =
+        dbProduct &&
+        dbProduct.images.length === desiredImgs.length &&
+        dbProduct.images.every((img, idx) => img.imageUrl === desiredImgs[idx]);
+
+      if (jsonMatches && dbMatches) {
+        updatedImagesCount++;
+        continue;
+      }
 
       // Update in products.json
       prod.image = primaryImg;
       prod.additionalImages = additionalImgs;
-
-      // Update in database
-      const dbProduct = await withDbRetry(() =>
-        prisma.product.findUnique({
-          where: { slug: prod.slug }
-        })
-      );
 
       if (dbProduct) {
         // Delete old images

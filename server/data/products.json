@@ -6366,10 +6366,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/PJE-89-Pear/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/PJE-89-Pear/2.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-89-Pear/3.png",
+      "/assets/dummy-data/earring/halo-earring/PJE-89-Pear/4.png"
     ],
     "specifications": {
       "stone_shape": "Pear",
@@ -6465,10 +6466,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/PJE1/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/PJE1/2.png",
+      "/assets/dummy-data/earring/halo-earring/PJE1/3.png"
     ],
     "specifications": {
       "stone_shape": "Round"
@@ -6495,10 +6496,10 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/halo-earring/PJE2/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/halo-earring/PJE2/2.png",
+      "/assets/dummy-data/earring/halo-earring/PJE2/3.png"
     ],
     "specifications": {
       "stone_shape": "Round"
@@ -7191,10 +7192,11 @@
     "reviewCount": 0,
     "size": "",
     "stock": 21,
-    "image": "/assets/dummy-data/earring1.webp",
+    "image": "/assets/dummy-data/earring/hoop-earring/PJE-74-Round/1.png",
     "additionalImages": [
-      "/assets/dummy-data/earring2.webp",
-      "/assets/dummy-data/earring3.webp"
+      "/assets/dummy-data/earring/hoop-earring/PJE-74-Round/2.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-74-Round/3.png",
+      "/assets/dummy-data/earring/hoop-earring/PJE-74-Round/4.png"
     ],
     "specifications": {
       "stone_shape": "Round"
