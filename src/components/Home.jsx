@@ -203,8 +203,7 @@ function Home({ setInquiryState }) {
                   key={item.id || item.slug || index}
                   animation="fade-up"
                   delay={(index % 3) * 120}
-                  className="flex flex-col"
-                >
+                  className="flex flex-col">
                   <Link
                     to={`/products/${item.slug}`}
                     state={{ category: "rings" }}
@@ -459,26 +458,21 @@ function Home({ setInquiryState }) {
           <ScrollReveal
             animation="fade-up"
             delay={200}
-            className="flex flex-col lg:flex-row items-center justify-between w-full max-w-[1440px] gap-4 xl:gap-8 mx-auto relative"
-          >
+            className="flex flex-col lg:flex-row items-center justify-between w-full max-w-[1440px] gap-4 xl:gap-8 mx-auto relative">
             {/* Desktop Prev Button */}
             <button
               onClick={prevSlide}
-              className="hidden lg:flex flex-shrink-0 items-center justify-center w-12 h-12 border border-gray-200 rounded-full hover:bg-gray-50 transition-colors cursor-pointer"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
+              className="hidden lg:flex flex-shrink-0 items-center justify-center w-12 h-12 border border-gray-200 rounded-full hover:bg-gray-50 transition-colors cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
                 strokeWidth={1.5}
                 stroke="currentColor"
-                className="w-5 h-5 text-gray-600"
-              >
+                className="w-5 h-5 text-gray-600">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  d="M15.75 19.5L8.25 12l7.5-7.5"
-                />
+                  d="M15.75 19.5L8.25 12l7.5-7.5"/>
               </svg>
             </button>
 
@@ -493,8 +487,7 @@ function Home({ setInquiryState }) {
                 {carouselItems.map((item) => (
                   <div
                     key={item.id}
-                    className="flex-none w-[calc(25%-12px)] flex flex-col items-center relative"
-                  >
+                    className="flex-none w-[calc(25%-12px)] flex flex-col items-center relative">
                     <div className="relative w-full aspect-square">
                       <img
                         src={item.image}
@@ -563,21 +556,18 @@ function Home({ setInquiryState }) {
             {/* Desktop Next Button */}
             <button
               onClick={nextSlide}
-              className="hidden lg:flex flex-shrink-0 items-center justify-center w-12 h-12 border border-gray-200 rounded-full hover:bg-gray-50 transition-colors cursor-pointer"
-            >
+              className="hidden lg:flex flex-shrink-0 items-center justify-center w-12 h-12 border border-gray-200 rounded-full hover:bg-gray-50 transition-colors cursor-pointer">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
                 strokeWidth={1.5}
                 stroke="currentColor"
-                className="w-5 h-5 text-gray-600"
-              >
+                className="w-5 h-5 text-gray-600">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  d="M8.25 4.5l7.5 7.5-7.5 7.5"
-                />
+                  d="M8.25 4.5l7.5 7.5-7.5 7.5"/>
               </svg>
             </button>
           </ScrollReveal>

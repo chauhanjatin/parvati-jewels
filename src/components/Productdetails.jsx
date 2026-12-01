@@ -389,81 +389,84 @@ function Productdetails({ setInquiryState }) {
               Inquiry
             </button>
 
-            {/* Product Specifications Section - Exactly like Screenshot 1 */}
-            {productDetails && (
-              <div className="py-4 my-1">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-12">
-                  {/* Left Column: Product Information */}
-                  {prodInfoEntries.length > 0 && (
-                    <div>
-                      <h4 className="text-[15px] 2xl:text-[16px] font-bold text-[#1A1A1A] mb-3">
-                        Product Information:
-                      </h4>
-                      <div className="space-y-2 text-[14px] 2xl:text-[15px]">
-                        {prodInfoEntries.map(([key, val]) => {
-                          const isTotalWeight = key
-                            .toLowerCase()
-                            .includes("total weight");
-                          return (
-                            <div key={key} className="text-[#1A1A1A]">
-                              <span className="font-normal text-[#1A1A1A]">
-                                {key}:
-                              </span>{" "}
-                              <span
-                                className={
-                                  isTotalWeight
-                                    ? "font-bold text-[#1A1A1A]"
-                                    : "text-[#333333]"
-                                }
-                              >
-                                {val}
-                              </span>
-                            </div>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  )}
+            {/* Product Specifications Section - Only shown when sheet details exist */}
+            {productDetails &&
+              (prodInfoEntries.length > 0 || accentEntries.length > 0) && (
+                <>
+                  <div className="py-4 my-1">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-12">
+                      {/* Left Column: Product Information */}
+                      {prodInfoEntries.length > 0 && (
+                        <div>
+                          <h4 className="text-[15px] 2xl:text-[16px] font-bold text-[#1A1A1A] mb-3">
+                            Product Information:
+                          </h4>
+                          <div className="space-y-2 text-[14px] 2xl:text-[15px]">
+                            {prodInfoEntries.map(([key, val]) => {
+                              const isTotalWeight = key
+                                .toLowerCase()
+                                .includes("total weight");
+                              return (
+                                <div key={key} className="text-[#1A1A1A]">
+                                  <span className="font-normal text-[#1A1A1A]">
+                                    {key}:
+                                  </span>{" "}
+                                  <span
+                                    className={
+                                      isTotalWeight
+                                        ? "font-bold text-[#1A1A1A]"
+                                        : "text-[#333333]"
+                                    }
+                                  >
+                                    {val}
+                                  </span>
+                                </div>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      )}
 
-                  {/* Right Column: Accent stones */}
-                  {accentEntries.length > 0 && (
-                    <div>
-                      <h4 className="text-[15px] 2xl:text-[16px] font-bold text-[#1A1A1A] mb-3">
-                        Accent stones:
-                      </h4>
-                      <div className="space-y-2 text-[14px] 2xl:text-[15px]">
-                        {accentEntries.map(([key, val]) => {
-                          const isTotalWeight = key
-                            .toLowerCase()
-                            .includes("total weight");
-                          return (
-                            <div key={key} className="text-[#1A1A1A]">
-                              <span className="font-normal text-[#1A1A1A]">
-                                {key}:
-                              </span>{" "}
-                              <span
-                                className={
-                                  isTotalWeight
-                                    ? "font-bold text-[#12798C]"
-                                    : "text-[#333333]"
-                                }
-                              >
-                                {val}
-                              </span>
-                            </div>
-                          );
-                        })}
-                      </div>
+                      {/* Right Column: Accent stones */}
+                      {accentEntries.length > 0 && (
+                        <div>
+                          <h4 className="text-[15px] 2xl:text-[16px] font-bold text-[#1A1A1A] mb-3">
+                            Accent stones:
+                          </h4>
+                          <div className="space-y-2 text-[14px] 2xl:text-[15px]">
+                            {accentEntries.map(([key, val]) => {
+                              const isTotalWeight = key
+                                .toLowerCase()
+                                .includes("total weight");
+                              return (
+                                <div key={key} className="text-[#1A1A1A]">
+                                  <span className="font-normal text-[#1A1A1A]">
+                                    {key}:
+                                  </span>{" "}
+                                  <span
+                                    className={
+                                      isTotalWeight
+                                        ? "font-bold text-[#12798C]"
+                                        : "text-[#333333]"
+                                    }
+                                  >
+                                    {val}
+                                  </span>
+                                </div>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      )}
                     </div>
-                  )}
-                </div>
-              </div>
-            )}
+                  </div>
 
-            <p className="text-[#7A7A7A] text-[12px] md:text-[13px] 2xl:text-[15px] font-light mt-2 italic">
-              Please note weights, gem colours and sizes are approximate and may
-              vary slightly.
-            </p>
+                  <p className="text-[#7A7A7A] text-[12px] md:text-[13px] 2xl:text-[15px] font-light mt-2 italic">
+                    Please note weights, gem colours and sizes are approximate
+                    and may vary slightly.
+                  </p>
+                </>
+              )}
           </ScrollReveal>
         </div>
       </div>
