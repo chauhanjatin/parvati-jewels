@@ -147,7 +147,7 @@ const InquiryModal = ({ inquiryState, setInquiryState }) => {
           <button
             type="button"
             onClick={closeModal}
-            className="absolute right-8 top-8 cursor-pointer text-[#1A1A1A] transition-opacity hover:opacity-70 p-2"
+            className="btn-icon-hover absolute right-8 top-8 cursor-pointer text-[#1A1A1A] hover:text-[#12798C] hover:rotate-90 rounded-full p-2"
           >
             <svg
               width="20"
@@ -191,7 +191,7 @@ const InquiryModal = ({ inquiryState, setInquiryState }) => {
               <button
                 type="button"
                 onClick={closeModal}
-                className="absolute bottom-8 left-8 mt-auto w-[calc(100%-64px)] cursor-pointer bg-[#1A1A1A] py-4 text-[16px] font-medium text-white transition-colors hover:bg-[#12798C]"
+                className="btn-luxury absolute bottom-8 left-8 mt-auto w-[calc(100%-64px)] cursor-pointer bg-[#1A1A1A] py-4 text-[16px] font-medium text-white hover:bg-[#12798C]"
               >
                 Continue
               </button>
@@ -424,7 +424,7 @@ const InquiryModal = ({ inquiryState, setInquiryState }) => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="mt-auto w-full cursor-pointer bg-[#1A1A1A] lg:py-4 py-2 lg:text-[16px] text-[14px] font-medium text-white transition-colors hover:bg-[#12798C] disabled:bg-[#9C9C9C]"
+                className="btn-luxury mt-auto w-full cursor-pointer bg-[#1A1A1A] lg:py-4 py-2 lg:text-[16px] text-[14px] font-medium text-white hover:bg-[#12798C] disabled:bg-[#9C9C9C]"
               >
                 {isSubmitting ? "Submitting..." : "Submit"}
               </button>
@@ -513,7 +513,7 @@ const InquiryModal = ({ inquiryState, setInquiryState }) => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="mt-auto w-full cursor-pointer bg-[#1A1A1A] lg:py-4 py-2 lg:text-[16px] text-[14px] font-medium text-white transition-colors hover:bg-[#12798C] disabled:bg-[#9C9C9C]"
+                className="btn-luxury mt-auto w-full cursor-pointer bg-[#1A1A1A] lg:py-4 py-2 lg:text-[16px] text-[14px] font-medium text-white hover:bg-[#12798C] disabled:bg-[#9C9C9C]"
               >
                 {isSubmitting ? "Submitting..." : "Submit"}
               </button>

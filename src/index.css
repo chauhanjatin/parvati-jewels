@@ -95,3 +95,66 @@ body {
 .animation-delay-300 {
   animation-delay: 300ms;
 }
+
+/* Luxury Website Button Hover Animations */
+.btn-luxury {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.btn-luxury::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  transition: left 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-luxury:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -4px rgba(12, 117, 140, 0.28);
+}
+
+.btn-luxury:hover:not(:disabled)::after {
+  left: 140%;
+}
+
+.btn-luxury:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+  box-shadow: 0 3px 10px -2px rgba(12, 117, 140, 0.2);
+}
+
+.btn-icon-hover {
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.btn-icon-hover:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 16px -2px rgba(12, 117, 140, 0.22);
+}
+
+.btn-icon-hover:active {
+  transform: scale(0.94);
+}

@@ -247,7 +247,7 @@ function Home({ setInquiryState }) {
           >
             <Link
               to="/category/rings?subCategory=art-deco"
-              className="inline-block border border-black px-8 py-2.5 text-[13px] md:text-[14px] tracking-wider font-normal text-black hover:bg-[#0C758C] hover:border-[#0C758C] hover:text-white transition-all uppercase"
+              className="btn-luxury inline-block border border-black px-8 py-2.5 text-[13px] md:text-[14px] tracking-wider font-normal text-black hover:bg-[#0C758C] hover:border-[#0C758C] hover:text-white uppercase"
             >
               View All
             </Link>
@@ -462,13 +462,13 @@ function Home({ setInquiryState }) {
             {/* Desktop Prev Button */}
             <button
               onClick={prevSlide}
-              className="hidden lg:flex flex-shrink-0 items-center justify-center w-12 h-12 border border-gray-200 rounded-full hover:bg-gray-50 transition-colors cursor-pointer">
+              className="btn-icon-hover hidden lg:flex flex-shrink-0 items-center justify-center w-12 h-12 border border-gray-200 rounded-full hover:border-[#0C758C] hover:bg-[#0C758C] text-gray-600 hover:text-white cursor-pointer group">
               <svg xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
                 strokeWidth={1.5}
                 stroke="currentColor"
-                className="w-5 h-5 text-gray-600">
+                className="w-5 h-5 transition-transform duration-300 group-hover:-translate-x-0.5">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -556,14 +556,14 @@ function Home({ setInquiryState }) {
             {/* Desktop Next Button */}
             <button
               onClick={nextSlide}
-              className="hidden lg:flex flex-shrink-0 items-center justify-center w-12 h-12 border border-gray-200 rounded-full hover:bg-gray-50 transition-colors cursor-pointer">
+              className="btn-icon-hover hidden lg:flex flex-shrink-0 items-center justify-center w-12 h-12 border border-gray-200 rounded-full hover:border-[#0C758C] hover:bg-[#0C758C] text-gray-600 hover:text-white cursor-pointer group">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
                 strokeWidth={1.5}
                 stroke="currentColor"
-                className="w-5 h-5 text-gray-600">
+                className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"

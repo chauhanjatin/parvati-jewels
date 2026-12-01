@@ -206,7 +206,7 @@ function Productdetails({ setInquiryState }) {
               {images.length > 5 && (
                 <button
                   onClick={() => scrollThumbnails("left")}
-                  className="absolute left-0 z-10 bg-white/90 hover:bg-white shadow-md p-1.5 rounded-full -ml-3 flex items-center justify-center text-gray-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300 border border-gray-100"
+                  className="btn-icon-hover absolute left-0 z-10 bg-white/90 hover:bg-[#0C758C] hover:text-white shadow-md p-1.5 rounded-full -ml-3 flex items-center justify-center text-gray-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300 border border-gray-100 cursor-pointer"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -249,7 +249,7 @@ function Productdetails({ setInquiryState }) {
               {images.length > 5 && (
                 <button
                   onClick={() => scrollThumbnails("right")}
-                  className="absolute right-0 z-10 bg-white/90 hover:bg-white shadow-md p-1.5 rounded-full -mr-3 flex items-center justify-center text-gray-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300 border border-gray-100"
+                  className="btn-icon-hover absolute right-0 z-10 bg-white/90 hover:bg-[#0C758C] hover:text-white shadow-md p-1.5 rounded-full -mr-3 flex items-center justify-center text-gray-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300 border border-gray-100 cursor-pointer"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -351,10 +351,10 @@ function Productdetails({ setInquiryState }) {
                           key={k.id}
                           type="button"
                           onClick={() => handleKaratSelect(k.id)}
-                          className={`min-w-[64px] sm:min-w-[76px] px-3.5 py-1.5 sm:px-4 sm:py-2 text-[12px] sm:text-[13px] tracking-wider uppercase transition-all duration-150 cursor-pointer text-center border ${
+                          className={`min-w-[64px] sm:min-w-[76px] px-3.5 py-1.5 sm:px-4 sm:py-2 text-[12px] sm:text-[13px] tracking-wider uppercase transition-all duration-300 hover:-translate-y-0.5 hover:shadow-sm active:scale-95 cursor-pointer text-center border ${
                             isSelected
                               ? "border-[#12798C] text-[#12798C] bg-[#12798C]/5 font-semibold"
-                              : "border-gray-200 text-gray-400 bg-white hover:border-[#12798C]/40 hover:text-[#12798C] font-normal"
+                              : "border-gray-200 text-gray-400 bg-white hover:border-[#12798C]/50 hover:text-[#12798C] font-normal"
                           }`}
                         >
                           {k.label}
@@ -384,7 +384,7 @@ function Productdetails({ setInquiryState }) {
                   },
                 })
               }
-              className="w-full bg-[#1A1A1A] text-white py-3.5 xl:py-4 text-[16px] 2xl:text-[20px] font-medium hover:bg-[#12798C] transition-colors 2xl:mb-8 xl:mb-6 mb-6 cursor-pointer tracking-wider uppercase mt-5"
+              className="btn-luxury w-full bg-[#1A1A1A] text-white py-3.5 xl:py-4 text-[16px] 2xl:text-[20px] font-medium hover:bg-[#12798C] 2xl:mb-8 xl:mb-6 mb-6 cursor-pointer tracking-wider uppercase mt-5"
             >
               Inquiry
             </button>

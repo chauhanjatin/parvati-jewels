@@ -147,7 +147,7 @@ function Productlist() {
                   {selectedSubCategory !== 'all' && (
                     <button
                       onClick={() => handleSubCategoryChange('all')}
-                      className="text-[12px] text-gray-500 hover:text-red-600 underline cursor-pointer whitespace-nowrap"
+                      className="text-[12px] text-gray-500 hover:text-[#0C758C] hover:scale-105 transition-all duration-200 underline cursor-pointer whitespace-nowrap"
                       title="Clear Filter"
                     >
                       Reset
@@ -164,7 +164,7 @@ function Productlist() {
               <p className="text-gray-500 text-lg mb-4">No designs found for this style.</p>
               <button
                 onClick={() => handleSubCategoryChange('all')}
-                className="bg-[#0C758C] text-white px-6 py-2.5 text-sm uppercase font-medium hover:bg-[#1A1A1A] transition-colors"
+                className="btn-luxury bg-[#0C758C] text-white px-6 py-2.5 text-sm uppercase font-medium hover:bg-[#1A1A1A] cursor-pointer"
               >
                 View All {currentCategory.title}
               </button>
@@ -189,7 +189,7 @@ function Productlist() {
                       <div className="w-full h-[250px] bg-gray-100 flex items-center justify-center text-gray-400">No Image</div>
                     )}
                   </Link>
-                  <h3 className="text-center text-[16px] 2xl:text-[24px] text-[#1A1A1A] uppercase">
+                  <h3 className="text-center text-[16px] 2xl:text-[20px] text-[#1A1A1A] capitalize">
                     {product.productDetails?.productInformation?.['Product Name'] || product.name}
                   </h3>
                   {product.subCategoryName && (

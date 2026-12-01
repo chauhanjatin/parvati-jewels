@@ -159,7 +159,7 @@ export default function HeroSlider() {
                     <Link
                       key={`btn-${current}`}
                       to={slide.link}
-                      className="inline-block bg-white text-[#0C758C] hover:bg-transparent hover:text-white border-2 border-white transition-all duration-300 font-semibold text-[12px] sm:text-[13px] md:text-[14px] xl:text-[15px] tracking-[0.2em] uppercase px-8 sm:px-10 py-3 sm:py-3.5 shadow-lg cursor-pointer animate-hero-fade-in-up animation-delay-300 "
+                      className="btn-luxury inline-block bg-white text-[#0C758C] hover:bg-[#0C758C] hover:text-white border-2 border-white font-semibold text-[12px] sm:text-[13px] md:text-[14px] xl:text-[15px] tracking-[0.2em] uppercase px-8 sm:px-10 py-3 sm:py-3.5 shadow-lg cursor-pointer animate-hero-fade-in-up animation-delay-300"
                     >
                       {slide.buttonText}
                     </Link>
@@ -171,11 +171,11 @@ export default function HeroSlider() {
         );
       })}
 
-      {/* Prev Navigation Arrow */}
+      {/* Prev Navigation Arrow (hidden on mobile) */}
       <button
         onClick={prevSlide}
         aria-label="Previous Slide"
-        className="absolute left-3 sm:left-6 lg:left-8 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/40 bg-black/20 hover:bg-white text-white hover:text-[#0C758C] backdrop-blur-sm flex items-center justify-center transition-all duration-300 shadow-lg cursor-pointer group"
+        className="btn-icon-hover hidden md:flex absolute left-3 sm:left-6 lg:left-8 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/40 bg-black/20 hover:bg-white text-white hover:text-[#0C758C] backdrop-blur-sm items-center justify-center shadow-lg cursor-pointer group"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -193,11 +193,11 @@ export default function HeroSlider() {
         </svg>
       </button>
 
-      {/* Next Navigation Arrow */}
+      {/* Next Navigation Arrow (hidden on mobile) */}
       <button
         onClick={nextSlide}
         aria-label="Next Slide"
-        className="absolute right-3 sm:right-6 lg:right-8 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/40 bg-black/20 hover:bg-white text-white hover:text-[#0C758C] backdrop-blur-sm flex items-center justify-center transition-all duration-300 shadow-lg cursor-pointer group"
+        className="btn-icon-hover hidden md:flex absolute right-3 sm:right-6 lg:right-8 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/40 bg-black/20 hover:bg-white text-white hover:text-[#0C758C] backdrop-blur-sm items-center justify-center shadow-lg cursor-pointer group"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"

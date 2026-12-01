@@ -153,7 +153,7 @@ function Diamond() {
                     }
                     e.target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
                   }}
-                  className={`text-[12px] lg:text-[14px] uppercase transition-colors flex-shrink-0 cursor-pointer ${activeShape === shape ? 'text-white font-semibold bg-[#0C758C] p-2 rounded-full' : 'text-[#0C758C] hover:bg-[#0C758C] hover:text-white border border-[#0C758C] px-2 py-1 rounded-full'}`}
+                  className={`text-[12px] lg:text-[14px] uppercase transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md active:scale-95 flex-shrink-0 cursor-pointer rounded-full px-4 py-1.5 ${activeShape === shape ? 'text-white font-semibold bg-[#0C758C] shadow-sm border border-[#0C758C]' : 'text-[#0C758C] hover:bg-[#0C758C] hover:text-white border border-[#0C758C]'}`}
                 >
                   {shape}
                 </button>

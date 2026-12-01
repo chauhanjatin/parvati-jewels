@@ -181,7 +181,7 @@ function Header({ setInquiryState }) {
         <div className="hidden lg:flex items-center space-x-4">
           <Link
             to="/contact"
-            className={`border xl:px-3.5 px-3 xl:py-2.5 py-2 xl:text-[16px] text-[14px] font-medium cursor-pointer transition-colors flex items-center justify-center ${
+            className={`btn-luxury border xl:px-3.5 px-3 xl:py-2.5 py-2 xl:text-[16px] text-[14px] font-medium cursor-pointer flex items-center justify-center ${
               pathname === '/contact'
                 ? 'bg-[#12798C] text-white border-[#12798C]'
                 : 'border-[#12798C] text-[#12798C] hover:bg-[#12798C] hover:text-white'
@@ -191,7 +191,7 @@ function Header({ setInquiryState }) {
           </Link>
           <button
             onClick={() => setInquiryState({ isOpen: true, type: 'general' })}
-            className="bg-[#12798C] text-white xl:px-4.5 px-4 xl:py-2.5 py-2 xl:text-[16px] text-[14px] font-medium hover:bg-white hover:text-[#12798C] transition-colors border border-[#12798C] cursor-pointer"
+            className="btn-luxury bg-[#12798C] text-white xl:px-4.5 px-4 xl:py-2.5 py-2 xl:text-[16px] text-[14px] font-medium hover:bg-[#0e6273] border border-[#12798C] hover:border-[#0e6273] cursor-pointer"
           >
             Inquiry
           </button>
@@ -234,7 +234,7 @@ function Header({ setInquiryState }) {
             <Link
               to="/contact"
               onClick={() => setIsMenuOpen(false)}
-              className={`py-2 text-center font-medium border transition-colors ${
+              className={`btn-luxury py-2 text-center font-medium border ${
                 pathname === '/contact'
                   ? 'bg-[#12798C] text-white border-[#12798C]'
                   : 'border-[#12798C] text-[#12798C] hover:bg-[#12798C] hover:text-white'
@@ -244,7 +244,7 @@ function Header({ setInquiryState }) {
             </Link>
             <button
               onClick={() => { setInquiryState({ isOpen: true, type: 'general' }); setIsMenuOpen(false); }}
-              className="bg-[#12798C] text-white py-2 text-center font-medium border border-[#12798C] hover:bg-white hover:text-[#12798C] transition-colors cursor-pointer"
+              className="btn-luxury bg-[#12798C] text-white py-2 text-center font-medium border border-[#12798C] hover:bg-[#0e6273] hover:border-[#0e6273] cursor-pointer"
             >
               Inquiry
             </button>
