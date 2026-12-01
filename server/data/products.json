@@ -7340,7 +7340,7 @@
   },
   {
     "id": 90,
-    "name": "PJE 64 Round",
+    "name": "Round Diamond Inside-Out Hoop Earrings",
     "slug": "pje-64-round",
     "category": "earrings",
     "subCategory": "hoop-earring",
@@ -7364,14 +7364,65 @@
       "/assets/dummy-data/earring/hoop-earring/PJE-64-Round/4.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Round Diamond Inside-Out Hoop Earrings",
+        "Product Code": "PJE 64 Round",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Round Diamond Inside-Out Hoop",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1.38 CT (pair)",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Round Diamond Inside-Out Hoop Earrings",
+          "Product Code": "PJE 64 Round",
+          "Product Type": "Hoop earrings",
+          "Product Style": "Round Diamond Inside-Out Hoop",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow",
+          "Earring Back Type": "Hinged clasp",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 1.38 CT (pair)",
+          "Setting": "Prong",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Round Diamond Inside-Out Hoop Earrings",
+        "Product Code": "PJE 64 Round",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Round Diamond Inside-Out Hoop",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1.38 CT (pair)",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "PJE 64 Round"
   },
   {
     "id": 91,
-    "name": "PJE 66 Bag",
+    "name": "Baguette Diamond Channel Set Hoop Earrings",
     "slug": "pje-66-bag",
     "category": "earrings",
     "subCategory": "hoop-earring",
@@ -7395,14 +7446,65 @@
       "/assets/dummy-data/earring/hoop-earring/PJE-66-Bug/4.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Baguette Diamond Channel Set Hoop Earrings",
+        "Product Code": "PJE 66 Bug",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Baguette Diamond Channel Set Hoop",
+        "Setting Type": "Channel",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 2.25 CT (pair)",
+        "Setting": "Channel",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Baguette Diamond Channel Set Hoop Earrings",
+          "Product Code": "PJE 66 Bug",
+          "Product Type": "Hoop earrings",
+          "Product Style": "Baguette Diamond Channel Set Hoop",
+          "Setting Type": "Channel",
+          "Metal Color": "Yellow",
+          "Earring Back Type": "Hinged clasp",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 2.25 CT (pair)",
+          "Setting": "Channel",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Baguette Diamond Channel Set Hoop Earrings",
+        "Product Code": "PJE 66 Bug",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Baguette Diamond Channel Set Hoop",
+        "Setting Type": "Channel",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 2.25 CT (pair)",
+        "Setting": "Channel",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "PJE 66 Bag"
   },
   {
     "id": 92,
-    "name": "PJE 68 Bag",
+    "name": "Baguette and Round Diamond Triple Row Hoop Earrings",
     "slug": "pje-68-bag",
     "category": "earrings",
     "subCategory": "hoop-earring",
@@ -7426,14 +7528,65 @@
       "/assets/dummy-data/earring/hoop-earring/PJE-68-Bug/4.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Baguette and Round Diamond Triple Row Hoop Earrings",
+        "Product Code": "PJE 68 Bug",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Baguette and Round Diamond Triple Row Hoop",
+        "Setting Type": "Channel and pavé",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 2.484 CT (pair)",
+        "Setting": "Channel and pavé",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Baguette and Round Diamond Triple Row Hoop Earrings",
+          "Product Code": "PJE 68 Bug",
+          "Product Type": "Hoop earrings",
+          "Product Style": "Baguette and Round Diamond Triple Row Hoop",
+          "Setting Type": "Channel and pavé",
+          "Metal Color": "Yellow",
+          "Earring Back Type": "Hinged clasp",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 2.484 CT (pair)",
+          "Setting": "Channel and pavé",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Baguette and Round Diamond Triple Row Hoop Earrings",
+        "Product Code": "PJE 68 Bug",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Baguette and Round Diamond Triple Row Hoop",
+        "Setting Type": "Channel and pavé",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 2.484 CT (pair)",
+        "Setting": "Channel and pavé",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "PJE 68 Bag"
   },
   {
     "id": 93,
-    "name": "PJE 74 Round",
+    "name": "Round Diamond Inside-Out Prong Set Hoop Earrings",
     "slug": "pje-74-round",
     "category": "earrings",
     "subCategory": "hoop-earring",
@@ -7457,9 +7610,60 @@
       "/assets/dummy-data/earring/hoop-earring/PJE-74-Round/4.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Round Diamond Inside-Out Prong Set Hoop Earrings",
+        "Product Code": "PJE 74 Round",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Round Diamond Inside-Out Prong Set Hoop",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1.45 CT (pair)",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Round Diamond Inside-Out Prong Set Hoop Earrings",
+          "Product Code": "PJE 74 Round",
+          "Product Type": "Hoop earrings",
+          "Product Style": "Round Diamond Inside-Out Prong Set Hoop",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow",
+          "Earring Back Type": "Hinged clasp",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 1.45 CT (pair)",
+          "Setting": "Prong",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Round Diamond Inside-Out Prong Set Hoop Earrings",
+        "Product Code": "PJE 74 Round",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Round Diamond Inside-Out Prong Set Hoop",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1.45 CT (pair)",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "PJE 74 Round"
   },
   {
@@ -16504,5 +16708,572 @@
     },
     "productDetails": null,
     "sku": "GPD-PE-28"
+  },
+  {
+    "id": 254,
+    "name": "Baguette Diamond Channel Set Open Hoop Earrings",
+    "slug": "pje11-a",
+    "category": "earrings",
+    "subCategory": "hoop-earring",
+    "isBestseller": false,
+    "isFeatured": false,
+    "price": 0,
+    "comparePrice": null,
+    "description": "",
+    "shortDescription": "",
+    "material": "",
+    "metal": "",
+    "brand": "Parvati Jewels",
+    "rating": 0,
+    "reviewCount": 0,
+    "size": "",
+    "stock": 20,
+    "image": "/assets/dummy-data/earring1.webp",
+    "additionalImages": [
+      "/assets/dummy-data/earring2.webp",
+      "/assets/dummy-data/earring3.webp"
+    ],
+    "specifications": {
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Baguette Diamond Channel Set Open Hoop Earrings",
+        "Product Code": "PJE11 (A)",
+        "Product Type": "Open hoop earrings",
+        "Product Style": "Baguette Diamond Channel Set Open Hoop",
+        "Setting Type": "Channel",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Post; push back assumed",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 2.25 CT (pair)",
+        "Setting": "Channel",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Baguette Diamond Channel Set Open Hoop Earrings",
+          "Product Code": "PJE11 (A)",
+          "Product Type": "Open hoop earrings",
+          "Product Style": "Baguette Diamond Channel Set Open Hoop",
+          "Setting Type": "Channel",
+          "Metal Color": "Yellow",
+          "Earring Back Type": "Post; push back assumed",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 2.25 CT (pair)",
+          "Setting": "Channel",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
+    },
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Baguette Diamond Channel Set Open Hoop Earrings",
+        "Product Code": "PJE11 (A)",
+        "Product Type": "Open hoop earrings",
+        "Product Style": "Baguette Diamond Channel Set Open Hoop",
+        "Setting Type": "Channel",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Post; push back assumed",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 2.25 CT (pair)",
+        "Setting": "Channel",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
+    "sku": "PJE11 (A)"
+  },
+  {
+    "id": 255,
+    "name": "Multi Row Pavé Diamond Huggie Earrings",
+    "slug": "pje17-a",
+    "category": "earrings",
+    "subCategory": "hoop-earring",
+    "isBestseller": false,
+    "isFeatured": false,
+    "price": 0,
+    "comparePrice": null,
+    "description": "",
+    "shortDescription": "",
+    "material": "",
+    "metal": "",
+    "brand": "Parvati Jewels",
+    "rating": 0,
+    "reviewCount": 0,
+    "size": "",
+    "stock": 20,
+    "image": "/assets/dummy-data/earring2.webp",
+    "additionalImages": [
+      "/assets/dummy-data/earring3.webp",
+      "/assets/dummy-data/earring4.webp"
+    ],
+    "specifications": {
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Multi Row Pavé Diamond Huggie Earrings",
+        "Product Code": "PJE17 (A)",
+        "Product Type": "Huggie earrings",
+        "Product Style": "Multi Row Pavé Diamond Huggie",
+        "Setting Type": "Pavé",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Integrated hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1.77 CT (pair)",
+        "Setting": "Pavé",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Multi Row Pavé Diamond Huggie Earrings",
+          "Product Code": "PJE17 (A)",
+          "Product Type": "Huggie earrings",
+          "Product Style": "Multi Row Pavé Diamond Huggie",
+          "Setting Type": "Pavé",
+          "Metal Color": "Yellow",
+          "Earring Back Type": "Integrated hinged clasp",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 1.77 CT (pair)",
+          "Setting": "Pavé",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
+    },
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Multi Row Pavé Diamond Huggie Earrings",
+        "Product Code": "PJE17 (A)",
+        "Product Type": "Huggie earrings",
+        "Product Style": "Multi Row Pavé Diamond Huggie",
+        "Setting Type": "Pavé",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Integrated hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1.77 CT (pair)",
+        "Setting": "Pavé",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
+    "sku": "PJE17 (A)"
+  },
+  {
+    "id": 256,
+    "name": "Round Diamond Single Row Huggie Earrings",
+    "slug": "pje19-a",
+    "category": "earrings",
+    "subCategory": "hoop-earring",
+    "isBestseller": false,
+    "isFeatured": false,
+    "price": 0,
+    "comparePrice": null,
+    "description": "",
+    "shortDescription": "",
+    "material": "",
+    "metal": "",
+    "brand": "Parvati Jewels",
+    "rating": 0,
+    "reviewCount": 0,
+    "size": "",
+    "stock": 20,
+    "image": "/assets/dummy-data/earring3.webp",
+    "additionalImages": [
+      "/assets/dummy-data/earring4.webp",
+      "/assets/dummy-data/earring5.webp"
+    ],
+    "specifications": {
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Round Diamond Single Row Huggie Earrings",
+        "Product Code": "PJE19 (A)",
+        "Product Type": "Huggie earrings",
+        "Product Style": "Round Diamond Single Row Huggie",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Integrated hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.9 CT (pair)",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Round Diamond Single Row Huggie Earrings",
+          "Product Code": "PJE19 (A)",
+          "Product Type": "Huggie earrings",
+          "Product Style": "Round Diamond Single Row Huggie",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow",
+          "Earring Back Type": "Integrated hinged clasp",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 0.9 CT (pair)",
+          "Setting": "Prong",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
+    },
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Round Diamond Single Row Huggie Earrings",
+        "Product Code": "PJE19 (A)",
+        "Product Type": "Huggie earrings",
+        "Product Style": "Round Diamond Single Row Huggie",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Integrated hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.9 CT (pair)",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
+    "sku": "PJE19 (A)"
+  },
+  {
+    "id": 257,
+    "name": "Blue Sapphire and Mixed Cut Diamond Cluster Earrings",
+    "slug": "pje30-a",
+    "category": "earrings",
+    "subCategory": "hoop-earring",
+    "isBestseller": false,
+    "isFeatured": false,
+    "price": 0,
+    "comparePrice": null,
+    "description": "",
+    "shortDescription": "",
+    "material": "",
+    "metal": "",
+    "brand": "Parvati Jewels",
+    "rating": 0,
+    "reviewCount": 0,
+    "size": "",
+    "stock": 20,
+    "image": "/assets/dummy-data/earring4.webp",
+    "additionalImages": [
+      "/assets/dummy-data/earring5.webp",
+      "/assets/dummy-data/earring6.webp"
+    ],
+    "specifications": {
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Blue Sapphire and Mixed Cut Diamond Cluster Earrings",
+        "Product Code": "PJE30 (A)",
+        "Product Type": "Cluster stud earrings",
+        "Product Style": "Blue Sapphire and Mixed Cut Diamond Cluster",
+        "Setting Type": "Prong",
+        "Metal Color": "White",
+        "Earring Back Type": "Post; push back assumed",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 3.2 CT (pair)",
+        "Setting": "Prong",
+        "Color": "Blue",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Blue Sapphire and Mixed Cut Diamond Cluster Earrings",
+          "Product Code": "PJE30 (A)",
+          "Product Type": "Cluster stud earrings",
+          "Product Style": "Blue Sapphire and Mixed Cut Diamond Cluster",
+          "Setting Type": "Prong",
+          "Metal Color": "White",
+          "Earring Back Type": "Post; push back assumed",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 3.2 CT (pair)",
+          "Setting": "Prong",
+          "Color": "Blue",
+          "Clarity": "VVS/VS"
+        }
+      }
+    },
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Blue Sapphire and Mixed Cut Diamond Cluster Earrings",
+        "Product Code": "PJE30 (A)",
+        "Product Type": "Cluster stud earrings",
+        "Product Style": "Blue Sapphire and Mixed Cut Diamond Cluster",
+        "Setting Type": "Prong",
+        "Metal Color": "White",
+        "Earring Back Type": "Post; push back assumed",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 3.2 CT (pair)",
+        "Setting": "Prong",
+        "Color": "Blue",
+        "Clarity": "VVS/VS"
+      }
+    },
+    "sku": "PJE30 (A)"
+  },
+  {
+    "id": 258,
+    "name": "Round Diamond Inside-Out Hinged Hoop Earrings",
+    "slug": "pje38-a",
+    "category": "earrings",
+    "subCategory": "hoop-earring",
+    "isBestseller": false,
+    "isFeatured": false,
+    "price": 0,
+    "comparePrice": null,
+    "description": "",
+    "shortDescription": "",
+    "material": "",
+    "metal": "",
+    "brand": "Parvati Jewels",
+    "rating": 0,
+    "reviewCount": 0,
+    "size": "",
+    "stock": 20,
+    "image": "/assets/dummy-data/earring5.webp",
+    "additionalImages": [
+      "/assets/dummy-data/earring6.webp",
+      "/assets/dummy-data/earring7.webp"
+    ],
+    "specifications": {
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Round Diamond Inside-Out Hinged Hoop Earrings",
+        "Product Code": "PJE38 (A)",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Round Diamond Inside-Out Hinged Hoop",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Integrated hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.918 CT (pair)",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Round Diamond Inside-Out Hinged Hoop Earrings",
+          "Product Code": "PJE38 (A)",
+          "Product Type": "Hoop earrings",
+          "Product Style": "Round Diamond Inside-Out Hinged Hoop",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow",
+          "Earring Back Type": "Integrated hinged clasp",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 0.918 CT (pair)",
+          "Setting": "Prong",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
+    },
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Round Diamond Inside-Out Hinged Hoop Earrings",
+        "Product Code": "PJE38 (A)",
+        "Product Type": "Hoop earrings",
+        "Product Style": "Round Diamond Inside-Out Hinged Hoop",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Integrated hinged clasp",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.918 CT (pair)",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
+    "sku": "PJE38 (A)"
+  },
+  {
+    "id": 259,
+    "name": "Asscher Cut Diamond Baguette Halo Stud Earrings",
+    "slug": "pje74-a",
+    "category": "earrings",
+    "subCategory": "hoop-earring",
+    "isBestseller": false,
+    "isFeatured": false,
+    "price": 0,
+    "comparePrice": null,
+    "description": "",
+    "shortDescription": "",
+    "material": "",
+    "metal": "",
+    "brand": "Parvati Jewels",
+    "rating": 0,
+    "reviewCount": 0,
+    "size": "",
+    "stock": 20,
+    "image": "/assets/dummy-data/earring6.webp",
+    "additionalImages": [
+      "/assets/dummy-data/earring7.webp",
+      "/assets/dummy-data/earring8.webp"
+    ],
+    "specifications": {
+      "stone_shape": "Asscher",
+      "productInformation": {
+        "Product Name": "Asscher Cut Diamond Baguette Halo Stud Earrings",
+        "Product Code": "PJE74 (A)",
+        "Product Type": "Stud earrings",
+        "Product Style": "Asscher Cut Diamond Baguette Halo Stud",
+        "Setting Type": "Bezel and channel",
+        "Metal Color": "Yellow and white",
+        "Earring Back Type": "Post; push back assumed",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1 CT (pair)",
+        "Setting": "Bezel and channel",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Asscher Cut Diamond Baguette Halo Stud Earrings",
+          "Product Code": "PJE74 (A)",
+          "Product Type": "Stud earrings",
+          "Product Style": "Asscher Cut Diamond Baguette Halo Stud",
+          "Setting Type": "Bezel and channel",
+          "Metal Color": "Yellow and white",
+          "Earring Back Type": "Post; push back assumed",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 1 CT (pair)",
+          "Setting": "Bezel and channel",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
+    },
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Asscher Cut Diamond Baguette Halo Stud Earrings",
+        "Product Code": "PJE74 (A)",
+        "Product Type": "Stud earrings",
+        "Product Style": "Asscher Cut Diamond Baguette Halo Stud",
+        "Setting Type": "Bezel and channel",
+        "Metal Color": "Yellow and white",
+        "Earring Back Type": "Post; push back assumed",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1 CT (pair)",
+        "Setting": "Bezel and channel",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
+    "sku": "PJE74 (A)"
+  },
+  {
+    "id": 260,
+    "name": "Heart Cut Red Gemstone Bezel Earring Charms",
+    "slug": "pje103-a",
+    "category": "earrings",
+    "subCategory": "hoop-earring",
+    "isBestseller": false,
+    "isFeatured": false,
+    "price": 0,
+    "comparePrice": null,
+    "description": "",
+    "shortDescription": "",
+    "material": "",
+    "metal": "",
+    "brand": "Parvati Jewels",
+    "rating": 0,
+    "reviewCount": 0,
+    "size": "",
+    "stock": 20,
+    "image": "/assets/dummy-data/earring7.webp",
+    "additionalImages": [
+      "/assets/dummy-data/earring8.webp",
+      "/assets/dummy-data/earring9.webp"
+    ],
+    "specifications": {
+      "stone_shape": "Heart",
+      "productInformation": {
+        "Product Name": "Heart Cut Red Gemstone Bezel Earring Charms",
+        "Product Code": "PJE103 (A)",
+        "Product Type": "Earring charms",
+        "Product Style": "Heart Cut Red Gemstone Bezel",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Attachment loop; hoop not included",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "0 CT",
+        "Setting": "Not applicable",
+        "Color": "Not applicable",
+        "Clarity": "Not applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Heart Cut Red Gemstone Bezel Earring Charms",
+          "Product Code": "PJE103 (A)",
+          "Product Type": "Earring charms",
+          "Product Style": "Heart Cut Red Gemstone Bezel",
+          "Setting Type": "Bezel",
+          "Metal Color": "Yellow",
+          "Earring Back Type": "Attachment loop; hoop not included",
+          "Finish": "High polish"
+        },
+        "accentStones": {
+          "Total Weight": "0 CT",
+          "Setting": "Not applicable",
+          "Color": "Not applicable",
+          "Clarity": "Not applicable"
+        }
+      }
+    },
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Heart Cut Red Gemstone Bezel Earring Charms",
+        "Product Code": "PJE103 (A)",
+        "Product Type": "Earring charms",
+        "Product Style": "Heart Cut Red Gemstone Bezel",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow",
+        "Earring Back Type": "Attachment loop; hoop not included",
+        "Finish": "High polish"
+      },
+      "accentStones": {
+        "Total Weight": "0 CT",
+        "Setting": "Not applicable",
+        "Color": "Not applicable",
+        "Clarity": "Not applicable"
+      }
+    },
+    "sku": "PJE103 (A)"
   }
 ]
