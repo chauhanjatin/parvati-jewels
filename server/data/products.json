@@ -8073,7 +8073,7 @@
   },
   {
     "id": 99,
-    "name": "GBG-RD-26",
+    "name": "Interlinked Multi Band Round Cut Bangle",
     "slug": "gbg-rd-26",
     "category": "bracelets",
     "subCategory": null,
@@ -8097,14 +8097,71 @@
       "/assets/dummy-data/bracelet/GBG-RD-26/4.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Interlinked Multi Band Round Cut Bangle",
+        "Product Code": "GBG-RD-26",
+        "Product Type": "Bangle",
+        "Product Style": "Interlinked Multi Band",
+        "Bracelet Type": "Interlinked rigid bangle set",
+        "Setting Type": "Pavé Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches (56 MM diameter)",
+        "Clasp Type": "Not Applicable",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Interlinked Multi Band Round Cut Bangle",
+          "Product Code": "GBG-RD-26",
+          "Product Type": "Bangle",
+          "Product Style": "Interlinked Multi Band",
+          "Bracelet Type": "Interlinked rigid bangle set",
+          "Setting Type": "Pavé Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches (56 MM diameter)",
+          "Clasp Type": "Not Applicable",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Interlinked Multi Band Round Cut Bangle",
+        "Product Code": "GBG-RD-26",
+        "Product Type": "Bangle",
+        "Product Style": "Interlinked Multi Band",
+        "Bracelet Type": "Interlinked rigid bangle set",
+        "Setting Type": "Pavé Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches (56 MM diameter)",
+        "Clasp Type": "Not Applicable",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GBG-RD-26"
   },
   {
     "id": 100,
-    "name": "Baguette Round Cut Tennis Bracelet",
+    "name": "Slim Mixed Baguette and Round Tennis Bracelet",
     "slug": "pjbr-21-mix-bug-round",
     "category": "bracelets",
     "subCategory": null,
@@ -8129,78 +8186,69 @@
     "specifications": {
       "stone_shape": "Round",
       "productInformation": {
-        "Product Name": "Baguette Round Cut Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Baguette / Round Cut",
-        "Main Stones Color": "White",
+        "Product Name": "Slim Mixed Baguette and Round Tennis Bracelet",
+        "Product Code": "PJBR 21",
+        "Product Type": "Bracelet",
+        "Product Style": "Slim",
+        "Bracelet Type": "Flexible tennis bracelet",
         "Setting Type": "Prong Setting",
-        "Bracelet Style": "Mixed Cut Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Mixed Stone Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 2.68ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Baguette Round Cut Tennis Bracelet",
-          "Category": "Tennis Bracelet",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Baguette / Round Cut",
-          "Main Stones Color": "White",
+          "Product Name": "Slim Mixed Baguette and Round Tennis Bracelet",
+          "Product Code": "PJBR 21",
+          "Product Type": "Bracelet",
+          "Product Style": "Slim",
+          "Bracelet Type": "Flexible tennis bracelet",
           "Setting Type": "Prong Setting",
-          "Bracelet Style": "Mixed Cut Tennis Bracelet",
-          "Bracelet Type": "Flexible Link Bracelet",
-          "Bracelet Length": "7 inch",
-          "Clasp Type": "Box Clasp with Safety Lock",
-          "Head Type": "Mixed Stone Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
           "Finish": "High Polish"
         },
         "accentStones": {
-          "Total Weight": "Approx. 2.68ct",
-          "Setting": "Prong Setting",
-          "Color": "DE",
-          "Clarity": "VVS/VS"
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
         }
       }
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Baguette Round Cut Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Baguette / Round Cut",
-        "Main Stones Color": "White",
+        "Product Name": "Slim Mixed Baguette and Round Tennis Bracelet",
+        "Product Code": "PJBR 21",
+        "Product Type": "Bracelet",
+        "Product Style": "Slim",
+        "Bracelet Type": "Flexible tennis bracelet",
         "Setting Type": "Prong Setting",
-        "Bracelet Style": "Mixed Cut Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Mixed Stone Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 2.68ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       }
     },
     "sku": "PJBR 21 Mix Bug-Round"
   },
   {
     "id": 101,
-    "name": "Emerald Cut Tennis Bracelet",
+    "name": "East-West Emerald Cut Tennis Bracelet",
     "slug": "pjbr-201-emerald",
     "category": "bracelets",
     "subCategory": null,
@@ -8225,81 +8273,69 @@
     "specifications": {
       "stone_shape": "Emerald",
       "productInformation": {
-        "Product Name": "Emerald Cut Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Bracelet Style": "Classic Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Stone Orientation": "East-West",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Prong Basket Setting",
+        "Product Name": "East-West Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 201",
+        "Product Type": "Bracelet",
+        "Product Style": "East-West Emerald Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 6.75ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Emerald Cut Tennis Bracelet",
-          "Category": "Tennis Bracelet",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Emerald Cut",
-          "Main Stones Color": "White",
-          "Setting Type": "Prong Setting",
-          "Bracelet Style": "Classic Tennis Bracelet",
-          "Bracelet Type": "Flexible Link Bracelet",
-          "Stone Orientation": "East-West",
-          "Bracelet Length": "7 inch",
-          "Clasp Type": "Box Clasp with Safety Lock",
-          "Head Type": "Prong Basket Setting",
+          "Product Name": "East-West Emerald Cut Tennis Bracelet",
+          "Product Code": "PJBR 201",
+          "Product Type": "Bracelet",
+          "Product Style": "East-West Emerald Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
           "Finish": "High Polish"
         },
         "accentStones": {
-          "Total Weight": "Approx. 6.75ct",
-          "Setting": "Prong Setting",
-          "Color": "DE",
-          "Clarity": "VVS/VS"
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
         }
       }
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Emerald Cut Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Bracelet Style": "Classic Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Stone Orientation": "East-West",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Prong Basket Setting",
+        "Product Name": "East-West Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 201",
+        "Product Type": "Bracelet",
+        "Product Style": "East-West Emerald Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 6.75ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       }
     },
     "sku": "PJBR 201 Emerald"
   },
   {
     "id": 102,
-    "name": "Emerald Cut North-South Tennis Bracelet",
+    "name": "North-South Emerald Cut Tennis Bracelet",
     "slug": "pjbr-202-emerald",
     "category": "bracelets",
     "subCategory": null,
@@ -8324,81 +8360,69 @@
     "specifications": {
       "stone_shape": "Emerald",
       "productInformation": {
-        "Product Name": "Emerald Cut North-South Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Bracelet Style": "Classic Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Stone Orientation": "North-South",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Prong Basket Setting",
+        "Product Name": "North-South Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 202",
+        "Product Type": "Bracelet",
+        "Product Style": "North-South Emerald Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 8.25ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Emerald Cut North-South Tennis Bracelet",
-          "Category": "Tennis Bracelet",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Emerald Cut",
-          "Main Stones Color": "White",
-          "Setting Type": "Prong Setting",
-          "Bracelet Style": "Classic Tennis Bracelet",
-          "Bracelet Type": "Flexible Link Bracelet",
-          "Stone Orientation": "North-South",
-          "Bracelet Length": "7 inch",
-          "Clasp Type": "Box Clasp with Safety Lock",
-          "Head Type": "Prong Basket Setting",
+          "Product Name": "North-South Emerald Cut Tennis Bracelet",
+          "Product Code": "PJBR 202",
+          "Product Type": "Bracelet",
+          "Product Style": "North-South Emerald Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
           "Finish": "High Polish"
         },
         "accentStones": {
-          "Total Weight": "Approx. 8.25ct",
-          "Setting": "Prong Setting",
-          "Color": "DE",
-          "Clarity": "VVS/VS"
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
         }
       }
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Emerald Cut North-South Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Bracelet Style": "Classic Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Stone Orientation": "North-South",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Prong Basket Setting",
+        "Product Name": "North-South Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 202",
+        "Product Type": "Bracelet",
+        "Product Style": "North-South Emerald Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 8.25ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       }
     },
     "sku": "PJBR 202 Emerald"
   },
   {
     "id": 103,
-    "name": "Oval Cut North-South Tennis Bracelet",
+    "name": "Classic Oval Cut Tennis Bracelet",
     "slug": "pjbr-203-oval",
     "category": "bracelets",
     "subCategory": null,
@@ -8423,81 +8447,69 @@
     "specifications": {
       "stone_shape": "Oval",
       "productInformation": {
-        "Product Name": "Oval Cut North-South Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Oval Cut",
-        "Main Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Bracelet Style": "Classic Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Stone Orientation": "North-South",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Prong Basket Setting",
+        "Product Name": "Classic Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 203",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic Oval Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 7.75ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Oval Cut North-South Tennis Bracelet",
-          "Category": "Tennis Bracelet",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Oval Cut",
-          "Main Stones Color": "White",
-          "Setting Type": "Prong Setting",
-          "Bracelet Style": "Classic Tennis Bracelet",
-          "Bracelet Type": "Flexible Link Bracelet",
-          "Stone Orientation": "North-South",
-          "Bracelet Length": "7 inch",
-          "Clasp Type": "Box Clasp with Safety Lock",
-          "Head Type": "Prong Basket Setting",
+          "Product Name": "Classic Oval Cut Tennis Bracelet",
+          "Product Code": "PJBR 203",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic Oval Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
           "Finish": "High Polish"
         },
         "accentStones": {
-          "Total Weight": "Approx. 7.75ct",
-          "Setting": "Prong Setting",
-          "Color": "DE",
-          "Clarity": "VVS/VS"
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
         }
       }
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Oval Cut North-South Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Oval Cut",
-        "Main Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Bracelet Style": "Classic Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Stone Orientation": "North-South",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Prong Basket Setting",
+        "Product Name": "Classic Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 203",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic Oval Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 7.75ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       }
     },
     "sku": "PJBR 203 Oval"
   },
   {
     "id": 104,
-    "name": "Marquise Cut East-West Tennis Bracelet",
+    "name": "Marquise Cut Tennis Bracelet",
     "slug": "pjbr-204-marquise",
     "category": "bracelets",
     "subCategory": null,
@@ -8522,81 +8534,69 @@
     "specifications": {
       "stone_shape": "Marquise",
       "productInformation": {
-        "Product Name": "Marquise Cut East-West Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Marquise Cut",
-        "Main Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Bracelet Style": "Classic Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Stone Orientation": "East-West",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Prong Basket Setting",
+        "Product Name": "Marquise Cut Tennis Bracelet",
+        "Product Code": "PJBR 204",
+        "Product Type": "Bracelet",
+        "Product Style": "Marquise Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 7.8ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Marquise Cut East-West Tennis Bracelet",
-          "Category": "Tennis Bracelet",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Marquise Cut",
-          "Main Stones Color": "White",
-          "Setting Type": "Prong Setting",
-          "Bracelet Style": "Classic Tennis Bracelet",
-          "Bracelet Type": "Flexible Link Bracelet",
-          "Stone Orientation": "East-West",
-          "Bracelet Length": "7 inch",
-          "Clasp Type": "Box Clasp with Safety Lock",
-          "Head Type": "Prong Basket Setting",
+          "Product Name": "Marquise Cut Tennis Bracelet",
+          "Product Code": "PJBR 204",
+          "Product Type": "Bracelet",
+          "Product Style": "Marquise Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
           "Finish": "High Polish"
         },
         "accentStones": {
-          "Total Weight": "Approx. 7.8ct",
-          "Setting": "Prong Setting",
-          "Color": "DE",
-          "Clarity": "VVS/VS"
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
         }
       }
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Marquise Cut East-West Tennis Bracelet",
-        "Category": "Tennis Bracelet",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Marquise Cut",
-        "Main Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Bracelet Style": "Classic Tennis Bracelet",
-        "Bracelet Type": "Flexible Link Bracelet",
-        "Stone Orientation": "East-West",
-        "Bracelet Length": "7 inch",
-        "Clasp Type": "Box Clasp with Safety Lock",
-        "Head Type": "Prong Basket Setting",
+        "Product Name": "Marquise Cut Tennis Bracelet",
+        "Product Code": "PJBR 204",
+        "Product Type": "Bracelet",
+        "Product Style": "Marquise Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
         "Finish": "High Polish"
       },
       "accentStones": {
-        "Total Weight": "Approx. 7.8ct",
-        "Setting": "Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
       }
     },
     "sku": "PJBR 204 Marquise"
   },
   {
     "id": 105,
-    "name": "PJBR 205 Mix Oval-Round",
+    "name": "Oval and Round Cut Tennis Bracelet",
     "slug": "pjbr-205-mix-oval",
     "category": "bracelets",
     "subCategory": null,
@@ -8619,14 +8619,71 @@
       "/assets/dummy-data/bracelet/PJBR-205-Mix-Oval-Round/3.png"
     ],
     "specifications": {
-      "stone_shape": "Oval"
+      "stone_shape": "Oval",
+      "productInformation": {
+        "Product Name": "Oval and Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 205",
+        "Product Type": "Bracelet",
+        "Product Style": "Oval and Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Oval and Round Cut Tennis Bracelet",
+          "Product Code": "PJBR 205",
+          "Product Type": "Bracelet",
+          "Product Style": "Oval and Round Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Oval and Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 205",
+        "Product Type": "Bracelet",
+        "Product Style": "Oval and Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 205 Mix Oval-Round"
   },
   {
     "id": 106,
-    "name": "PJBR 206 Round",
+    "name": "Classic Round Cut Tennis Bracelet",
     "slug": "pjbr-206-round",
     "category": "bracelets",
     "subCategory": null,
@@ -8649,14 +8706,71 @@
       "/assets/dummy-data/bracelet/PJBR-206-Round/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Classic Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 206",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Round Cut Tennis Bracelet",
+          "Product Code": "PJBR 206",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic Round Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 206",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 206 Round"
   },
   {
     "id": 107,
-    "name": "PJBR 207 Mix OV-MQ",
+    "name": "Oval and Marquise Cut Tennis Bracelet",
     "slug": "pjbr-207-mix-ov-mq",
     "category": "bracelets",
     "subCategory": null,
@@ -8679,14 +8793,71 @@
       "/assets/dummy-data/bracelet/PJBR-207-Mix-OV-MQ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Oval and Marquise Cut Tennis Bracelet",
+        "Product Code": "PJBR 207",
+        "Product Type": "Bracelet",
+        "Product Style": "Oval and Marquise Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Oval and Marquise Cut Tennis Bracelet",
+          "Product Code": "PJBR 207",
+          "Product Type": "Bracelet",
+          "Product Style": "Oval and Marquise Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Oval and Marquise Cut Tennis Bracelet",
+        "Product Code": "PJBR 207",
+        "Product Type": "Bracelet",
+        "Product Style": "Oval and Marquise Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 207 Mix OV-MQ"
   },
   {
     "id": 108,
-    "name": "PJBR 208 Mix PE-MQ",
+    "name": "Pear and Marquise Cut Tennis Bracelet",
     "slug": "pjbr-208-mix-pe-mq",
     "category": "bracelets",
     "subCategory": null,
@@ -8709,14 +8880,71 @@
       "/assets/dummy-data/bracelet/PJBR-208-Mix-PE-MQ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Pear and Marquise Cut Tennis Bracelet",
+        "Product Code": "PJBR 208",
+        "Product Type": "Bracelet",
+        "Product Style": "Pear and Marquise Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Pear and Marquise Cut Tennis Bracelet",
+          "Product Code": "PJBR 208",
+          "Product Type": "Bracelet",
+          "Product Style": "Pear and Marquise Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Pear and Marquise Cut Tennis Bracelet",
+        "Product Code": "PJBR 208",
+        "Product Type": "Bracelet",
+        "Product Style": "Pear and Marquise Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 208 Mix PE-MQ"
   },
   {
     "id": 109,
-    "name": "PJBR 209 Mix EM-RD",
+    "name": "Emerald and Round Cut Tennis Bracelet",
     "slug": "pjbr-209-mix-em-rd",
     "category": "bracelets",
     "subCategory": null,
@@ -8739,14 +8967,71 @@
       "/assets/dummy-data/bracelet/PJBR-209-Mix-EM-RD/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Emerald and Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 209",
+        "Product Type": "Bracelet",
+        "Product Style": "Emerald and Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Emerald and Round Cut Tennis Bracelet",
+          "Product Code": "PJBR 209",
+          "Product Type": "Bracelet",
+          "Product Style": "Emerald and Round Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Emerald and Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 209",
+        "Product Type": "Bracelet",
+        "Product Style": "Emerald and Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 209 Mix EM-RD"
   },
   {
     "id": 110,
-    "name": "PJBR 210 Mix PE-RD",
+    "name": "Pear and Round Cut Tennis Bracelet",
     "slug": "pjbr-210-mix-pe-rd",
     "category": "bracelets",
     "subCategory": null,
@@ -8769,14 +9054,71 @@
       "/assets/dummy-data/bracelet/PJBR-210-Mix-PE-RD/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Pear and Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 210",
+        "Product Type": "Bracelet",
+        "Product Style": "Pear and Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Pear and Round Cut Tennis Bracelet",
+          "Product Code": "PJBR 210",
+          "Product Type": "Bracelet",
+          "Product Style": "Pear and Round Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Pear and Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 210",
+        "Product Type": "Bracelet",
+        "Product Style": "Pear and Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 210 Mix PE-RD"
   },
   {
     "id": 111,
-    "name": "PJBR 211 Oval",
+    "name": "Spaced Oval Cut Tennis Bracelet",
     "slug": "pjbr-211-oval",
     "category": "bracelets",
     "subCategory": null,
@@ -8799,14 +9141,71 @@
       "/assets/dummy-data/bracelet/PJBR-211-Oval/3.png"
     ],
     "specifications": {
-      "stone_shape": "Oval"
+      "stone_shape": "Oval",
+      "productInformation": {
+        "Product Name": "Spaced Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 211",
+        "Product Type": "Bracelet",
+        "Product Style": "Spaced Oval Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Spaced Oval Cut Tennis Bracelet",
+          "Product Code": "PJBR 211",
+          "Product Type": "Bracelet",
+          "Product Style": "Spaced Oval Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Spaced Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 211",
+        "Product Type": "Bracelet",
+        "Product Style": "Spaced Oval Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 211 Oval"
   },
   {
     "id": 112,
-    "name": "PJBR 212 Pear",
+    "name": "Pear Cut Tennis Bracelet",
     "slug": "pjbr-212-pear",
     "category": "bracelets",
     "subCategory": null,
@@ -8829,14 +9228,71 @@
       "/assets/dummy-data/bracelet/PJBR-212-Pear/3.png"
     ],
     "specifications": {
-      "stone_shape": "Pear"
+      "stone_shape": "Pear",
+      "productInformation": {
+        "Product Name": "Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 212",
+        "Product Type": "Bracelet",
+        "Product Style": "Pear Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Pear Cut Tennis Bracelet",
+          "Product Code": "PJBR 212",
+          "Product Type": "Bracelet",
+          "Product Style": "Pear Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 212",
+        "Product Type": "Bracelet",
+        "Product Style": "Pear Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 212 Pear"
   },
   {
     "id": 113,
-    "name": "PJBR 500 Round (CROWN)",
+    "name": "Round Crown Setting Tennis Bracelet",
     "slug": "pjbr-500-round",
     "category": "bracelets",
     "subCategory": null,
@@ -8859,14 +9315,71 @@
       "/assets/dummy-data/bracelet/PJBR-500-Round-(CROWN)/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Round Crown Setting Tennis Bracelet",
+        "Product Code": "PJBR 500",
+        "Product Type": "Bracelet",
+        "Product Style": "Round Crown Setting",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Crown prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Round Crown Setting Tennis Bracelet",
+          "Product Code": "PJBR 500",
+          "Product Type": "Bracelet",
+          "Product Style": "Round Crown Setting",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Crown prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Round Crown Setting Tennis Bracelet",
+        "Product Code": "PJBR 500",
+        "Product Type": "Bracelet",
+        "Product Style": "Round Crown Setting",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Crown prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 500 Round (CROWN)"
   },
   {
     "id": 114,
-    "name": "PJBR 501 Round",
+    "name": "Fine Round Cut Tennis Bracelet",
     "slug": "pjbr-501-round",
     "category": "bracelets",
     "subCategory": null,
@@ -8889,14 +9402,71 @@
       "/assets/dummy-data/bracelet/PJBR-501-Round/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Fine Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 501",
+        "Product Type": "Bracelet",
+        "Product Style": "Fine Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Fine Round Cut Tennis Bracelet",
+          "Product Code": "PJBR 501",
+          "Product Type": "Bracelet",
+          "Product Style": "Fine Round Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Fine Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 501",
+        "Product Type": "Bracelet",
+        "Product Style": "Fine Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 501 Round"
   },
   {
     "id": 115,
-    "name": "PJBR 506 Across-EM-BZ",
+    "name": "Across Set Emerald Cut Tennis Bracelet",
     "slug": "pjbr-506-across-em-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -8919,14 +9489,71 @@
       "/assets/dummy-data/bracelet/PJBR-506-Across-EM-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Across Set Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 506 Across-EM-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Across Set Emerald Cut Tennis Bracelet",
+          "Product Code": "PJBR 506 Across-EM-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Across Set",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Across Set Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 506 Across-EM-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 506 Across-EM-BZ"
   },
   {
     "id": 116,
-    "name": "PJBR 506 Across-OV-BZ",
+    "name": "Across Set Oval Cut Tennis Bracelet",
     "slug": "pjbr-506-across-ov-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -8949,9 +9576,66 @@
       "/assets/dummy-data/bracelet/PJBR-506-Across-OV-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Across Set Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 506 Across-OV-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Across Set Oval Cut Tennis Bracelet",
+          "Product Code": "PJBR 506 Across-OV-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Across Set",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Across Set Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 506 Across-OV-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 506 Across-OV-BZ"
   },
   {
@@ -8986,7 +9670,7 @@
   },
   {
     "id": 118,
-    "name": "PJBR 506 OV-BZ",
+    "name": "Classic Oval Cut Tennis Bracelet",
     "slug": "pjbr-506-ov-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -9009,14 +9693,71 @@
       "/assets/dummy-data/bracelet/PJBR-506-OV-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Classic Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 506 OV-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Oval Cut Tennis Bracelet",
+          "Product Code": "PJBR 506 OV-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 506 OV-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 506 OV-BZ"
   },
   {
     "id": 119,
-    "name": "PJBR 506 PE-BZ",
+    "name": "Pear Cut Bezel Tennis Bracelet",
     "slug": "pjbr-506-pe-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -9039,14 +9780,71 @@
       "/assets/dummy-data/bracelet/PJBR-506-PE-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Pear Cut Bezel Tennis Bracelet",
+        "Product Code": "PJBR 506 PE-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Pear Cut Bezel",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Pear Cut Bezel Tennis Bracelet",
+          "Product Code": "PJBR 506 PE-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Pear Cut Bezel",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Pear Cut Bezel Tennis Bracelet",
+        "Product Code": "PJBR 506 PE-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Pear Cut Bezel",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 506 PE-BZ"
   },
   {
     "id": 120,
-    "name": "PJBR 506 RD-BZ",
+    "name": "Round Cut Bezel Tennis Bracelet",
     "slug": "pjbr-506-rd-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -9069,14 +9867,71 @@
       "/assets/dummy-data/bracelet/PJBR-506-RD-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Round Cut Bezel Tennis Bracelet",
+        "Product Code": "PJBR 506 RD-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Round Cut Bezel",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Round Cut Bezel Tennis Bracelet",
+          "Product Code": "PJBR 506 RD-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Round Cut Bezel",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Round Cut Bezel Tennis Bracelet",
+        "Product Code": "PJBR 506 RD-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Round Cut Bezel",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 506 RD-BZ"
   },
   {
     "id": 121,
-    "name": "PJBR 508 Pear",
+    "name": "Classic Pear Cut Tennis Bracelet",
     "slug": "pjbr-508-pear",
     "category": "bracelets",
     "subCategory": null,
@@ -9099,14 +9954,71 @@
       "/assets/dummy-data/bracelet/PJBR-508-Pear/3.png"
     ],
     "specifications": {
-      "stone_shape": "Pear"
+      "stone_shape": "Pear",
+      "productInformation": {
+        "Product Name": "Classic Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 508",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic Pear Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Pear Cut Tennis Bracelet",
+          "Product Code": "PJBR 508",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic Pear Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 508",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic Pear Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 508 Pear"
   },
   {
     "id": 122,
-    "name": "PJBR 513 Pear",
+    "name": "East-West Pear Cut Tennis Bracelet",
     "slug": "pjbr-513-pear",
     "category": "bracelets",
     "subCategory": null,
@@ -9129,14 +10041,71 @@
       "/assets/dummy-data/bracelet/PJBR-513-Pear/3.png"
     ],
     "specifications": {
-      "stone_shape": "Pear"
+      "stone_shape": "Pear",
+      "productInformation": {
+        "Product Name": "East-West Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 513",
+        "Product Type": "Bracelet",
+        "Product Style": "East-West Pear Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "East-West Pear Cut Tennis Bracelet",
+          "Product Code": "PJBR 513",
+          "Product Type": "Bracelet",
+          "Product Style": "East-West Pear Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "East-West Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 513",
+        "Product Type": "Bracelet",
+        "Product Style": "East-West Pear Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 513 Pear"
   },
   {
     "id": 123,
-    "name": "PJBR 514 Round",
+    "name": "Continuous Round Cut Tennis Bracelet",
     "slug": "pjbr-514-round",
     "category": "bracelets",
     "subCategory": null,
@@ -9159,14 +10128,71 @@
       "/assets/dummy-data/bracelet/PJBR-514-Round/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Continuous Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 514",
+        "Product Type": "Bracelet",
+        "Product Style": "Continuous Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Continuous Round Cut Tennis Bracelet",
+          "Product Code": "PJBR 514",
+          "Product Type": "Bracelet",
+          "Product Style": "Continuous Round Cut",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Continuous Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 514",
+        "Product Type": "Bracelet",
+        "Product Style": "Continuous Round Cut",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 514 Round"
   },
   {
     "id": 124,
-    "name": "PJBR 516 MLT RD-PR-OVL-EM-MQ-CS",
+    "name": "Mixed Shape Tennis Bracelet",
     "slug": "pjbr-516-mlt-rd-pr",
     "category": "bracelets",
     "subCategory": null,
@@ -9189,14 +10215,71 @@
       "/assets/dummy-data/bracelet/PJBR-516-MLT RD-PR-OVL-EM-MQ-CS/3.png"
     ],
     "specifications": {
-      "stone_shape": "Cushion"
+      "stone_shape": "Cushion",
+      "productInformation": {
+        "Product Name": "Mixed Shape Tennis Bracelet",
+        "Product Code": "PJBR 516",
+        "Product Type": "Bracelet",
+        "Product Style": "Mixed Shape",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Mixed Shape Tennis Bracelet",
+          "Product Code": "PJBR 516",
+          "Product Type": "Bracelet",
+          "Product Style": "Mixed Shape",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Mixed Shape Tennis Bracelet",
+        "Product Code": "PJBR 516",
+        "Product Type": "Bracelet",
+        "Product Style": "Mixed Shape",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 516 MLT RD-PR-OVL-EM-MQ-CS"
   },
   {
     "id": 125,
-    "name": "PJBR 520 Across-OV-BZ",
+    "name": "Across Set Oval Cut Tennis Bracelet",
     "slug": "pjbr-520-across-ov-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -9219,9 +10302,66 @@
       "/assets/dummy-data/bracelet/PJBR-520-Across-OV-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Across Set Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 Across-OV-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Across Set Oval Cut Tennis Bracelet",
+          "Product Code": "PJBR 520 Across-OV-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Across Set",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Across Set Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 Across-OV-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 520 Across-OV-BZ"
   },
   {
@@ -9256,7 +10396,7 @@
   },
   {
     "id": 127,
-    "name": "PJBR 520 EM-BZ",
+    "name": "Classic Emerald Cut Tennis Bracelet",
     "slug": "pjbr-520-em-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -9279,14 +10419,71 @@
       "/assets/dummy-data/bracelet/PJBR-520-EM-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Classic Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 EM-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Emerald Cut Tennis Bracelet",
+          "Product Code": "PJBR 520 EM-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 EM-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 520 EM-BZ"
   },
   {
     "id": 128,
-    "name": "PJBR 520 OV-BZ",
+    "name": "Classic Oval Cut Tennis Bracelet",
     "slug": "pjbr-520-ov-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -9309,14 +10506,71 @@
       "/assets/dummy-data/bracelet/PJBR-520-OV-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Classic Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 OV-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Oval Cut Tennis Bracelet",
+          "Product Code": "PJBR 520 OV-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 OV-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 520 OV-BZ"
   },
   {
     "id": 129,
-    "name": "PJBR 520 PE-BZ",
+    "name": "Classic Pear Cut Tennis Bracelet",
     "slug": "pjbr-520-pe-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -9339,14 +10593,71 @@
       "/assets/dummy-data/bracelet/PJBR-520-PE-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Classic Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 PE-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Pear Cut Tennis Bracelet",
+          "Product Code": "PJBR 520 PE-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 PE-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 520 PE-BZ"
   },
   {
     "id": 130,
-    "name": "PJBR 520 RD-BZ",
+    "name": "Classic Round Cut Tennis Bracelet",
     "slug": "pjbr-520-rd-bz",
     "category": "bracelets",
     "subCategory": null,
@@ -9369,14 +10680,71 @@
       "/assets/dummy-data/bracelet/PJBR-520-RD-BZ/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Classic Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 RD-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Round Cut Tennis Bracelet",
+          "Product Code": "PJBR 520 RD-BZ",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Bezel Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 520 RD-BZ",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Bezel Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 520 RD-BZ"
   },
   {
     "id": 131,
-    "name": "PJBR 521 Across-EM",
+    "name": "Across Set Emerald Cut Tennis Bracelet",
     "slug": "pjbr-521-across-em",
     "category": "bracelets",
     "subCategory": null,
@@ -9399,14 +10767,71 @@
       "/assets/dummy-data/bracelet/PJBR-521-Across-EM/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Across Set Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 521 Across-EM",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Across Set Emerald Cut Tennis Bracelet",
+          "Product Code": "PJBR 521 Across-EM",
+          "Product Type": "Bracelet",
+          "Product Style": "Across Set",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Across Set Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 521 Across-EM",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 521 Across-EM"
   },
   {
     "id": 132,
-    "name": "PJBR 521 Emerald",
+    "name": "Classic Emerald Cut Tennis Bracelet",
     "slug": "pjbr-521-emerald",
     "category": "bracelets",
     "subCategory": null,
@@ -9429,14 +10854,71 @@
       "/assets/dummy-data/bracelet/PJBR-521-Emerald/3.png"
     ],
     "specifications": {
-      "stone_shape": "Emerald"
+      "stone_shape": "Emerald",
+      "productInformation": {
+        "Product Name": "Classic Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 521",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Emerald Cut Tennis Bracelet",
+          "Product Code": "PJBR 521",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Emerald Cut Tennis Bracelet",
+        "Product Code": "PJBR 521",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 521 Emerald"
   },
   {
     "id": 133,
-    "name": "PJBR 522 across Oval",
+    "name": "Across Set Oval Cut Tennis Bracelet",
     "slug": "pjbr-522-across-oval",
     "category": "bracelets",
     "subCategory": null,
@@ -9459,14 +10941,71 @@
       "/assets/dummy-data/bracelet/PJBR-522-across-Oval/3.png"
     ],
     "specifications": {
-      "stone_shape": "Oval"
+      "stone_shape": "Oval",
+      "productInformation": {
+        "Product Name": "Across Set Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 522",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Across Set Oval Cut Tennis Bracelet",
+          "Product Code": "PJBR 522",
+          "Product Type": "Bracelet",
+          "Product Style": "Across Set",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Across Set Oval Cut Tennis Bracelet",
+        "Product Code": "PJBR 522",
+        "Product Type": "Bracelet",
+        "Product Style": "Across Set",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 522 across Oval"
   },
   {
     "id": 134,
-    "name": "PJBR 523 Pear",
+    "name": "Classic Pear Cut Tennis Bracelet",
     "slug": "pjbr-523-pear",
     "category": "bracelets",
     "subCategory": null,
@@ -9489,14 +11028,71 @@
       "/assets/dummy-data/bracelet/PJBR-523-Pear/3.png"
     ],
     "specifications": {
-      "stone_shape": "Pear"
+      "stone_shape": "Pear",
+      "productInformation": {
+        "Product Name": "Classic Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 523",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Pear Cut Tennis Bracelet",
+          "Product Code": "PJBR 523",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Pear Cut Tennis Bracelet",
+        "Product Code": "PJBR 523",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 523 Pear"
   },
   {
     "id": 135,
-    "name": "PJBR 524 Round",
+    "name": "Classic Round Cut Tennis Bracelet",
     "slug": "pjbr-524-round",
     "category": "bracelets",
     "subCategory": null,
@@ -9519,14 +11115,71 @@
       "/assets/dummy-data/bracelet/PJBR-524-Round/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Classic Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 524",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Classic Round Cut Tennis Bracelet",
+          "Product Code": "PJBR 524",
+          "Product Type": "Bracelet",
+          "Product Style": "Classic",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Classic Round Cut Tennis Bracelet",
+        "Product Code": "PJBR 524",
+        "Product Type": "Bracelet",
+        "Product Style": "Classic",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 524 Round"
   },
   {
     "id": 136,
-    "name": "PJBR 525 MLT",
+    "name": "Station Style Mixed Shape Tennis Bracelet",
     "slug": "pjbr-525-mlt",
     "category": "bracelets",
     "subCategory": null,
@@ -9549,9 +11202,66 @@
       "/assets/dummy-data/bracelet/PJBR-525-MLT/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Station Style Mixed Shape Tennis Bracelet",
+        "Product Code": "PJBR 525",
+        "Product Type": "Bracelet",
+        "Product Style": "Station Style",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Station Style Mixed Shape Tennis Bracelet",
+          "Product Code": "PJBR 525",
+          "Product Type": "Bracelet",
+          "Product Style": "Station Style",
+          "Bracelet Type": "Flexible tennis bracelet",
+          "Setting Type": "Prong Setting",
+          "Metal Color": "Yellow Gold",
+          "Bracelet Length": "7 Inches",
+          "Clasp Type": "Box clasp with safety catch",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Station Style Mixed Shape Tennis Bracelet",
+        "Product Code": "PJBR 525",
+        "Product Type": "Bracelet",
+        "Product Style": "Station Style",
+        "Bracelet Type": "Flexible tennis bracelet",
+        "Setting Type": "Prong Setting",
+        "Metal Color": "Yellow Gold",
+        "Bracelet Length": "7 Inches",
+        "Clasp Type": "Box clasp with safety catch",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "PJBR 525 MLT"
   },
   {
