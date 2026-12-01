@@ -6,7 +6,7 @@ import diamondHero from "../assets/diamond-heroimg.png";
 import bestsellerTag from "../assets/bestsellers.png";
 import { fetchJson } from "../lib/api";
 import Loader from "./Loader";
-import { productImageUrl } from "../lib/productImage";
+import { productImageUrl, getDummyFallbackImage } from "../lib/productImage";
 import {
   DIAMOND_SHAPE_TABS,
   getProductShapes,
@@ -187,16 +187,18 @@ function Diamond() {
                         <img src={bestsellerTag} alt="bestsellerTag" className="md:w-[70px] w-[119px] lg:w-auto h-auto" />
                       </div>
                     )}
-                    {product.primaryImage ? (
-                      <img
-                        src={productImageUrl(product.primaryImage)}
-                        alt={product.name}
-                        className="object-cover h-[280px] mix-blend-multiply group-hover:scale-110 transition-transform duration-500 w-full"
-                        onLoad={() => isotopeRef.current?.layout()}
-                      />
-                    ) : (
-                      <div className="w-full h-[250px] bg-gray-100 flex items-center justify-center text-gray-400">No Image</div>
-                    )}
+                    <img
+                      src={product.primaryImage ? productImageUrl(product.primaryImage) : getDummyFallbackImage(product.category)}
+                      alt={product.name}
+                      className="object-cover h-[280px] mix-blend-multiply group-hover:scale-110 transition-transform duration-500 w-full"
+                      onLoad={() => isotopeRef.current?.layout()}
+                      onError={(e) => {
+                        const fallback = getDummyFallbackImage(product.category);
+                        if (e.currentTarget.getAttribute('src') !== fallback) {
+                          e.currentTarget.src = fallback;
+                        }
+                      }}
+                    />
                   </Link>
                   <h3 className="text-center text-[13px] md:text-[14px] 2xl:text-[16px] text-[#1A1A1A] uppercase truncate font-medium">{product.name}</h3>
                 </div>

@@ -4,7 +4,7 @@ import CTA from "./CTA";
 import ScrollReveal from "./ScrollReveal";
 import { fetchJson } from "../lib/api";
 import Loader from "./Loader";
-import { productImageUrl } from "../lib/productImage";
+import { productImageUrl, getDummyFallbackImage } from "../lib/productImage";
 
 const METAL_OPTIONS = [
   {
@@ -88,10 +88,14 @@ function Productdetails({ setInquiryState }) {
   if (!product)
     return <div className="py-20 text-center text-xl">Product not found.</div>;
 
+  const fallbackDummyImg = getDummyFallbackImage(
+    product.category?.parent?.slug || product.category?.slug,
+  );
+
   const images =
     product.images && product.images.length > 0
       ? product.images
-      : [{ imageUrl: "" }];
+      : [{ imageUrl: fallbackDummyImg }];
 
   const productDetails =
     product.productDetails ||
@@ -196,8 +200,17 @@ function Productdetails({ setInquiryState }) {
           >
             <div className="w-full 2xl:h-[600px] xl:h-[655px] lg:h-[465px] md:h-[495px] h-[260px] flex items-center justify-center overflow-hidden md:mb-8 mb-5">
               <img
-                src={productImageUrl(images[activeIndex]?.imageUrl)}
+                src={
+                  images[activeIndex]?.imageUrl
+                    ? productImageUrl(images[activeIndex].imageUrl)
+                    : fallbackDummyImg
+                }
                 alt="Main product view"
+                onError={(e) => {
+                  if (e.currentTarget.getAttribute("src") !== fallbackDummyImg) {
+                    e.currentTarget.src = fallbackDummyImg;
+                  }
+                }}
                 className="w-full h-full object-cover transition-opacity duration-500"
               />
             </div>
@@ -238,8 +251,20 @@ function Productdetails({ setInquiryState }) {
                     onClick={() => setActiveIndex(index)}
                   >
                     <img
-                      src={productImageUrl(item.imageUrl)}
+                      src={
+                        item.imageUrl
+                          ? productImageUrl(item.imageUrl)
+                          : fallbackDummyImg
+                      }
                       alt={`Thumbnail ${index + 1}`}
+                      onError={(e) => {
+                        if (
+                          e.currentTarget.getAttribute("src") !==
+                          fallbackDummyImg
+                        ) {
+                          e.currentTarget.src = fallbackDummyImg;
+                        }
+                      }}
                       className="w-full 2xl:h-[134px] xl:h-[110px] md:h-[105px] h-[56px] object-cover"
                     />
                   </div>

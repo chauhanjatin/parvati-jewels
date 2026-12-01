@@ -5,7 +5,7 @@ import ScrollReveal from './ScrollReveal'
 import bestsellerTag from '../assets/bestsellers.png'
 import { fetchJson } from '../lib/api'
 import Loader from './Loader'
-import { productImageUrl } from '../lib/productImage'
+import { productImageUrl, getDummyFallbackImage } from '../lib/productImage'
 import { getSubCategories } from '../lib/categoryStructure'
 
 import ringsBanner from '../assets/ring-heroimg.png'
@@ -183,11 +183,17 @@ function Productlist() {
                         <img src={bestsellerTag} alt="bestsellerTag" />
                       </div>
                     )}
-                    {product.primaryImage ? (
-                      <img src={productImageUrl(product.primaryImage)} alt={product.name} className="object-cover mix-blend-multiply group-hover:scale-110 transition-transform duration-500 h-[280px] w-full" />
-                    ) : (
-                      <div className="w-full h-[250px] bg-gray-100 flex items-center justify-center text-gray-400">No Image</div>
-                    )}
+                    <img
+                      src={product.primaryImage ? productImageUrl(product.primaryImage) : getDummyFallbackImage(product.category || categorySlug)}
+                      alt={product.name}
+                      onError={(e) => {
+                        const fallback = getDummyFallbackImage(product.category || categorySlug);
+                        if (e.currentTarget.getAttribute('src') !== fallback) {
+                          e.currentTarget.src = fallback;
+                        }
+                      }}
+                      className="object-cover mix-blend-multiply group-hover:scale-110 transition-transform duration-500 h-[280px] w-full"
+                    />
                   </Link>
                   <h3 className="text-center text-[16px] 2xl:text-[20px] text-[#1A1A1A] capitalize">
                     {product.productDetails?.productInformation?.['Product Name'] || product.name}

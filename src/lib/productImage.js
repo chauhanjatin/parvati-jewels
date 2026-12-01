@@ -36,3 +36,13 @@ export function productImageUrl(url) {
   return normalized;
 }
 
+/** Category-aware dummy image fallback when a product has no image yet. */
+export function getDummyFallbackImage(category) {
+  const cat = String(category || '').toLowerCase();
+  if (cat.includes('pendant')) return '/assets/dummy-data/pendant1.webp';
+  if (cat.includes('earring')) return '/assets/dummy-data/earring1.webp';
+  if (cat.includes('bracelet')) return '/assets/dummy-data/bracelet1.webp';
+  if (cat.includes('necklace')) return '/assets/dummy-data/necklace1.webp';
+  return '/assets/dummy-data/ring1.webp';
+}
+

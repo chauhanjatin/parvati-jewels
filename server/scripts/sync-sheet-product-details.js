@@ -1062,148 +1062,1116 @@ const RAW_CSV = `,,,,,,
 ,,,,,,
 ,,halo pendant,,,,
 ,,,,,,
-,PJR 594 Round,,,,,
+,PJP 111 Blue CS,,,,,
 ,,,,,,
-,,Product Name,Emerald Cut Blue Gemstone Halo Pendant,,ASSENT STONES,
-,,Category,Gemstone Pendant,,TOTAL WEIGHT ,Approx. 3.32CT
-,,Metal Colour,White Metal,,SETTING ,Bezel / Channel Setting
+,,Product Name,Emerald Cut Blue Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 3.32CT
+,,Metal Colour,White Gold / Platinum,,SETTING ,Bezel / Channel Setting
 ,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
 ,,Main Stone,Emerald Cut,,CLARITY,VVS/VS
 ,,Main Stone Color,White,,,
+,,Side Stone Shape,Baguette / Trapezoid Cut,,,
 ,,Side Stones Color,Blue,,,
 ,,Setting Type,Bezel / Channel Setting,,,
-,,Pendant Style,Halo Pendant,,,
-,,Pendant Shape,Octagonal,,,
-,,Bail Type,Tapered Bail,,,
-,,Head Size,8.5 × 6.0 mm,,,
-,,Head Type,Bezel Setting,,,
+,,Pendant Style,Art Deco Halo,,,
+,,Bail Type,Plain Polished Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
 ,,Finish,High Polish,,,
+,,,,,,
 ,,,,,,
 ,,,,,,
 ,PJP 111 Emerald,,,,,
 ,,,,,,
-,,Product Name,Emerald Cut Baguette Halo Pendant,,ASSENT STONES,
-,,Category,Halo Pendant,,TOTAL WEIGHT ,Approx. 3.32CT
+,,Product Name,Emerald Cut Art Deco Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 3.32CT
 ,,Metal Colour,Yellow Gold,,SETTING ,Bezel / Channel Setting
 ,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
 ,,Main Stone,Emerald Cut,,CLARITY,VVS/VS
 ,,Main Stone Color,White,,,
+,,Side Stone Shape,Baguette / Trapezoid Cut,,,
 ,,Side Stones Color,White,,,
 ,,Setting Type,Bezel / Channel Setting,,,
-,,Pendant Style,Halo Pendant,,,
-,,Pendant Shape,Octagonal,,,
-,,Bail Type,Tapered Bail,,,
-,,Head Size,8.5 × 6.0 mm,,,
-,,Head Type,Bezel Setting,,,
+,,Pendant Style,Art Deco Halo,,,
+,,Bail Type,Plain Polished Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
 ,,Finish,High Polish,,,
+,,,,,,
 ,,,,,,
 ,PJP 202 Cushion,,,,,
 ,,,,,,
-,,Product Name,Cushion Cut Round Halo Pendant,,ASSENT STONES,
-,,Category,Halo Pendant,,TOTAL WEIGHT ,Approx. 0.717CT
-,,Metal Colour,Yellow Gold,,SETTING ,Prong Setting
+,,Product Name,Cushion Cut Classic Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 717CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
 ,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
 ,,Main Stone,Cushion Cut,,CLARITY,VVS/VS
 ,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
 ,,Side Stones Color,White,,,
 ,,Setting Type,Prong Setting,,,
-,,Pendant Style,Classic Halo Pendant,,,
-,,Pendant Shape,Cushion,,,
+,,Pendant Style,Classic Halo,,,
 ,,Bail Type,Stone Set Decorative Bail,,,
-,,Chain Style,Cable Chain,,,
-,,Head Type,Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
 ,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
 ,,,,,,
 ,PJP 203 Cushion,,,,,
 ,,,,,,
-,,Product Name,Cushion Cut Classic Halo Pendant,,ASSENT STONES,
-,,Category,Halo Pendant,,TOTAL WEIGHT ,Approx. 0.717CT
-,,Metal Colour,Yellow Gold,,SETTING ,bezel/Prong Setting
+,,Product Name,Cushion Cut Floral Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 717CT
+,,Metal Colour,Yellow Gold,,SETTING ,Bezel / Prong Setting
 ,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
 ,,Main Stone,Cushion Cut,,CLARITY,VVS/VS
 ,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
 ,,Side Stones Color,White,,,
-,,Setting Type,bezel/Prong Setting,,,
-,,Pendant Style,Classic Halo,,,
-,,Pendant Shape,Cushion,,,
+,,Setting Type,Bezel / Prong Setting,,,
+,,Pendant Style,Floral Halo,,,
 ,,Bail Type,Stone Set Decorative Bail,,,
-,,Chain Style,Cable Chain,,,
-,,Head Type,bezel/Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
 ,,Finish,High Polish,,,
+,,,,,,
 ,,,,,,
 ,PJP 204 Emerald,,,,,
 ,,,,,,
-,,Product Name,Emerald Cut Classic Halo Pendant,,ASSENT STONES,
-,,Category,Halo Pendant,,TOTAL WEIGHT ,Approx. 0.74CT
-,,Metal Colour,Yellow Gold,,SETTING ,Prong Setting
+,,Product Name,Emerald Cut Classic Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 74CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / PAVE Setting
 ,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
 ,,Main Stone,Emerald Cut,,CLARITY,VVS/VS
 ,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
 ,,Side Stones Color,White,,,
 ,,Setting Type,Prong Setting,,,
 ,,Pendant Style,Classic Halo,,,
-,,Pendant Shape,Rectangular,,,
 ,,Bail Type,Stone Set Decorative Bail,,,
-,,Chain Style,Cable Chain,,,
-,,Head Type,Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
 ,,Finish,High Polish,,,
-,,,,,,
 ,,,,,,
 ,,,,,,
 ,PJP 205 Emerald,,,,,
 ,,,,,,
-,,Product Name,Emerald Cut Decorative Halo Pendant,,ASSENT STONES,
-,,Category,Halo Pendant,,TOTAL WEIGHT ,Approx. 0.74CT
-,,Metal Colour,Yellow Gold,,SETTING ,bezel / Prong Setting
+,,Product Name,Emerald Cut Floral Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 74CT
+,,Metal Colour,Yellow Gold,,SETTING ,Bezel / Prong Setting
 ,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
 ,,Main Stone,Emerald Cut,,CLARITY,VVS/VS
 ,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
 ,,Side Stones Color,White,,,
-,,Setting Type,bezel / Prong Setting,,,
-,,Pendant Style,Classic Halo,,,
-,,Pendant Shape,Rectangular,,,
+,,Setting Type,Bezel / Prong Setting,,,
+,,Pendant Style,Floral Halo,,,
 ,,Bail Type,Stone Set Decorative Bail,,,
-,,Chain Style,Cable Chain,,,
-,,Head Type,bezel / Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
 ,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
 ,,,,,,
 ,PJP 206 Oval,,,,,
 ,,,,,,
-,,Product Name,Oval Cut Classic Halo Pendant,,ASSENT STONES,
-,,Category,Halo Pendant,,TOTAL WEIGHT ,Approx. 0.395CT
-,,Metal Colour,Yellow Gold,,SETTING ,Prong Setting
+,,Product Name,Oval Cut Classic Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 0.395CT
+,,Metal Colour,Yellow Gold,,SETTING ,PRONG / PAVE SETTING
 ,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
 ,,Main Stone,Oval Cut,,CLARITY,VVS/VS
 ,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
 ,,Side Stones Color,White,,,
 ,,Setting Type,Prong Setting,,,
 ,,Pendant Style,Classic Halo,,,
-,,Pendant Shape,Oval,,,
+,,Stone Orientation,North–South (Vertical),,,
+,,Gallery Style,Open Gallery,,,
 ,,Bail Type,Stone Set Decorative Bail,,,
-,,Chain Style,Cable Chain,,,
-,,Head Type,Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
 ,,Finish,High Polish,,,
 ,,,,,,
 ,,,,,,
 ,PJP 207 Oval,,,,,
 ,,,,,,
-,,Product Name,Oval Cut Floral Halo Pendant,,ASSENT STONES,
-,,Category,Halo Pendant,,TOTAL WEIGHT ,Approx. 0.395CT
-,,Metal Colour,Yellow Gold,,SETTING ,bezel / Prong Setting
+,,Product Name,Oval Cut Floral Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 0.395CT
+,,Metal Colour,Yellow Gold,,SETTING ,Bezel / Prong Setting
 ,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
 ,,Main Stone,Oval Cut,,CLARITY,VVS/VS
 ,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
 ,,Side Stones Color,White,,,
-,,Setting Type,bezel / Prong Setting,,,
+,,Setting Type,Bezel / Prong Setting,,,
 ,,Pendant Style,Floral Halo,,,
-,,Pendant Shape,Oval,,,
 ,,Bail Type,Stone Set Decorative Bail,,,
-,,Chain Style,Cable Chain,,,
-,,Head Type,bezel / Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
 ,,Finish,High Polish,,,
 ,,,,,,
 ,,,,,,
-,,earring,,,,
+,,,,,,
+,PJP 208 Pear,,,,,
+,,,,,,
+,,Product Name,Pear Cut Classic Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 0.455CT
+,,Metal Colour,Yellow Gold,,SETTING ,PRONG / PAVE SETTING
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Pear Cut,,CLARITY,VVS/VS
+,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,PJP 209 Pear,,,,,
+,,,,,,
+,,Product Name,Pear Cut Floral Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 0.455CT
+,,Metal Colour,Yellow Gold,,SETTING ,Bezel / Prong Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Pear Cut,,CLARITY,VVS/VS
+,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Bezel / Prong Setting,,,
+,,Pendant Style,Floral Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,PJP 210 Round,,,,,
+,,,,,,
+,,Product Name,Round Cut Classic Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 0.46CT
+,,Metal Colour,Yellow Gold,,SETTING ,PRONG / PAVE SETTING
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Round Brilliant Cut,,CLARITY,VVS/VS
+,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,PJP 211 Round,,,,,
+,,,,,,
+,,Product Name,Round Cut Floral Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 0.46CT
+,,Metal Colour,Yellow Gold,,SETTING ,Bezel / Prong Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Round Brilliant Cut,,CLARITY,VVS/VS
+,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Bezel / Prong Setting,,,
+,,Pendant Style,Floral Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,PJP140,,,,,
+,,,,,,
+,,Product Name,Oval Cut Vintage Art Deco Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 0.699CT
+,,Metal Colour,Yellow Gold,,SETTING ,Bezel / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Oval Cut,,CLARITY,VVS/VS
+,,Main Stone Color,White,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Bezel / Pavé Setting,,,
+,,Pendant Style,Vintage Art Deco Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,PJP144,,,,,
+,,,,,,
+,,Product Name,Heart Cut Blue Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 6.33CT
+,,Metal Colour,White Gold / Platinum,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Heart Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Deep Blue,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Heart Halo,,,
+,,Bail Type,Plain Round Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,GPD-1RAD-150,,,,,
+,,,,,,
+,,Product Name,Emerald Cut Green Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 1.261CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Emerald Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Green,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,GPD-1OV-133,,,,,
+,,,,,,
+,,Product Name,Oval Cut Pink Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 1.224CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Oval Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Pink,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,GPD-1OV-134,,,,,
+,,,,,,
+,,Product Name,Oval Cut Pink Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 1.204CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Oval Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Pink,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,GPD-1OV-136,,,,,
+,,,,,,
+,,Product Name,Oval Cut Yellow Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 1.064CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Oval Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Yellow,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,GPD-1OV-145,,,,,
+,,,,,,
+,,Product Name,Oval Cut Yellow Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 1.821CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Oval Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Yellow,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,GPD-1OV-149,,,,,
+,,,,,,
+,,Product Name,Oval Cut Green Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 1.281CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Oval Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Green,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,GPD-1OV-154,,,,,
+,,,,,,
+,,Product Name,Oval Cut Yellow Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 1.083CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Oval Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Yellow,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,GPD-1PE-146,,,,,
+,,,,,,
+,,Product Name,Oval Cut Yellow Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 1.253CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Oval Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Yellow,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,GPD-1PE-147,,,,,
+,,,,,,
+,,Product Name,Pear Cut Green Gemstone Halo Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 1.223CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Main Stone,Pear Cut,,CLARITY,VVS/VS
+,,Main Stone Color,Green,,,
+,,Side Stone Shape,Round Cut,,,
+,,Side Stones Color,White,,,
+,,Setting Type,Prong / Pavé Setting,,,
+,,Pendant Style,Classic Halo,,,
+,,Bail Type,Stone Set Decorative Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,,,CROSS PENDANT,,,
+,,,,,,
+,,,,,,
+,PJP 53 CROSS,,,,,
+,,,,,,
+,,Product Name,Saint Benedict Jesus Crucifix Cross Pendant,,ASSENT STONES,
+,,Category,Religious Pendant,,TOTAL WEIGHT ,0
+,,Gender,Unisex,,SETTING ,NONE
+,,Metal Colour,Yellow Gold,,COLOR,N/A
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,CLARITY,N/A
+,,Pendant Shape,Cross,,,
+,,Pendant Style,Religious Crucifix,,,
+,,Design,Jesus Christ with Saint Benedict Medal,,,
+,,Stone Type,No Stone,,,
+,,Setting Type,None,,,
+,,Bail Type,Plain Tapered Bail,,,
+,,Finish,High Polish with Engraved Detailing,,,
+,,Chain Type,Heavy-Duty Chain (Recommended),,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Clasp Type,Heavy-Duty Trigger Clasp (Recommended),,,
+,,,,,,
+,,,,,,
+,,,,,,
+,PJP 212 Round,,,,,
+,,,,,,
+,,Product Name,Round Cut Diamond Cross Pendant Necklace,,ASSENT STONES,
+,,Category,Pendant Necklace,,TOTAL WEIGHT ,Approx. 0.29-1.10CT
+,,Metal Colour,Yellow Gold,,SETTING ,Prong / Pavé Setting
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,COLOR,DE
+,,Stone Shape,Round Brilliant Cut,,CLARITY,VVS/VS
+,,Stone Color,White,,,
+,,Color Grade,DE,,,
+,,Clarity,VVS/VS,,,
+,,Setting Type,Prong Setting,,,
+,,Pendant Shape,Cross,,,
+,,Pendant Style,Religious Diamond Cross,,,
+,,Bail Type,Hidden Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inches (45.72 cm),,,
+,,Chain Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Weight 9KT,1.89 GM,,,
+,,Chain Weight 14KT,2.20 GM,,,
+,,Chain Weight 18KT,2.63 GM,,,
+,,Chain Weight Platinum,3.43 GM,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Finish,High Polish,,,
+,,,,,,
+,,,,,,
+,PJP 213 LC1,,,,,
+,,,,,,
+,,Product Name,Round Diamond Ribbon Cross Pendant,,ASSENT STONES,
+,,Product Code,PJP 213 LC1,,TOTAL WEIGHT ,Approx. 0.24CT
+,,Product Type,Pendant Necklace,,SETTING ,Prong / Pavé Setting
+,,Design Style,Ribbon Cross,,COLOR,DE
+,,Pendant Shape,Cross,,CLARITY,VVS/VS
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Setting Type,Prong & Pavé Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,PJP 213 LC2,,,,,
+,,,,,,
+,,Product Name,Pavé Diamond Ribbon Cross Pendant,,ASSENT STONES,
+,,Product Code,PJP 213 LC2,,TOTAL WEIGHT ,Approx. 0.21CT
+,,Product Type,Pendant Necklace,,SETTING ,Prong / Pavé Setting
+,,Design Style,Twisted Ribbon Cross,,COLOR,DE
+,,Pendant Shape,Cross,,CLARITY,VVS/VS
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Setting Type,Pavé Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,PJP 213 LC3,,,,,
+,,,,,,
+,,Product Name,Plain Polished Ribbon Cross Pendant,,ASSENT STONES,
+,,Product Code,PJP 213 LC3,,TOTAL WEIGHT ,0.00CT
+,,Product Type,Pendant Necklace,,SETTING ,Not Applicable
+,,Design Style,Twisted Ribbon Cross,,COLOR,N/A
+,,Pendant Shape,Cross,,CLARITY,N/A
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,No Stone,,,
+,,Setting Type,Not Applicable,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,PJP 213 LC4,,,,,
+,,,,,,
+,,Product Name,Solitaire Diamond Ribbon Cross Pendant,,ASSENT STONES,
+,,Product Code,PJP 213 LC4,,TOTAL WEIGHT ,Approx. 0.07.CT
+,,Product Type,Pendant Necklace,,SETTING ,Prong Setting
+,,Design Style,Twisted Ribbon Cross,,COLOR,DE
+,,Pendant Shape,Cross,,CLARITY,VVS/VS
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Setting Type,Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,PJP 215 A15 (1),,,,,
+,,,,,,
+,,Product Name,Round Diamond Classic Cross Pendant,,ASSENT STONES,
+,,Product Code,PJP 215 A15 (1),,TOTAL WEIGHT ,Approx. 0.114 CT
+,,Product Type,Pendant Necklace,,SETTING ,Prong Setting
+,,Design Style,Classic Diamond Cross,,COLOR,DE
+,,Pendant Shape,Cross,,CLARITY,VVS/VS
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Setting Type,Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,PJP 215 A15 (2),,,,,
+,,,,,,
+,,Product Name,Round Diamond Classic Cross Pendant,,ASSENT STONES,
+,,Product Code,PJP 215 A15 (2),,TOTAL WEIGHT ,Approx. 0.144 CT
+,,Product Type,Pendant Necklace,,SETTING ,Prong Setting
+,,Design Style,Classic Diamond Cross,,COLOR,DE
+,,Pendant Shape,Cross,,CLARITY,VVS/VS
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Setting Type,Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,PJP 215 A15 (3),,,,,
+,,,,,,
+,,Product Name,Round Diamond Classic Cross Pendant,,ASSENT STONES,
+,,Product Code,PJP 215 A15 (3),,TOTAL WEIGHT ,Approx. 0.18CT
+,,Product Type,Pendant Necklace,,SETTING ,Prong Setting
+,,Design Style,Classic Diamond Cross,,COLOR,DE
+,,Pendant Shape,Cross,,CLARITY,VVS/VS
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Setting Type,Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,PJP101 christopher,,,,,
+,,,,,,
+,,Product Name,Saint Christopher Round Diamond Medallion Pendant,,ASSENT STONES,
+,,Product Code,Not Provided,,TOTAL WEIGHT ,Approx. 0.148CT
+,,Product Type,Pendant Necklace,,SETTING ,Bead Setting
+,,Design Style,Religious Medallion,,COLOR,DE
+,,Pendant Shape,Round,,CLARITY,VVS/VS
+,,Pendant Size,15 mm,,,
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish & Textured Relief,,,
+,,Setting Type,Bead Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,PJP110,,,,,
+,,,,,,
+,,Product Name,Saint Christopher Round Diamond Medallion Pendant,,ASSENT STONES,
+,,Product Code,Not Provided,,TOTAL WEIGHT ,Approx. 0.148CT
+,,Product Type,Pendant Necklace,,SETTING ,Bead Setting
+,,Design Style,Religious Medallion,,COLOR,DE
+,,Pendant Shape,Round,,CLARITY,VVS/VS
+,,Pendant Size,15 mm,,,
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish & Textured Relief,,,
+,,Setting Type,Bead Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,,,JESUS PANDENT,,,
+,,,,,,
+,,,,,,
+,PJP3,,,,,
+,,,,,,
+,,Product Name,Jesus Christ Crown of Thorns Pendant,,ASSENT STONES,
+,,Product Code,PJP 3,,TOTAL WEIGHT ,Approx. 0.00CT
+,,Product Type,Pendant Necklace,,SETTING ,NONE
+,,Design Style,Religious Sculpted Portrait,,COLOR,N/A
+,,Pendant Shape,Jesus Christ Head,,CLARITY,N/A
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish & Textured Relief,,,
+,,Stone Type,No Stone,,,
+,,Setting Type,Not Applicable,,,
+,,Bail Type,Plain Loop Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Length,18 Inch,,,
+,,Clasp Type,Trigger Clasp,,,
+,,Chain Finish,High Polish,,,
+,,Chain Weight (9KT),1.89 GM,,,
+,,Chain Weight (14KT),2.20 GM,,,
+,,Chain Weight (18KT),2.63 GM,,,
+,,Chain Weight (Platinum),3.43 GM,,,
+,,,,,,
+,,,,,,
+,,,TWO STONE PANDNET,,,
+,,,,,,
+,,,,,,
+,GPD-1MX-66,,,,,
+,,,,,,
+,,Product Name,Oval & Pear Emerald Toi et Moi Pendant,,ASSENT STONES,
+,,Product Code,GPD-1MX-68,,TOTAL WEIGHT ,Approx. 2.08CT
+,,Product Type,Pendant Necklace,,SETTING ,Bezel Setting
+,,Design Style,Toi et Moi,,COLOR,DE
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,CLARITY,VVS/VS
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Green Emerald (to be confirmed),,,
+,,Stone Shape,Oval & Pear,,,
+,,Stone Color,Green,,,
+,,Setting Type,Bezel Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,GPD-1MX-139,,,,,
+,,,,,,
+,,Product Name,Princess Cut Blue & Green Gemstone Pendant,,ASSENT STONES,
+,,Product Code,GPD-1MX-139,,TOTAL WEIGHT ,Approx. 1.95CT
+,,Product Type,Pendant Necklace,,SETTING ,Bezel Setting
+,,Design Style,Two Stone Vertical Drop,,COLOR,DE
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,CLARITY,VVS/VS
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Blue & Green Gemstone,,,
+,,Stone Shape,Princess Cut,,,
+,,Stone Color,Blue & Green,,,
+,,Setting Type,Bezel Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,GPD-1MX-140,,,,,
+,,,,,,
+,,Product Name,Emerald & Pear Cut Toi et Moi Pendant,,ASSENT STONES,
+,,Product Code,GPD-1MX-140,,TOTAL WEIGHT ,Approx. 1.77CT
+,,Product Type,Pendant Necklace,,SETTING ,Bezel Setting
+,,Design Style,Toi et Moi – Two Stone,,COLOR,DE
+,,Metal Type,Gold / Platinum,,CLARITY,VVS/VS
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Emerald & Diamond (to be confirmed),,,
+,,Stone Shape,Emerald Cut & Pear Cut,,,
+,,Stone Color,Green & White,,,
+,,Diamond Color Grade,D-E,,,
+,,Diamond Clarity,VVS/VS,,,
+,,Setting Type,Bezel Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,GPD-1MX-141,,,,,
+,,,,,,
+,,Product Name,Heart & Pear Cut Two Stone Drop Pendant,,ASSENT STONES,
+,,Product Code,GPD-1MX-141,,TOTAL WEIGHT ,Approx. 1.74CT
+,,Product Type,Pendant Necklace,,SETTING ,Prong Setting
+,,Design Style,Two Stone Dangle Drop,,COLOR,DE
+,,Metal Type,Gold / Platinum,,CLARITY,VVS/VS
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Diamond & Blue Gemstone,,,
+,,Stone Shape,Heart Cut & Pear Cut,,,
+,,Stone Color,White & Blue,,,
+,,Diamond Color Grade,D-E,,,
+,,Diamond Clarity,VVS/VS,,,
+,,Setting Type,Prong Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,GPD-1MX-142,,,,,
+,,,,,,
+,,Product Name,Round & Pear Cut Two Stone Bezel Pendant,,ASSENT STONES,
+,,Product Code,GPD-1MX-142,,TOTAL WEIGHT ,Approx. 1.19CT
+,,Product Type,Pendant Necklace,,SETTING ,Bezel Setting
+,,Design Style,Two Stone Vertical Drop,,COLOR,DE
+,,Metal Type,Gold / Platinum,,CLARITY,VVS/VS
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Pink & Blue Gemstone,,,
+,,Stone Shape,Round Cut & Pear Cut,,,
+,,Stone Color,Pink & Blue,,,
+,,Setting Type,Bezel Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,GPD-1MX-159,,,,,
+,,,,,,
+,,Product Name,Oval & Pear Cut Emerald Toi et Moi Pendant,,ASSENT STONES,
+,,Product Code,GPD-1MX-159,,TOTAL WEIGHT ,Approx. 2.08CT
+,,Product Type,Pendant Necklace,,SETTING ,Bezel Setting
+,,Design Style,Toi et Moi – Two Stone,,COLOR,DE
+,,Metal Type,Gold / Platinum,,CLARITY,VVS/VS
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Green Emerald (to be confirmed),,,
+,,Stone Shape,Oval Cut & Pear Cut,,,
+,,Stone Color,Green,,,
+,,Setting Type,Bezel Setting,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,,,SINGLE STONE PENDANT,,,
+,,,,,,
+,GPD-1ECU-107,,,,,
+,,,,,,
+,,Product Name,Elongated Cushion Cut Pink Solitaire Pendant,,ASSENT STONES,
+,,Product Code,GPD-1ECU-107,,TOTAL WEIGHT ,Approx. 3.02CT
+,,Reference Code,PD-1ECU-118-Y,,SETTING ,Bezel Setting
+,,Product Type,Pendant Necklace,,COLOR,DE
+,,Design Style,East-West Solitaire,,CLARITY,VVS/VS
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Pink Gemstone,,,
+,,Stone Shape,Elongated Cushion Cut,,,
+,,Stone Color,Pink,,,
+,,Setting Type,Bezel Setting,,,
+,,Bail Type,Hinged Enhancer Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,GPD-1ECU-108,,,,,
+,,,,,,
+,,Product Name,Elongated Cushion Cut Pink Solitaire Pendant,,ASSENT STONES,
+,,Product Code,GPD-1ECU-108,,TOTAL WEIGHT ,Approx. 4.03CT
+,,Reference Code,PD-1ECU-116-Y,,SETTING ,Bezel Setting
+,,Product Type,Pendant Necklace,,COLOR,DE
+,,Design Style,East-West Solitaire,,CLARITY,VVS/VS
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Pink Gemstone,,,
+,,Stone Shape,Elongated Cushion Cut,,,
+,,Stone Color,Pink,,,
+,,Setting Type,Bezel Setting,,,
+,,Bail Type,Hinged Enhancer Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,GPD-1ECU-109,,,,,
+,,,,,,
+,,Product Name,Elongated Cushion Cut Pink Solitaire Pendant,,ASSENT STONES,
+,,Product Code,GPD-1ECU-109,,TOTAL WEIGHT ,Approx. 2.56CT
+,,Reference Code,PD-1ECU-117-Y,,SETTING ,Bezel Setting
+,,Product Type,Pendant Necklace,,COLOR,DE
+,,Design Style,East-West Solitaire,,CLARITY,VVS/VS
+,,Metal Type,Gold / Platinum,,,
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Pink Gemstone,,,
+,,Stone Shape,Elongated Cushion Cut,,,
+,,Stone Color,Pink,,,
+,,Setting Type,Bezel Setting,,,
+,,Bail Type,Hinged Enhancer Bail,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,GPD-1EM-162,,,,,
+,,,,,,
+,,Product Name,Emerald Cut Blue Solitaire Pendant,,ASSENT STONES,
+,,Product Code,GPD-1EM-162,,TOTAL WEIGHT ,Approx. 1.0CT
+,,Product Type,Pendant Necklace,,SETTING ,Bezel Setting
+,,Design Style,East-West Solitaire,,COLOR,DE
+,,Metal Type,Gold / Platinum,,CLARITY,VVS/VS
+,,Metal Purity,9KT / 14KT / 18KT / Platinum,,,
+,,Metal Color,Yellow Gold / White Gold / Rose Gold / Platinum,,,
+,,Metal Finish,High Polish,,,
+,,Stone Type,Blue Gemstone,,,
+,,Stone Shape,Emerald Cut,,,
+,,Stone Color,Blue,,,
+,,Setting Type,Stepped Bezel Setting,,,
+,,Bail Type,Double Side Loop,,,
+,,Chain Type,Cable Chain,,,
+,,Chain Metal,9KT / 14KT / 18KT / Platinum,,,
+,,Chain Length,18 Inch,,,
+,,Chain Finish,High Polish,,,
+,,Clasp Type,Trigger Clasp,,,
+,,9KT Chain Weight,1.89 GM,,,
+,,14KT Chain Weight,2.20 GM,,,
+,,18KT Chain Weight,2.63 GM,,,
+,,Platinum Chain Weight,3.43 GM,,,
+,,,,,,
+,,,,,,
+,,earring,HALO EARRING,,,
 ,,,,,,
 ,PJE 55 Round,,,,,
 ,,,,,,
@@ -1429,9 +2397,49 @@ const SECTION_NAMES = new Set([
   'SIDE STONE RING',
   'TOI MOI RING',
   'halo pendant',
+  'CROSS PENDANT',
+  'JESUS PANDENT',
+  'TWO STONE PANDNET',
+  'SINGLE STONE PENDANT',
   'earring',
+  'HALO EARRING',
   'bracelet',
 ]);
+
+const PENDANT_SECTION_TO_SUBCAT = {
+  'halo pendant': 'halo-pendant',
+  'CROSS PENDANT': 'cross-pendant',
+  'JESUS PANDENT': 'jesus-pendant',
+  'TWO STONE PANDNET': 'two-stone-pendant',
+  'SINGLE STONE PENDANT': 'single-stone-pendant',
+};
+
+const DUMMY_PENDANT_IMAGES = [
+  '/assets/dummy-data/pendant1.webp',
+  '/assets/dummy-data/pendant2.webp',
+  '/assets/dummy-data/pendant3.webp',
+  '/assets/dummy-data/pendant4.webp',
+  '/assets/dummy-data/pendant5.webp',
+  '/assets/dummy-data/pendant6.webp',
+  '/assets/dummy-data/pendant7.webp',
+  '/assets/dummy-data/pendant8.webp',
+  '/assets/dummy-data/pendant9.webp',
+  '/assets/dummy-data/pendant10.webp',
+];
+
+function inferStoneShape(info) {
+  const combined = `${info['Stone Shape'] || ''} ${info['Main Stone'] || ''} ${info['Product Name'] || ''}`.toLowerCase();
+  if (combined.includes('oval')) return 'Oval';
+  if (combined.includes('emerald')) return 'Emerald';
+  if (combined.includes('princess')) return 'Princess';
+  if (combined.includes('cushion')) return 'Cushion';
+  if (combined.includes('radiant')) return 'Radiant';
+  if (combined.includes('marquise')) return 'Marquise';
+  if (combined.includes('asscher')) return 'Asscher';
+  if (combined.includes('pear')) return 'Pear';
+  if (combined.includes('heart')) return 'Heart';
+  return 'Round';
+}
 
 function normalizeAccentKey(k) {
   const clean = String(k || '').trim().toUpperCase();
@@ -1461,7 +2469,6 @@ function parseSheetCsv(csv) {
 
   for (const line of lines) {
     const cols = line.split(',');
-    // pad to 7
     while (cols.length < 7) cols.push('');
     const c1 = (cols[1] || '').trim();
     const c2 = (cols[2] || '').trim();
@@ -1469,7 +2476,12 @@ function parseSheetCsv(csv) {
     const c5 = (cols[5] || '').trim();
     const c6 = (cols[6] || '').trim();
 
-    // Check section header in cols[1], cols[2], or cols[3]
+    // Check section header (including `,,earring,HALO EARRING,,,`)
+    if (!c1 && !c5 && !c6 && SECTION_NAMES.has(c2)) {
+      currentSection = c2;
+      currentBlock = null;
+      continue;
+    }
     const possibleSection = c1 || c2 || c3;
     if (!c5 && !c6 && SECTION_NAMES.has(possibleSection) && (!c2 || !c3)) {
       currentSection = possibleSection;
@@ -1509,11 +2521,17 @@ function normalizeStr(s) {
     .replace(/[^a-z0-9]/g, '');
 }
 
-function resolveSlug(block, seenCounts) {
+function makeSlug(rawCode) {
+  return String(rawCode || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function resolveSlug(block) {
   const { section, rawCode, productInformation } = block;
   const prodName = productInformation['Product Name'] || '';
 
-  // Special duplicate/typo disambiguations from the sheet
   if (section === 'colour stone RING' && rawCode === 'PJR 551 Emerald CS') {
     if (prodName.toLowerCase().includes('marquise')) {
       return 'pjr-553-marquise-cs';
@@ -1543,13 +2561,32 @@ function resolveSlug(block, seenCounts) {
   return null;
 }
 
+function dummyGalleryForIndex(idx) {
+  const primary = DUMMY_PENDANT_IMAGES[idx % DUMMY_PENDANT_IMAGES.length];
+  const img2 = DUMMY_PENDANT_IMAGES[(idx + 1) % DUMMY_PENDANT_IMAGES.length];
+  const img3 = DUMMY_PENDANT_IMAGES[(idx + 2) % DUMMY_PENDANT_IMAGES.length];
+  return { primary, additional: [img2, img3] };
+}
+
+function dummyFallbackForCategory(category) {
+  const c = String(category || '').toLowerCase();
+  if (c.includes('pendant')) return '/assets/dummy-data/pendant1.webp';
+  if (c.includes('earring')) return '/assets/dummy-data/earring1.webp';
+  if (c.includes('bracelet')) return '/assets/dummy-data/bracelet1.webp';
+  if (c.includes('necklace')) return '/assets/dummy-data/necklace1.webp';
+  return '/assets/dummy-data/ring1.webp';
+}
+
 async function main() {
   const blocks = parseSheetCsv(RAW_CSV);
   console.log(`Parsed ${blocks.length} product blocks from sheet.`);
 
   const productsJson = JSON.parse(fs.readFileSync(PRODUCTS_JSON_PATH, 'utf8'));
+  let nextJsonId = Math.max(0, ...productsJson.map((p) => Number(p.id) || 0)) + 1;
   const matchedSlugs = new Set();
   const sheetDataBySlug = new Map();
+  let createdNewCount = 0;
+  let dummyImgCounter = 0;
 
   for (const block of blocks) {
     let prod = null;
@@ -1568,6 +2605,51 @@ async function main() {
       );
     }
 
+    // Create new pendant products that are in the sheet but not yet in products.json
+    if (!prod && PENDANT_SECTION_TO_SUBCAT[block.section]) {
+      const subCategory = PENDANT_SECTION_TO_SUBCAT[block.section];
+      const slug = makeSlug(block.rawCode);
+      const skuVal =
+        block.productInformation['Product Code'] &&
+        block.productInformation['Product Code'] !== 'Not Provided' &&
+        block.rawCode === 'PJP3'
+          ? block.productInformation['Product Code']
+          : block.rawCode;
+      const gallery = dummyGalleryForIndex(dummyImgCounter++);
+      const stoneShape = inferStoneShape(block.productInformation);
+
+      prod = {
+        id: nextJsonId++,
+        name: block.productInformation['Product Name'] || skuVal,
+        slug,
+        category: 'pendants',
+        subCategory,
+        isBestseller: false,
+        isFeatured: false,
+        price: 0,
+        comparePrice: null,
+        description: '',
+        shortDescription: '',
+        material: '',
+        metal: '',
+        brand: 'Parvati Jewels',
+        rating: 0,
+        reviewCount: 0,
+        size: '',
+        stock: 20,
+        image: gallery.primary,
+        additionalImages: gallery.additional,
+        specifications: {
+          stone_shape: stoneShape,
+        },
+        productDetails: null,
+        sku: skuVal,
+      };
+      productsJson.push(prod);
+      createdNewCount++;
+      console.log(`Created new pendant in catalog: "${slug}" (${subCategory}) -> dummy image ${gallery.primary}`);
+    }
+
     if (!prod) {
       throw new Error(`Could not match sheet product: section="${block.section}", rawCode="${block.rawCode}"`);
     }
@@ -1583,14 +2665,32 @@ async function main() {
     });
   }
 
-  console.log(`All ${matchedSlugs.size} sheet entries matched uniquely to products.json!`);
+  console.log(`All ${matchedSlugs.size} sheet entries matched/created (${createdNewCount} new pendants)!`);
 
   let sheetUpdatedCount = 0;
   let clearedNonSheetCount = 0;
+  let fixedImageCount = 0;
 
   const updatedJson = productsJson.map((p) => {
     const stoneShape = p.specifications?.stone_shape || null;
     const sheetDetails = sheetDataBySlug.get(p.slug);
+
+    // Ensure image always resolves cleanly (normalize ../assets/ or assign dummy fallback if missing)
+    let img = p.image || '';
+    if (img.startsWith('../assets/')) {
+      img = '/assets/' + img.slice('../assets/'.length);
+    }
+    const diskCheck = img ? path.join(__dirname, '..', '..', 'public', img.replace(/^\//, '')) : '';
+    if (!img || !fs.existsSync(diskCheck)) {
+      img = dummyFallbackForCategory(p.category);
+      fixedImageCount++;
+    }
+
+    let addImgs = Array.isArray(p.additionalImages) ? p.additionalImages : [];
+    addImgs = addImgs.map((a) => (a && a.startsWith('../assets/') ? '/assets/' + a.slice('../assets/'.length) : a));
+    if (addImgs.length === 0 && img.includes('pendant1.webp')) {
+      addImgs = ['/assets/dummy-data/pendant2.webp', '/assets/dummy-data/pendant3.webp'];
+    }
 
     if (sheetDetails) {
       sheetUpdatedCount++;
@@ -1602,6 +2702,8 @@ async function main() {
       return {
         ...p,
         name: displayName,
+        image: img,
+        additionalImages: addImgs,
         productDetails,
         specifications: {
           ...(stoneShape ? { stone_shape: stoneShape } : {}),
@@ -1612,11 +2714,12 @@ async function main() {
       };
     } else {
       clearedNonSheetCount++;
-      // Keep original SKU/code name if product had dummy productDetails removed
       const cleanName = p.sku || p.name;
       return {
         ...p,
         name: cleanName,
+        image: img,
+        additionalImages: addImgs,
         productDetails: null,
         specifications: {
           ...(stoneShape ? { stone_shape: stoneShape } : {}),
@@ -1626,30 +2729,129 @@ async function main() {
   });
 
   fs.writeFileSync(PRODUCTS_JSON_PATH, `${JSON.stringify(updatedJson, null, 2)}\n`, 'utf8');
-  console.log(`Saved ${PRODUCTS_JSON_PATH}: ${sheetUpdatedCount} with sheet details, ${clearedNonSheetCount} non-sheet cleared.`);
+  console.log(`Saved ${PRODUCTS_JSON_PATH}: ${sheetUpdatedCount} with sheet details, ${clearedNonSheetCount} non-sheet cleared, ${fixedImageCount} missing images assigned dummy.`);
 
-  // Now update PostgreSQL database via Prisma
-  console.log('Syncing changes to PostgreSQL database...');
+  // Ensure Categories exist in PostgreSQL (including jesus-pendant)
+  console.log('Ensuring categories & syncing products to PostgreSQL database...');
+  const pendantParent = await withDbRetry(() =>
+    prisma.category.findUnique({ where: { slug: 'pendant' } })
+  );
+  if (pendantParent) {
+    await withDbRetry(() =>
+      prisma.category.upsert({
+        where: { slug: 'jesus-pendant' },
+        update: { name: 'Jesus Pendant', parentId: pendantParent.id },
+        create: {
+          slug: 'jesus-pendant',
+          name: 'Jesus Pendant',
+          parentId: pendantParent.id,
+          status: true,
+        },
+      })
+    );
+  }
+
+  const allCategories = await withDbRetry(() => prisma.category.findMany());
+  const catIdBySlug = new Map(allCategories.map((c) => [c.slug, c.id]));
+
   let dbUpdated = 0;
+  let dbCreated = 0;
+
   for (const item of updatedJson) {
-    const dbProduct = await withDbRetry(() =>
+    let targetCategorySlug = item.subCategory || item.category;
+    if (targetCategorySlug === 'pendants') targetCategorySlug = 'pendant';
+    if (targetCategorySlug === 'necklaces') targetCategorySlug = 'necklace';
+    const categoryId = catIdBySlug.get(targetCategorySlug);
+
+    let dbProduct = await withDbRetry(() =>
       prisma.product.findUnique({
         where: { slug: item.slug },
-        select: { id: true, name: true },
+        include: { images: true },
       })
     );
 
     if (!dbProduct) {
-      console.warn(`DB skip (not found): ${item.slug}`);
-      continue;
-    }
+      if (!categoryId) {
+        console.warn(`DB skip create (unknown category "${targetCategorySlug}"): ${item.slug}`);
+        continue;
+      }
+      dbProduct = await withDbRetry(() =>
+        prisma.product.create({
+          data: {
+            categoryId,
+            name: item.name,
+            slug: item.slug,
+            brand: 'Parvati Jewels',
+            isBestseller: Boolean(item.isBestseller),
+            isFeatured: Boolean(item.isFeatured),
+            status: true,
+          },
+          include: { images: true },
+        })
+      );
 
-    await withDbRetry(() =>
-      prisma.product.update({
-        where: { id: dbProduct.id },
-        data: { name: item.name },
-      })
-    );
+      // Insert dummy images for newly created product
+      await withDbRetry(() =>
+        prisma.productImage.create({
+          data: {
+            productId: dbProduct.id,
+            imageUrl: item.image,
+            isPrimary: true,
+            sortOrder: 1,
+            altText: item.name,
+          },
+        })
+      );
+      for (let i = 0; i < (item.additionalImages || []).length; i++) {
+        await withDbRetry(() =>
+          prisma.productImage.create({
+            data: {
+              productId: dbProduct.id,
+              imageUrl: item.additionalImages[i],
+              isPrimary: false,
+              sortOrder: i + 2,
+              altText: `${item.name} - ${i + 2}`,
+            },
+          })
+        );
+      }
+      dbCreated++;
+    } else {
+      await withDbRetry(() =>
+        prisma.product.update({
+          where: { id: dbProduct.id },
+          data: { name: item.name },
+        })
+      );
+
+      // If existing DB product has no images, attach dummy image(s)
+      if (!dbProduct.images || dbProduct.images.length === 0) {
+        await withDbRetry(() =>
+          prisma.productImage.create({
+            data: {
+              productId: dbProduct.id,
+              imageUrl: item.image,
+              isPrimary: true,
+              sortOrder: 1,
+              altText: item.name,
+            },
+          })
+        );
+        for (let i = 0; i < (item.additionalImages || []).length; i++) {
+          await withDbRetry(() =>
+            prisma.productImage.create({
+              data: {
+                productId: dbProduct.id,
+                imageUrl: item.additionalImages[i],
+                isPrimary: false,
+                sortOrder: i + 2,
+                altText: `${item.name} - ${i + 2}`,
+              },
+            })
+          );
+        }
+      }
+    }
 
     const sku = `${item.slug}-default`;
     await withDbRetry(() =>
@@ -1665,7 +2867,7 @@ async function main() {
           comparePrice: item.comparePrice || null,
           metal: item.metal || '',
           size: item.size || '',
-          stock: item.stock || 10,
+          stock: item.stock || 20,
           specifications: JSON.stringify(item.specifications),
         },
       })
@@ -1677,7 +2879,7 @@ async function main() {
     }
   }
 
-  console.log(`DB sync complete: ${dbUpdated} products updated.`);
+  console.log(`DB sync complete: ${dbUpdated} products synced (${dbCreated} newly created).`);
 
   try {
     await invalidateCache();
