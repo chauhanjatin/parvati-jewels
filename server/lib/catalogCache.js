@@ -11,6 +11,32 @@ let isWarmingUp = false;
 
 const CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutes TTL
 
+function isDummyProductImage(url) {
+  if (!url) return true;
+  return /\/assets\/dummy-data\/(pendant|earring|bracelet|necklace|ring)\d+/i.test(url) ||
+    /\.\.\/assets\/dummy-data\/(pendant|earring|bracelet|necklace|ring)\d+/i.test(url);
+}
+
+function productSortTier(p) {
+  const isDummy = isDummyProductImage(p.primaryImage);
+  if (isDummy) return 2; // Products without real folder images go LAST
+  if (p.productDetails) return 0; // Real folder images + sheet details first
+  return 1; // Real folder images without sheet details next
+}
+
+function compareCatalogProducts(a, b) {
+  const tierA = productSortTier(a);
+  const tierB = productSortTier(b);
+  if (tierA !== tierB) return tierA - tierB;
+
+  const ia = STONE_SHAPES.indexOf(a.stoneShape || '');
+  const ib = STONE_SHAPES.indexOf(b.stoneShape || '');
+  const orderA = ia === -1 ? STONE_SHAPES.length : ia;
+  const orderB = ib === -1 ? STONE_SHAPES.length : ib;
+  if (orderA !== orderB) return orderA - orderB;
+  return String(a.name).localeCompare(String(b.name));
+}
+
 function parseVariantSpecs(variant) {
   if (!variant?.specifications) return {};
   try {
@@ -110,14 +136,7 @@ async function warmupCache(force = false) {
 
     const formatted = products.map(formatProductListItem);
 
-    formatted.sort((a, b) => {
-      const ia = STONE_SHAPES.indexOf(a.stoneShape || '');
-      const ib = STONE_SHAPES.indexOf(b.stoneShape || '');
-      const orderA = ia === -1 ? STONE_SHAPES.length : ia;
-      const orderB = ib === -1 ? STONE_SHAPES.length : ib;
-      if (orderA !== orderB) return orderA - orderB;
-      return String(a.name).localeCompare(String(b.name));
-    });
+    formatted.sort(compareCatalogProducts);
 
     allProductsCache = formatted;
     lastCacheTime = Date.now();
@@ -165,6 +184,7 @@ function loadFallbackFromJson() {
         minPrice: p.price || 0,
         maxPrice: p.price || 0,
       }));
+      allProductsCache.sort(compareCatalogProducts);
       lastCacheTime = Date.now();
       console.log(`[Cache] Fallback loaded ${allProductsCache.length} products from products.json`);
     }

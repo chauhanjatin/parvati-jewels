@@ -61,9 +61,24 @@ function Productlist() {
     setSearchParams(newParams);
   };
 
-  const displayedProducts = selectedSubCategory === 'all'
+  const filteredProducts = selectedSubCategory === 'all'
     ? products
     : products.filter(p => p.subCategory === selectedSubCategory);
+
+  // Ensure items with real folder images appear first, and dummy-image items appear at the end
+  const isDummyImg = (url) => {
+    if (!url) return true;
+    return /(?:^|\/)assets\/dummy-data\/(pendant|earring|bracelet|necklace|ring)\d+/i.test(url);
+  };
+
+  const displayedProducts = [...filteredProducts].sort((a, b) => {
+    const dummyA = isDummyImg(a.primaryImage) ? 1 : 0;
+    const dummyB = isDummyImg(b.primaryImage) ? 1 : 0;
+    if (dummyA !== dummyB) return dummyA - dummyB;
+    const detA = a.productDetails ? 0 : 1;
+    const detB = b.productDetails ? 0 : 1;
+    return detA - detB;
+  });
 
   if (loading) {
     return <Loader isLoading={true} />;
