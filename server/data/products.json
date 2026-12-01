@@ -5627,7 +5627,7 @@
   },
   {
     "id": 58,
-    "name": "GER-1ECU-55-DIA",
+    "name": "Blue Elongated Cushion Halo Stud Earrings",
     "slug": "ger-1ecu-55-dia",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -5653,14 +5653,71 @@
       "/assets/dummy-data/earring/halo-earring/GER-1ECU-55-DIA/6.png"
     ],
     "specifications": {
-      "stone_shape": "Cushion"
+      "stone_shape": "Cushion",
+      "productInformation": {
+        "Product Code": "GER-1ECU-55",
+        "Product Name": "Blue Elongated Cushion Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Elongated Cushion",
+        "Stone Color": "Blue"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.24 CT (pair)",
+        "Setting": "Prong Setting",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Code": "GER-1ECU-55",
+          "Product Name": "Blue Elongated Cushion Halo Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Elongated Cushion",
+          "Stone Color": "Blue"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 0.24 CT (pair)",
+          "Setting": "Prong Setting",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Code": "GER-1ECU-55",
+        "Product Name": "Blue Elongated Cushion Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Elongated Cushion",
+        "Stone Color": "Blue"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.24 CT (pair)",
+        "Setting": "Prong Setting",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "GER-1ECU-55-DIA"
   },
   {
     "id": 59,
-    "name": "GER-1OV-61",
+    "name": "Blue Oval Halo Stud Earrings",
     "slug": "ger-1ov-61",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -5683,14 +5740,71 @@
       "/assets/dummy-data/earring/halo-earring/GER-1OV-61/3.png"
     ],
     "specifications": {
-      "stone_shape": "Oval"
+      "stone_shape": "Oval",
+      "productInformation": {
+        "Product Code": "GER-1OV-61",
+        "Product Name": "Blue Oval Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "White Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Oval",
+        "Stone Color": "Blue"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.28 CT (pair)",
+        "Setting": "Prong Setting",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Code": "GER-1OV-61",
+          "Product Name": "Blue Oval Halo Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "White Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Oval",
+          "Stone Color": "Blue"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 0.28 CT (pair)",
+          "Setting": "Prong Setting",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Code": "GER-1OV-61",
+        "Product Name": "Blue Oval Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "White Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Oval",
+        "Stone Color": "Blue"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.28 CT (pair)",
+        "Setting": "Prong Setting",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "GER-1OV-61"
   },
   {
     "id": 60,
-    "name": "GER-1RAD-56",
+    "name": "Yellow Radiant Halo Stud Earrings",
     "slug": "ger-1rad-56",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -5713,14 +5827,71 @@
       "/assets/dummy-data/earring/halo-earring/GER-1RAD-56/3.png"
     ],
     "specifications": {
-      "stone_shape": "Radiant"
+      "stone_shape": "Radiant",
+      "productInformation": {
+        "Product Code": "GER-1RAD-56",
+        "Product Name": "Yellow Radiant Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Radiant",
+        "Stone Color": "Yellow"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.24 CT (pair)",
+        "Setting": "Prong Setting",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Code": "GER-1RAD-56",
+          "Product Name": "Yellow Radiant Halo Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Radiant",
+          "Stone Color": "Yellow"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 0.24 CT (pair)",
+          "Setting": "Prong Setting",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Code": "GER-1RAD-56",
+        "Product Name": "Yellow Radiant Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Radiant",
+        "Stone Color": "Yellow"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.24 CT (pair)",
+        "Setting": "Prong Setting",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "GER-1RAD-56"
   },
   {
     "id": 61,
-    "name": "GER-1SH-38",
+    "name": "Shield Geometric Drop Earrings",
     "slug": "ger-1sh-38",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -5744,14 +5915,71 @@
       "/assets/dummy-data/earring/halo-earring/GER-1SH-38/4.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Code": "GER-1SH-38",
+        "Product Name": "Shield Geometric Drop Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Drop",
+        "Setting Type": "Prong / geometric frame",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Shield",
+        "Stone Color": "White"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 4.10 CT (pair)",
+        "Setting": "Channel / prong; verify",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Code": "GER-1SH-38",
+          "Product Name": "Shield Geometric Drop Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Drop",
+          "Setting Type": "Prong / geometric frame",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Shield",
+          "Stone Color": "White"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 4.10 CT (pair)",
+          "Setting": "Channel / prong; verify",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Code": "GER-1SH-38",
+        "Product Name": "Shield Geometric Drop Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Drop",
+        "Setting Type": "Prong / geometric frame",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Shield",
+        "Stone Color": "White"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 4.10 CT (pair)",
+        "Setting": "Channel / prong; verify",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "GER-1SH-38"
   },
   {
     "id": 62,
-    "name": "Round Cut Floral Cluster Stud Earrings",
+    "name": "Round Floral Cluster Stud Earrings",
     "slug": "pje-55-round",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -5776,78 +6004,69 @@
     "specifications": {
       "stone_shape": "Round",
       "productInformation": {
-        "Product Name": "Round Cut Floral Cluster Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Round Cut",
-        "Stone Color": "White",
-        "Setting Type": "Prong Setting",
-        "Earring Style": "Floral Cluster Stud",
-        "Earring Shape": "Flower",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Cluster Prong Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 55",
+        "Product Name": "Round Floral Cluster Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong cluster",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Round",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 0.14-1.68",
-        "Setting": "Cluster Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "N/A – cluster; no separate accents",
+        "Setting": "N/A – cluster",
+        "Color": "N/A – no separate accents",
+        "Clarity": "N/A – no separate accents"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Round Cut Floral Cluster Stud Earrings",
-          "Category": "Stud Earrings",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Round Cut",
-          "Stone Color": "White",
-          "Setting Type": "Prong Setting",
-          "Earring Style": "Floral Cluster Stud",
-          "Earring Shape": "Flower",
-          "Back Type": "Push Back",
-          "Post Type": "Straight Post",
-          "Head Type": "Cluster Prong Setting",
-          "Finish": "High Polish"
+          "Product Code": "PJE 55",
+          "Product Name": "Round Floral Cluster Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong cluster",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Round",
+          "Stone Color": "White"
         },
         "accentStones": {
-          "Total Weight": "Approx. 0.14-1.68",
-          "Setting": "Cluster Prong Setting",
-          "Color": "DE",
-          "Clarity": "VVS/VS"
+          "Total Weight": "N/A – cluster; no separate accents",
+          "Setting": "N/A – cluster",
+          "Color": "N/A – no separate accents",
+          "Clarity": "N/A – no separate accents"
         }
       }
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Round Cut Floral Cluster Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Round Cut",
-        "Stone Color": "White",
-        "Setting Type": "Prong Setting",
-        "Earring Style": "Floral Cluster Stud",
-        "Earring Shape": "Flower",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Cluster Prong Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 55",
+        "Product Name": "Round Floral Cluster Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong cluster",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Round",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 0.14-1.68",
-        "Setting": "Cluster Prong Setting",
-        "Color": "DE",
-        "Clarity": "VVS/VS"
+        "Total Weight": "N/A – cluster; no separate accents",
+        "Setting": "N/A – cluster",
+        "Color": "N/A – no separate accents",
+        "Clarity": "N/A – no separate accents"
       }
     },
     "sku": "PJE 55 Round"
   },
   {
     "id": 63,
-    "name": "Round Cut Double Halo Stud Earrings",
+    "name": "Round Swirl Halo Stud Earrings",
     "slug": "pje-61-round",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -5873,47 +6092,39 @@
     "specifications": {
       "stone_shape": "Round",
       "productInformation": {
-        "Product Name": "Round Cut Double Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Round Brilliant Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "prong / Pavé Setting",
-        "Earring Style": "Double Halo Stud",
-        "Earring Shape": "Round",
+        "Product Code": "PJE 61",
+        "Product Name": "Round Swirl Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
         "Back Type": "Butterfly Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "prong / Pavé Setting",
-        "Finish": "High Polish"
+        "Stone Shape": "Round",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 2.31CT",
-        "Setting": "prong / Pavé Setting",
+        "Total Weight": "Approx. 1.31–3.75 CT (pair)",
+        "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Round Cut Double Halo Stud Earrings",
-          "Category": "Stud Earrings",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Round Brilliant Cut",
-          "Main Stone Color": "White",
-          "Side Stones Color": "White",
-          "Setting Type": "prong / Pavé Setting",
-          "Earring Style": "Double Halo Stud",
-          "Earring Shape": "Round",
+          "Product Code": "PJE 61",
+          "Product Name": "Round Swirl Halo Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
           "Back Type": "Butterfly Push Back",
-          "Post Type": "Straight Post",
-          "Head Type": "prong / Pavé Setting",
-          "Finish": "High Polish"
+          "Stone Shape": "Round",
+          "Stone Color": "White"
         },
         "accentStones": {
-          "Total Weight": "Approx. 2.31CT",
-          "Setting": "prong / Pavé Setting",
+          "Total Weight": "Approx. 1.31–3.75 CT (pair)",
+          "Setting": "Prong Setting",
           "Color": "DE",
           "Clarity": "VVS/VS"
         }
@@ -5921,24 +6132,20 @@
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Round Cut Double Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Round Brilliant Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "prong / Pavé Setting",
-        "Earring Style": "Double Halo Stud",
-        "Earring Shape": "Round",
+        "Product Code": "PJE 61",
+        "Product Name": "Round Swirl Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
         "Back Type": "Butterfly Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "prong / Pavé Setting",
-        "Finish": "High Polish"
+        "Stone Shape": "Round",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 2.31CT",
-        "Setting": "prong / Pavé Setting",
+        "Total Weight": "Approx. 1.31–3.75 CT (pair)",
+        "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
       }
@@ -5947,7 +6154,7 @@
   },
   {
     "id": 64,
-    "name": "Emerald Cut Halo Stud Earrings",
+    "name": "Emerald Halo Stud Earrings",
     "slug": "pje-62-emerald",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -5972,46 +6179,38 @@
     "specifications": {
       "stone_shape": "Emerald",
       "productInformation": {
-        "Product Name": "Emerald Cut Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Earring Style": "Classic Halo Stud",
-        "Earring Shape": "Rectangular",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Prong Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 62",
+        "Product Name": "Emerald Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Emerald",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 1.34CT",
+        "Total Weight": "Approx. 0.34–1.10 CT (pair)",
         "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Emerald Cut Halo Stud Earrings",
-          "Category": "Stud Earrings",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Emerald Cut",
-          "Main Stone Color": "White",
-          "Side Stones Color": "White",
-          "Setting Type": "Prong Setting",
-          "Earring Style": "Classic Halo Stud",
-          "Earring Shape": "Rectangular",
-          "Back Type": "Push Back",
-          "Post Type": "Straight Post",
-          "Head Type": "Prong Setting",
-          "Finish": "High Polish"
+          "Product Code": "PJE 62",
+          "Product Name": "Emerald Halo Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Emerald",
+          "Stone Color": "White"
         },
         "accentStones": {
-          "Total Weight": "Approx. 1.34CT",
+          "Total Weight": "Approx. 0.34–1.10 CT (pair)",
           "Setting": "Prong Setting",
           "Color": "DE",
           "Clarity": "VVS/VS"
@@ -6020,23 +6219,19 @@
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Emerald Cut Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Prong Setting",
-        "Earring Style": "Classic Halo Stud",
-        "Earring Shape": "Rectangular",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Prong Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 62",
+        "Product Name": "Emerald Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Emerald",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 1.34CT",
+        "Total Weight": "Approx. 0.34–1.10 CT (pair)",
         "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
@@ -6046,7 +6241,7 @@
   },
   {
     "id": 65,
-    "name": "Emerald Cut Double Halo Drop Earrings",
+    "name": "Emerald Art Deco Drop Earrings",
     "slug": "pje-75-emerald",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -6072,49 +6267,39 @@
     "specifications": {
       "stone_shape": "Emerald",
       "productInformation": {
-        "Product Name": "Emerald Cut Double Halo Drop Earrings",
-        "Category": "Drop Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Bezel / Channel / Pavé Setting",
-        "Earring Style": "Double Halo Drop",
-        "Earring Shape": "Octagonal",
-        "Drop Style": "Stone Set Vertical Bar",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Bezel Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 75",
+        "Product Name": "Emerald Art Deco Drop Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Drop",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Emerald",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 2.11CT",
-        "Setting": "Prong Setting",
+        "Total Weight": "Approx. 0.61–1.20 CT (pair)",
+        "Setting": "Channel / prong; verify",
         "Color": "DE",
         "Clarity": "VVS/VS"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Emerald Cut Double Halo Drop Earrings",
-          "Category": "Drop Earrings",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Emerald Cut",
-          "Main Stone Color": "White",
-          "Side Stones Color": "White",
-          "Setting Type": "Bezel / Channel / Pavé Setting",
-          "Earring Style": "Double Halo Drop",
-          "Earring Shape": "Octagonal",
-          "Drop Style": "Stone Set Vertical Bar",
-          "Back Type": "Push Back",
-          "Post Type": "Straight Post",
-          "Head Type": "Bezel Setting",
-          "Finish": "High Polish"
+          "Product Code": "PJE 75",
+          "Product Name": "Emerald Art Deco Drop Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Drop",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Emerald",
+          "Stone Color": "White"
         },
         "accentStones": {
-          "Total Weight": "Approx. 2.11CT",
-          "Setting": "Prong Setting",
+          "Total Weight": "Approx. 0.61–1.20 CT (pair)",
+          "Setting": "Channel / prong; verify",
           "Color": "DE",
           "Clarity": "VVS/VS"
         }
@@ -6122,25 +6307,20 @@
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Emerald Cut Double Halo Drop Earrings",
-        "Category": "Drop Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Bezel / Channel / Pavé Setting",
-        "Earring Style": "Double Halo Drop",
-        "Earring Shape": "Octagonal",
-        "Drop Style": "Stone Set Vertical Bar",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Bezel Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 75",
+        "Product Name": "Emerald Art Deco Drop Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Drop",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Emerald",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 2.11CT",
-        "Setting": "Prong Setting",
+        "Total Weight": "Approx. 0.61–1.20 CT (pair)",
+        "Setting": "Channel / prong; verify",
         "Color": "DE",
         "Clarity": "VVS/VS"
       }
@@ -6149,7 +6329,7 @@
   },
   {
     "id": 66,
-    "name": "Round Cut Cushion Halo Stud Earrings",
+    "name": "Round Cushion Halo Stud Earrings",
     "slug": "pje-82-round",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -6175,46 +6355,38 @@
     "specifications": {
       "stone_shape": "Round",
       "productInformation": {
-        "Product Name": "Round Cut Cushion Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Round Brilliant Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Prong / Pavé Setting",
-        "Earring Style": "Cushion Halo Stud",
-        "Earring Shape": "Cushion / Rounded Square",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Prong Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 82",
+        "Product Name": "Round Cushion Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Round",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 1.85CT",
+        "Total Weight": "Approx. 0.35–0.72 CT (pair)",
         "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Round Cut Cushion Halo Stud Earrings",
-          "Category": "Stud Earrings",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Round Brilliant Cut",
-          "Main Stone Color": "White",
-          "Side Stones Color": "White",
-          "Setting Type": "Prong / Pavé Setting",
-          "Earring Style": "Cushion Halo Stud",
-          "Earring Shape": "Cushion / Rounded Square",
-          "Back Type": "Push Back",
-          "Post Type": "Straight Post",
-          "Head Type": "Prong Setting",
-          "Finish": "High Polish"
+          "Product Code": "PJE 82",
+          "Product Name": "Round Cushion Halo Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Round",
+          "Stone Color": "White"
         },
         "accentStones": {
-          "Total Weight": "Approx. 1.85CT",
+          "Total Weight": "Approx. 0.35–0.72 CT (pair)",
           "Setting": "Prong Setting",
           "Color": "DE",
           "Clarity": "VVS/VS"
@@ -6223,23 +6395,19 @@
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Round Cut Cushion Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Round Brilliant Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Prong / Pavé Setting",
-        "Earring Style": "Cushion Halo Stud",
-        "Earring Shape": "Cushion / Rounded Square",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Prong Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 82",
+        "Product Name": "Round Cushion Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Round",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 1.85CT",
+        "Total Weight": "Approx. 0.35–0.72 CT (pair)",
         "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
@@ -6249,7 +6417,7 @@
   },
   {
     "id": 67,
-    "name": "Emerald Cut Floral Halo Stud Earrings",
+    "name": "Emerald Floral Halo Stud Earrings",
     "slug": "pje-86-emerald",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -6275,47 +6443,39 @@
     "specifications": {
       "stone_shape": "Emerald",
       "productInformation": {
-        "Product Name": "Emerald Cut Floral Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Bezel / Prong Setting",
-        "Earring Style": "Floral Halo Stud",
-        "Earring Shape": "Rounded Rectangle",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Bezel Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 86",
+        "Product Name": "Emerald Floral Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Emerald",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 1.12CT",
-        "Setting": "Bezel / Prong Setting",
+        "Total Weight": "Approx. 0.42–1.10 CT (pair)",
+        "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Emerald Cut Floral Halo Stud Earrings",
-          "Category": "Stud Earrings",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Emerald Cut",
-          "Main Stone Color": "White",
-          "Side Stones Color": "White",
-          "Setting Type": "Bezel / Prong Setting",
-          "Earring Style": "Floral Halo Stud",
-          "Earring Shape": "Rounded Rectangle",
-          "Back Type": "Push Back",
-          "Post Type": "Straight Post",
-          "Head Type": "Bezel Setting",
-          "Finish": "High Polish"
+          "Product Code": "PJE 86",
+          "Product Name": "Emerald Floral Halo Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Emerald",
+          "Stone Color": "White"
         },
         "accentStones": {
-          "Total Weight": "Approx. 1.12CT",
-          "Setting": "Bezel / Prong Setting",
+          "Total Weight": "Approx. 0.42–1.10 CT (pair)",
+          "Setting": "Prong Setting",
           "Color": "DE",
           "Clarity": "VVS/VS"
         }
@@ -6323,24 +6483,20 @@
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Emerald Cut Floral Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Bezel / Prong Setting",
-        "Earring Style": "Floral Halo Stud",
-        "Earring Shape": "Rounded Rectangle",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Bezel Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 86",
+        "Product Name": "Emerald Floral Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Emerald",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 1.12CT",
-        "Setting": "Bezel / Prong Setting",
+        "Total Weight": "Approx. 0.42–1.10 CT (pair)",
+        "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
       }
@@ -6349,7 +6505,7 @@
   },
   {
     "id": 68,
-    "name": "Emerald Cut Floral Halo Stud Earrings",
+    "name": "Pear Floral Halo Stud Earrings",
     "slug": "pje-89-pear",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -6375,47 +6531,39 @@
     "specifications": {
       "stone_shape": "Pear",
       "productInformation": {
-        "Product Name": "Emerald Cut Floral Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Bezel / Prong Setting",
-        "Earring Style": "Floral Halo Stud",
-        "Earring Shape": "Rounded Rectangle",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Bezel Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 89",
+        "Product Name": "Pear Floral Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Pear",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 1.12CT",
-        "Setting": "Bezel / Prong Setting",
+        "Total Weight": "Approx. 0.36–1.40 CT (pair)",
+        "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
       },
       "productDetails": {
         "productInformation": {
-          "Product Name": "Emerald Cut Floral Halo Stud Earrings",
-          "Category": "Stud Earrings",
-          "Metal Colour": "Yellow Gold",
-          "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-          "Main Stone": "Emerald Cut",
-          "Main Stone Color": "White",
-          "Side Stones Color": "White",
-          "Setting Type": "Bezel / Prong Setting",
-          "Earring Style": "Floral Halo Stud",
-          "Earring Shape": "Rounded Rectangle",
-          "Back Type": "Push Back",
-          "Post Type": "Straight Post",
-          "Head Type": "Bezel Setting",
-          "Finish": "High Polish"
+          "Product Code": "PJE 89",
+          "Product Name": "Pear Floral Halo Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Pear",
+          "Stone Color": "White"
         },
         "accentStones": {
-          "Total Weight": "Approx. 1.12CT",
-          "Setting": "Bezel / Prong Setting",
+          "Total Weight": "Approx. 0.36–1.40 CT (pair)",
+          "Setting": "Prong Setting",
           "Color": "DE",
           "Clarity": "VVS/VS"
         }
@@ -6423,24 +6571,20 @@
     },
     "productDetails": {
       "productInformation": {
-        "Product Name": "Emerald Cut Floral Halo Stud Earrings",
-        "Category": "Stud Earrings",
-        "Metal Colour": "Yellow Gold",
-        "Metal Purity": "9KT / 14KT / 18KT / Platinum",
-        "Main Stone": "Emerald Cut",
-        "Main Stone Color": "White",
-        "Side Stones Color": "White",
-        "Setting Type": "Bezel / Prong Setting",
-        "Earring Style": "Floral Halo Stud",
-        "Earring Shape": "Rounded Rectangle",
-        "Back Type": "Push Back",
-        "Post Type": "Straight Post",
-        "Head Type": "Bezel Setting",
-        "Finish": "High Polish"
+        "Product Code": "PJE 89",
+        "Product Name": "Pear Floral Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Pear",
+        "Stone Color": "White"
       },
       "accentStones": {
-        "Total Weight": "Approx. 1.12CT",
-        "Setting": "Bezel / Prong Setting",
+        "Total Weight": "Approx. 0.36–1.40 CT (pair)",
+        "Setting": "Prong Setting",
         "Color": "DE",
         "Clarity": "VVS/VS"
       }
@@ -6449,7 +6593,7 @@
   },
   {
     "id": 69,
-    "name": "PJE1",
+    "name": "Aqua Blue Detachable Halo Jacket Stud Earrings",
     "slug": "pje1",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -6472,14 +6616,71 @@
       "/assets/dummy-data/earring/halo-earring/PJE1/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Code": "PJE 1",
+        "Product Name": "Aqua Blue Detachable Halo Jacket Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Bezel and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Round",
+        "Stone Color": "Aqua Blue"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.60 CT (pair)",
+        "Setting": "Halo setting; verify",
+        "Color": "Dark blue (DE not applicable)",
+        "Clarity": "Not confirmed"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Code": "PJE 1",
+          "Product Name": "Aqua Blue Detachable Halo Jacket Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Bezel and halo",
+          "Metal Color": "Yellow Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Round",
+          "Stone Color": "Aqua Blue"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 0.60 CT (pair)",
+          "Setting": "Halo setting; verify",
+          "Color": "Dark blue (DE not applicable)",
+          "Clarity": "Not confirmed"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Code": "PJE 1",
+        "Product Name": "Aqua Blue Detachable Halo Jacket Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Bezel and halo",
+        "Metal Color": "Yellow Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Round",
+        "Stone Color": "Aqua Blue"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.60 CT (pair)",
+        "Setting": "Halo setting; verify",
+        "Color": "Dark blue (DE not applicable)",
+        "Clarity": "Not confirmed"
+      }
+    },
     "sku": "PJE1"
   },
   {
     "id": 70,
-    "name": "PJE2",
+    "name": "Aqua Blue Asscher Halo Stud Earrings",
     "slug": "pje2",
     "category": "earrings",
     "subCategory": "halo-earring",
@@ -6502,9 +6703,66 @@
       "/assets/dummy-data/earring/halo-earring/PJE2/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Asscher",
+      "productInformation": {
+        "Product Code": "PJE 2",
+        "Product Name": "Aqua Blue Asscher Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "White Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Asscher",
+        "Stone Color": "Aqua Blue"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.40 CT (pair)",
+        "Setting": "Prong Setting",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Code": "PJE 2",
+          "Product Name": "Aqua Blue Asscher Halo Stud Earrings",
+          "Product Type": "Earrings",
+          "Earring Style": "Stud",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "White Gold",
+          "Finish": "High Polish",
+          "Back Type": "Butterfly Push Back",
+          "Stone Shape": "Asscher",
+          "Stone Color": "Aqua Blue"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 0.40 CT (pair)",
+          "Setting": "Prong Setting",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Code": "PJE 2",
+        "Product Name": "Aqua Blue Asscher Halo Stud Earrings",
+        "Product Type": "Earrings",
+        "Earring Style": "Stud",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "White Gold",
+        "Finish": "High Polish",
+        "Back Type": "Butterfly Push Back",
+        "Stone Shape": "Asscher",
+        "Stone Color": "Aqua Blue"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 0.40 CT (pair)",
+        "Setting": "Prong Setting",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "PJE2"
   },
   {
