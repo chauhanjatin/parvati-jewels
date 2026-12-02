@@ -10471,7 +10471,7 @@
   },
   {
     "id": 137,
-    "name": "A26",
+    "name": "Mixed Cut Graduated Drop Necklace",
     "slug": "a26",
     "category": "necklaces",
     "subCategory": null,
@@ -10497,14 +10497,71 @@
       "/assets/dummy-data/necklace/A26/6.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Mixed Cut Graduated Drop Necklace",
+        "Product Code": "A26",
+        "Product Type": "Necklace",
+        "Product Style": "Riviera drop",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Length": "18 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Mixed Cut Graduated Drop Necklace",
+          "Product Code": "A26",
+          "Product Type": "Necklace",
+          "Product Style": "Riviera drop",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Length": "18 Inches",
+          "Chain Type": "Stone-set links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Mixed Cut Graduated Drop Necklace",
+        "Product Code": "A26",
+        "Product Type": "Necklace",
+        "Product Style": "Riviera drop",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Length": "18 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "A26"
   },
   {
     "id": 138,
-    "name": "A41",
+    "name": "Graduated Round Cut Riviera Necklace",
     "slug": "a41",
     "category": "necklaces",
     "subCategory": null,
@@ -10529,14 +10586,68 @@
       "/assets/dummy-data/necklace/A41/5.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Graduated Round Cut Riviera Necklace",
+        "Product Code": "A41",
+        "Product Type": "Necklace",
+        "Product Style": "Graduated tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "15 Inches",
+        "Chain Type": "Stone-set links",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Graduated Round Cut Riviera Necklace",
+          "Product Code": "A41",
+          "Product Type": "Necklace",
+          "Product Style": "Graduated tennis",
+          "Setting Type": "Prong",
+          "Metal Color": "White Gold",
+          "Length": "15 Inches",
+          "Chain Type": "Stone-set links",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Graduated Round Cut Riviera Necklace",
+        "Product Code": "A41",
+        "Product Type": "Necklace",
+        "Product Style": "Graduated tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "15 Inches",
+        "Chain Type": "Stone-set links",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "A41"
   },
   {
     "id": 139,
-    "name": "A42",
+    "name": "Graduated Round Cut Half Tennis Necklace",
     "slug": "a42",
     "category": "necklaces",
     "subCategory": null,
@@ -10561,14 +10672,71 @@
       "/assets/dummy-data/necklace/A42/5.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Graduated Round Cut Half Tennis Necklace",
+        "Product Code": "A42",
+        "Product Type": "Necklace",
+        "Product Style": "Half tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "15 Inches",
+        "Chain Type": "Plain round links and extender",
+        "Clasp Type": "Hook and extender",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Graduated Round Cut Half Tennis Necklace",
+          "Product Code": "A42",
+          "Product Type": "Necklace",
+          "Product Style": "Half tennis",
+          "Setting Type": "Prong",
+          "Metal Color": "White Gold",
+          "Length": "15 Inches",
+          "Chain Type": "Plain round links and extender",
+          "Clasp Type": "Hook and extender",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Graduated Round Cut Half Tennis Necklace",
+        "Product Code": "A42",
+        "Product Type": "Necklace",
+        "Product Style": "Half tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "15 Inches",
+        "Chain Type": "Plain round links and extender",
+        "Clasp Type": "Hook and extender",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "A42"
   },
   {
     "id": 140,
-    "name": "A73",
+    "name": "Green Pear Floral Filigree Fringe Choker",
     "slug": "a73",
     "category": "necklaces",
     "subCategory": null,
@@ -10592,14 +10760,68 @@
       "/assets/dummy-data/necklace/A73/4.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Green Pear Floral Filigree Fringe Choker",
+        "Product Code": "A73",
+        "Product Type": "Necklace",
+        "Product Style": "Statement choker",
+        "Setting Type": "Prong and pavé",
+        "Metal Color": "White Gold",
+        "Length": "Not Specified",
+        "Chain Type": "Curved front panel",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 5.301 CT",
+        "Setting": "Prong / Pavé / prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Green Pear Floral Filigree Fringe Choker",
+          "Product Code": "A73",
+          "Product Type": "Necklace",
+          "Product Style": "Statement choker",
+          "Setting Type": "Prong and pavé",
+          "Metal Color": "White Gold",
+          "Length": "Not Specified",
+          "Chain Type": "Curved front panel",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 5.301 CT",
+          "Setting": "Prong / Pavé / prong",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Green Pear Floral Filigree Fringe Choker",
+        "Product Code": "A73",
+        "Product Type": "Necklace",
+        "Product Style": "Statement choker",
+        "Setting Type": "Prong and pavé",
+        "Metal Color": "White Gold",
+        "Length": "Not Specified",
+        "Chain Type": "Curved front panel",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 5.301 CT",
+        "Setting": "Prong / Pavé / prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "A73"
   },
   {
     "id": 141,
-    "name": "A74",
+    "name": "Pearl and Marquise Gemstone Y Drop Necklace",
     "slug": "a74",
     "category": "necklaces",
     "subCategory": null,
@@ -10625,14 +10847,68 @@
       "/assets/dummy-data/necklace/A74/6.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Pearl and Marquise Gemstone Y Drop Necklace",
+        "Product Code": "A74",
+        "Product Type": "Necklace",
+        "Product Style": "Lariat / Y drop",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "White Gold",
+        "Length": "Not Specified",
+        "Chain Type": "Fine linked chain",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 7.376 CT",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Pearl and Marquise Gemstone Y Drop Necklace",
+          "Product Code": "A74",
+          "Product Type": "Necklace",
+          "Product Style": "Lariat / Y drop",
+          "Setting Type": "Prong and halo",
+          "Metal Color": "White Gold",
+          "Length": "Not Specified",
+          "Chain Type": "Fine linked chain",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 7.376 CT",
+          "Setting": "Prong",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Pearl and Marquise Gemstone Y Drop Necklace",
+        "Product Code": "A74",
+        "Product Type": "Necklace",
+        "Product Style": "Lariat / Y drop",
+        "Setting Type": "Prong and halo",
+        "Metal Color": "White Gold",
+        "Length": "Not Specified",
+        "Chain Type": "Fine linked chain",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 7.376 CT",
+        "Setting": "Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "A74"
   },
   {
     "id": 142,
-    "name": "A140",
+    "name": "Two Tone Floral Open Collar Necklace",
     "slug": "a140",
     "category": "necklaces",
     "subCategory": null,
@@ -10655,14 +10931,71 @@
       "/assets/dummy-data/necklace/A140/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Two Tone Floral Open Collar Necklace",
+        "Product Code": "A140",
+        "Product Type": "Necklace",
+        "Product Style": "Open collar",
+        "Setting Type": "Pavé and prong",
+        "Metal Color": "Rose and White Gold",
+        "Length": "13.5 Inches",
+        "Chain Type": "None",
+        "Clasp Type": "Open collar",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1.68 CT",
+        "Setting": "Pavé / prong / Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Two Tone Floral Open Collar Necklace",
+          "Product Code": "A140",
+          "Product Type": "Necklace",
+          "Product Style": "Open collar",
+          "Setting Type": "Pavé and prong",
+          "Metal Color": "Rose and White Gold",
+          "Length": "13.5 Inches",
+          "Chain Type": "None",
+          "Clasp Type": "Open collar",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 1.68 CT",
+          "Setting": "Pavé / prong / Prong",
+          "Color": "DE",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Two Tone Floral Open Collar Necklace",
+        "Product Code": "A140",
+        "Product Type": "Necklace",
+        "Product Style": "Open collar",
+        "Setting Type": "Pavé and prong",
+        "Metal Color": "Rose and White Gold",
+        "Length": "13.5 Inches",
+        "Chain Type": "None",
+        "Clasp Type": "Open collar",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 1.68 CT",
+        "Setting": "Pavé / prong / Prong",
+        "Color": "DE",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "A140"
   },
   {
     "id": 143,
-    "name": "A149",
+    "name": "Blue Topaz Green Gemstone Floral Halo Bracelet",
     "slug": "a149",
     "category": "necklaces",
     "subCategory": null,
@@ -10688,14 +11021,71 @@
       "/assets/dummy-data/necklace/A149/6.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Blue Topaz Green Gemstone Floral Halo Bracelet",
+        "Product Code": "A149",
+        "Product Type": "Bracelet",
+        "Product Style": "Gemstone link bracelet",
+        "Setting Type": "Prong and pavé",
+        "Metal Color": "White Gold",
+        "Length": "7.3 Inches",
+        "Chain Type": "Motif links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 2.064 CT",
+        "Setting": "Pavé",
+        "Color": "DE, Green",
+        "Clarity": "VVS/VS"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Blue Topaz Green Gemstone Floral Halo Bracelet",
+          "Product Code": "A149",
+          "Product Type": "Bracelet",
+          "Product Style": "Gemstone link bracelet",
+          "Setting Type": "Prong and pavé",
+          "Metal Color": "White Gold",
+          "Length": "7.3 Inches",
+          "Chain Type": "Motif links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "Approx. 2.064 CT",
+          "Setting": "Pavé",
+          "Color": "DE, Green",
+          "Clarity": "VVS/VS"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Blue Topaz Green Gemstone Floral Halo Bracelet",
+        "Product Code": "A149",
+        "Product Type": "Bracelet",
+        "Product Style": "Gemstone link bracelet",
+        "Setting Type": "Prong and pavé",
+        "Metal Color": "White Gold",
+        "Length": "7.3 Inches",
+        "Chain Type": "Motif links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "Approx. 2.064 CT",
+        "Setting": "Pavé",
+        "Color": "DE, Green",
+        "Clarity": "VVS/VS"
+      }
+    },
     "sku": "A149"
   },
   {
     "id": 144,
-    "name": "GNK-03",
+    "name": "White Four Leaf Clover Station Necklace",
     "slug": "gnk-03",
     "category": "necklaces",
     "subCategory": null,
@@ -10718,14 +11108,71 @@
       "/assets/dummy-data/necklace/GNK-03/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "White Four Leaf Clover Station Necklace",
+        "Product Code": "GNK-03",
+        "Product Type": "Necklace",
+        "Product Style": "Station",
+        "Setting Type": "Bezel-style inlay",
+        "Metal Color": "Yellow Gold",
+        "Length": "18 Inches",
+        "Chain Type": "Cable chain",
+        "Clasp Type": "Integrated clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "White Four Leaf Clover Station Necklace",
+          "Product Code": "GNK-03",
+          "Product Type": "Necklace",
+          "Product Style": "Station",
+          "Setting Type": "Bezel-style inlay",
+          "Metal Color": "Yellow Gold",
+          "Length": "18 Inches",
+          "Chain Type": "Cable chain",
+          "Clasp Type": "Integrated clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "White Four Leaf Clover Station Necklace",
+        "Product Code": "GNK-03",
+        "Product Type": "Necklace",
+        "Product Style": "Station",
+        "Setting Type": "Bezel-style inlay",
+        "Metal Color": "Yellow Gold",
+        "Length": "18 Inches",
+        "Chain Type": "Cable chain",
+        "Clasp Type": "Integrated clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-03"
   },
   {
     "id": 145,
-    "name": "GNK-39 62GM",
+    "name": "Polished U Link Gold Chain Necklace",
     "slug": "gnk-39-62gm",
     "category": "necklaces",
     "subCategory": null,
@@ -10747,14 +11194,68 @@
       "/assets/dummy-data/necklace/GNK-39-62GM/2.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Polished U Link Gold Chain Necklace",
+        "Product Code": "GNK-39",
+        "Product Type": "Necklace",
+        "Product Style": "Link chain",
+        "Setting Type": "N/A",
+        "Metal Color": "Yellow Gold",
+        "Length": "18 Inches",
+        "Chain Type": "U-shaped links",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Polished U Link Gold Chain Necklace",
+          "Product Code": "GNK-39",
+          "Product Type": "Necklace",
+          "Product Style": "Link chain",
+          "Setting Type": "N/A",
+          "Metal Color": "Yellow Gold",
+          "Length": "18 Inches",
+          "Chain Type": "U-shaped links",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Polished U Link Gold Chain Necklace",
+        "Product Code": "GNK-39",
+        "Product Type": "Necklace",
+        "Product Style": "Link chain",
+        "Setting Type": "N/A",
+        "Metal Color": "Yellow Gold",
+        "Length": "18 Inches",
+        "Chain Type": "U-shaped links",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-39 62GM"
   },
   {
     "id": 146,
-    "name": "GNK-EM-30",
+    "name": "Emerald Cut Prong Set Tennis Necklace",
     "slug": "gnk-em-30",
     "category": "necklaces",
     "subCategory": null,
@@ -10778,14 +11279,71 @@
       "/assets/dummy-data/necklace/GNK-EM-30/4.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Emerald Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-EM-30",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Emerald Cut Prong Set Tennis Necklace",
+          "Product Code": "GNK-EM-30",
+          "Product Type": "Necklace",
+          "Product Style": "Tennis",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Length": "16 Inches",
+          "Chain Type": "Stone-set links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Emerald Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-EM-30",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-EM-30"
   },
   {
     "id": 147,
-    "name": "GNK-EM-31",
+    "name": "Emerald Cut Bezel Set Tennis Necklace",
     "slug": "gnk-em-31",
     "category": "necklaces",
     "subCategory": null,
@@ -10808,14 +11366,71 @@
       "/assets/dummy-data/necklace/GNK-EM-31/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Emerald Cut Bezel Set Tennis Necklace",
+        "Product Code": "GNK-EM-31",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Emerald Cut Bezel Set Tennis Necklace",
+          "Product Code": "GNK-EM-31",
+          "Product Type": "Necklace",
+          "Product Style": "Tennis",
+          "Setting Type": "Bezel",
+          "Metal Color": "Yellow Gold",
+          "Length": "16 Inches",
+          "Chain Type": "Stone-set links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Emerald Cut Bezel Set Tennis Necklace",
+        "Product Code": "GNK-EM-31",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-EM-31"
   },
   {
     "id": 148,
-    "name": "GNK-OV-32",
+    "name": "Oval Cut Prong Set Tennis Necklace",
     "slug": "gnk-ov-32",
     "category": "necklaces",
     "subCategory": null,
@@ -10838,14 +11453,71 @@
       "/assets/dummy-data/necklace/GNK-OV-32/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Oval Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-OV-32",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "17 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Oval Cut Prong Set Tennis Necklace",
+          "Product Code": "GNK-OV-32",
+          "Product Type": "Necklace",
+          "Product Style": "Tennis",
+          "Setting Type": "Prong",
+          "Metal Color": "White Gold",
+          "Length": "17 Inches",
+          "Chain Type": "Stone-set links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Oval Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-OV-32",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "17 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-OV-32"
   },
   {
     "id": 149,
-    "name": "GNK-OV-35",
+    "name": "Oval Cut Bezel Set Tennis Necklace",
     "slug": "gnk-ov-35",
     "category": "necklaces",
     "subCategory": null,
@@ -10868,14 +11540,71 @@
       "/assets/dummy-data/necklace/GNK-OV-35/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Oval Cut Bezel Set Tennis Necklace",
+        "Product Code": "GNK-OV-35",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Oval Cut Bezel Set Tennis Necklace",
+          "Product Code": "GNK-OV-35",
+          "Product Type": "Necklace",
+          "Product Style": "Tennis",
+          "Setting Type": "Bezel",
+          "Metal Color": "Yellow Gold",
+          "Length": "16 Inches",
+          "Chain Type": "Stone-set links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Oval Cut Bezel Set Tennis Necklace",
+        "Product Code": "GNK-OV-35",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-OV-35"
   },
   {
     "id": 150,
-    "name": "GNK-OV-36",
+    "name": "Oval Cut Prong Set Tennis Necklace",
     "slug": "gnk-ov-36",
     "category": "necklaces",
     "subCategory": null,
@@ -10898,14 +11627,71 @@
       "/assets/dummy-data/necklace/GNK-OV-36/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Oval Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-OV-36",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Oval Cut Prong Set Tennis Necklace",
+          "Product Code": "GNK-OV-36",
+          "Product Type": "Necklace",
+          "Product Style": "Tennis",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Length": "16 Inches",
+          "Chain Type": "Stone-set links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Oval Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-OV-36",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-OV-36"
   },
   {
     "id": 151,
-    "name": "GNK-OV-37",
+    "name": "Oval Cut Prong Set Tennis Necklace",
     "slug": "gnk-ov-37",
     "category": "necklaces",
     "subCategory": null,
@@ -10928,14 +11714,71 @@
       "/assets/dummy-data/necklace/GNK-OV-37/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Oval Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-OV-37",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Oval Cut Prong Set Tennis Necklace",
+          "Product Code": "GNK-OV-37",
+          "Product Type": "Necklace",
+          "Product Style": "Tennis",
+          "Setting Type": "Prong",
+          "Metal Color": "Yellow Gold",
+          "Length": "16 Inches",
+          "Chain Type": "Stone-set links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Oval Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-OV-37",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-OV-37"
   },
   {
     "id": 152,
-    "name": "GNK-OV-38",
+    "name": "Oval Cut Bezel Set Tennis Necklace",
     "slug": "gnk-ov-38",
     "category": "necklaces",
     "subCategory": null,
@@ -10959,14 +11802,71 @@
       "/assets/dummy-data/necklace/GNK-OV-38/4.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Oval Cut Bezel Set Tennis Necklace",
+        "Product Code": "GNK-OV-38",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Oval Cut Bezel Set Tennis Necklace",
+          "Product Code": "GNK-OV-38",
+          "Product Type": "Necklace",
+          "Product Style": "Tennis",
+          "Setting Type": "Bezel",
+          "Metal Color": "Yellow Gold",
+          "Length": "16 Inches",
+          "Chain Type": "Stone-set links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Oval Cut Bezel Set Tennis Necklace",
+        "Product Code": "GNK-OV-38",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Bezel",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-OV-38"
   },
   {
     "id": 153,
-    "name": "GNK-PE-29",
+    "name": "Pear Cut Prong Set Tennis Necklace",
     "slug": "gnk-pe-29",
     "category": "necklaces",
     "subCategory": null,
@@ -10988,14 +11888,68 @@
       "/assets/dummy-data/necklace/GNK-PE-29/2.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Pear Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-PE-29",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links and cable chain",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Pear Cut Prong Set Tennis Necklace",
+          "Product Code": "GNK-PE-29",
+          "Product Type": "Necklace",
+          "Product Style": "Tennis",
+          "Setting Type": "Prong",
+          "Metal Color": "White Gold",
+          "Length": "16 Inches",
+          "Chain Type": "Stone-set links and cable chain",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Pear Cut Prong Set Tennis Necklace",
+        "Product Code": "GNK-PE-29",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Stone-set links and cable chain",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-PE-29"
   },
   {
     "id": 154,
-    "name": "GNK-PE-34",
+    "name": "Graduated Pear Cut Drop Necklace",
     "slug": "gnk-pe-34",
     "category": "necklaces",
     "subCategory": null,
@@ -11017,14 +11971,71 @@
       "/assets/dummy-data/necklace/GNK-PE-34/2.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Graduated Pear Cut Drop Necklace",
+        "Product Code": "GNK-PE-34",
+        "Product Type": "Necklace",
+        "Product Style": "Graduated drop",
+        "Setting Type": "Prong / decorative frame",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Cable chain",
+        "Clasp Type": "Lobster clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Graduated Pear Cut Drop Necklace",
+          "Product Code": "GNK-PE-34",
+          "Product Type": "Necklace",
+          "Product Style": "Graduated drop",
+          "Setting Type": "Prong / decorative frame",
+          "Metal Color": "Yellow Gold",
+          "Length": "16 Inches",
+          "Chain Type": "Cable chain",
+          "Clasp Type": "Lobster clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Graduated Pear Cut Drop Necklace",
+        "Product Code": "GNK-PE-34",
+        "Product Type": "Necklace",
+        "Product Style": "Graduated drop",
+        "Setting Type": "Prong / decorative frame",
+        "Metal Color": "Yellow Gold",
+        "Length": "16 Inches",
+        "Chain Type": "Cable chain",
+        "Clasp Type": "Lobster clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-PE-34"
   },
   {
     "id": 155,
-    "name": "GNK-RD-09",
+    "name": "Round Cut Classic Long Tennis Necklace",
     "slug": "gnk-rd-09",
     "category": "necklaces",
     "subCategory": null,
@@ -11047,97 +12058,67 @@
       "/assets/dummy-data/necklace/GNK-RD-09/3.png"
     ],
     "specifications": {
-      "stone_shape": "Round"
+      "stone_shape": "Round",
+      "productInformation": {
+        "Product Name": "Round Cut Classic Long Tennis Necklace",
+        "Product Code": "GNK-RD-09",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "24 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      },
+      "productDetails": {
+        "productInformation": {
+          "Product Name": "Round Cut Classic Long Tennis Necklace",
+          "Product Code": "GNK-RD-09",
+          "Product Type": "Necklace",
+          "Product Style": "Tennis",
+          "Setting Type": "Prong",
+          "Metal Color": "White Gold",
+          "Length": "24 Inches",
+          "Chain Type": "Stone-set links",
+          "Clasp Type": "Box clasp",
+          "Finish": "High Polish"
+        },
+        "accentStones": {
+          "Total Weight": "0.00 CT",
+          "Setting": "Not Applicable",
+          "Color": "Not Applicable",
+          "Clarity": "Not Applicable"
+        }
+      }
     },
-    "productDetails": null,
+    "productDetails": {
+      "productInformation": {
+        "Product Name": "Round Cut Classic Long Tennis Necklace",
+        "Product Code": "GNK-RD-09",
+        "Product Type": "Necklace",
+        "Product Style": "Tennis",
+        "Setting Type": "Prong",
+        "Metal Color": "White Gold",
+        "Length": "24 Inches",
+        "Chain Type": "Stone-set links",
+        "Clasp Type": "Box clasp",
+        "Finish": "High Polish"
+      },
+      "accentStones": {
+        "Total Weight": "0.00 CT",
+        "Setting": "Not Applicable",
+        "Color": "Not Applicable",
+        "Clarity": "Not Applicable"
+      }
+    },
     "sku": "GNK-RD-09"
-  },
-  {
-    "id": 156,
-    "name": "GNK-RD-27",
-    "slug": "gnk-rd-27",
-    "category": "necklaces",
-    "subCategory": null,
-    "isBestseller": false,
-    "isFeatured": false,
-    "price": 0,
-    "comparePrice": null,
-    "description": "",
-    "shortDescription": "",
-    "material": "",
-    "metal": "",
-    "brand": "Parvati Jewels",
-    "rating": 0,
-    "reviewCount": 0,
-    "size": "",
-    "stock": 21,
-    "image": "/assets/dummy-data/necklace1.webp",
-    "additionalImages": [
-      "/assets/dummy-data/necklace2.webp",
-      "/assets/dummy-data/necklace3.webp"
-    ],
-    "specifications": {
-      "stone_shape": "Round"
-    },
-    "productDetails": null,
-    "sku": "GNK-RD-27"
-  },
-  {
-    "id": 157,
-    "name": "GNK-RD-28",
-    "slug": "gnk-rd-28",
-    "category": "necklaces",
-    "subCategory": null,
-    "isBestseller": false,
-    "isFeatured": false,
-    "price": 0,
-    "comparePrice": null,
-    "description": "",
-    "shortDescription": "",
-    "material": "",
-    "metal": "",
-    "brand": "Parvati Jewels",
-    "rating": 0,
-    "reviewCount": 0,
-    "size": "",
-    "stock": 21,
-    "image": "/assets/dummy-data/necklace/GNK-RD-28/1.png",
-    "additionalImages": [],
-    "specifications": {
-      "stone_shape": "Round"
-    },
-    "productDetails": null,
-    "sku": "GNK-RD-28"
-  },
-  {
-    "id": 158,
-    "name": "GNK-RD-33",
-    "slug": "gnk-rd-33",
-    "category": "necklaces",
-    "subCategory": null,
-    "isBestseller": false,
-    "isFeatured": false,
-    "price": 0,
-    "comparePrice": null,
-    "description": "",
-    "shortDescription": "",
-    "material": "",
-    "metal": "",
-    "brand": "Parvati Jewels",
-    "rating": 0,
-    "reviewCount": 0,
-    "size": "",
-    "stock": 21,
-    "image": "/assets/dummy-data/necklace/GNK-RD-33/1.png",
-    "additionalImages": [
-      "/assets/dummy-data/necklace/GNK-RD-33/2.png",
-      "/assets/dummy-data/necklace/GNK-RD-33/3.png"
-    ],
-    "specifications": {
-      "stone_shape": "Round"
-    },
-    "productDetails": null,
-    "sku": "GNK-RD-33"
   },
   {
     "id": 159,
