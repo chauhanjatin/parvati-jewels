@@ -428,7 +428,7 @@ function Productdetails({ setInquiryState }) {
             {productDetails &&
               (prodInfoEntries.length > 0 || accentEntries.length > 0) && (
                 <>
-                  <div className="pt-4 pb-5 my-1 border-b border-gray-300">
+                  <div className="pt-4 pb-2 my-1">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-12">
                       {[
                         { title: "Product Information:", entries: prodInfoEntries, totalWeightClass: "font-bold text-[#1A1A1A]" },
@@ -440,13 +440,16 @@ function Productdetails({ setInquiryState }) {
                             <h4 className="text-[15px] 2xl:text-[16px] font-bold text-[#1A1A1A] mb-3">
                               {col.title}
                             </h4>
-                            <div className="space-y-2 text-[14px] 2xl:text-[15px]">
+                            <div className="space-y-2.5 text-[14px] 2xl:text-[15px]">
                               {col.entries.map(([key, val]) => {
                                 const isTotalWeight = key
                                   .toLowerCase()
                                   .includes("total weight");
                                 return (
-                                  <div key={key} className="text-[#1A1A1A]">
+                                  <div
+                                    key={key}
+                                    className="text-[#1A1A1A] border-b border-gray-300 pb-2"
+                                  >
                                     <span className="font-medium text-[#1A1A1A]">
                                       {key}:
                                     </span>{" "}
