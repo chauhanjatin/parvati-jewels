@@ -49,7 +49,6 @@ export const CATEGORY_STRUCTURE = {
     subCategories: [
       { slug: 'cross-pendant', name: 'Cross Pendant' },
       { slug: 'halo-pendant', name: 'Halo Pendant' },
-      { slug: 'jesus-pendant', name: 'Jesus Pendant' },
       { slug: 'single-stone-pendant', name: 'Single Stone Pendant' },
       { slug: 'two-stone-pendant', name: 'Two Stone Pendant' },
     ],
@@ -61,7 +60,6 @@ export const CATEGORY_STRUCTURE = {
     subCategories: [
       { slug: 'cross-pendant', name: 'Cross Pendant' },
       { slug: 'halo-pendant', name: 'Halo Pendant' },
-      { slug: 'jesus-pendant', name: 'Jesus Pendant' },
       { slug: 'single-stone-pendant', name: 'Single Stone Pendant' },
       { slug: 'two-stone-pendant', name: 'Two Stone Pendant' },
     ],
