@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 const slides = [
   {
     id: 1,
-    image: "/assets/dummy-data/hero-bg/hero-bg1.png",
+    image: "/assets/dummy-data/hero-bg/hero-bg1.webp",
     titleLine1: "MAKE EVERY",
     titleLine2: "MOMENT SHINE",
     description:
@@ -14,7 +14,7 @@ const slides = [
   },
   {
     id: 2,
-    image: "/assets/dummy-data/hero-bg/hero-bg2.png",
+    image: "/assets/dummy-data/hero-bg/hero-bg2.webp",
     titleLine1: "A SPARK OF",
     titleLine2: "SOMETHING SPECIAL",
     description:
@@ -24,7 +24,7 @@ const slides = [
   },
   {
     id: 3,
-    image: "/assets/dummy-data/hero-bg/hero-bg3.png",
+    image: "/assets/dummy-data/hero-bg/hero-bg3.webp",
     titleLine1: "GRACE THAT",
     titleLine2: "SHINES FOREVER",
     description:
@@ -34,7 +34,7 @@ const slides = [
   },
   {
     id: 4,
-    image: "/assets/dummy-data/hero-bg/hero-bg4.png",
+    image: "/assets/dummy-data/hero-bg/hero-bg4.webp",
     titleLine1: "ELEGANCE IN",
     titleLine2: "EVERY DETAIL",
     description:
