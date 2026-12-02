@@ -104,8 +104,8 @@ function Header({ setInquiryState }) {
             </div>
           </div>
 
-          <Link to="#" className={getNavLinkClass(isCategoryActive(['necklaces', 'necklace']), 'py-4')}>Diamonds </Link>
-          <Link to="#" className={getNavLinkClass(isCategoryActive(['necklaces', 'necklace']), 'py-4')}>Gifts</Link>
+          <Link to="#" className="py-4">Diamonds </Link>
+          <Link to="#" className="py-4">Gifts</Link>
 
         </nav>
 
