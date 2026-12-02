@@ -831,10 +831,11 @@ const PRODUCT_DETAIL_KEY_MAP = new Map([
   ['PRODUCT TYPE', 'Product Type'],
   ['NECKLACE / PRODUCT STYLE', 'Product Style'],
   ['SETTING TYPE', 'Setting Type'],
-  ['METAL COLOR', 'Metal Color'],
+  ['METAL COLOR', 'Metal Colour'],
   ['LENGTH (INCHES)', 'Length'],
   ['CHAIN TYPE', 'Chain Type'],
   ['CLASP TYPE', 'Clasp Type'],
+  ['OTHER DETAILS', 'Dimensions'],
   ['METAL FINISH', 'Finish'],
 ]);
 
@@ -861,7 +862,7 @@ function cleanProductValue(key, rawVal) {
   let v = String(rawVal || '').trim();
   if (!v) return '';
 
-  if (key === 'Metal Color') {
+  if (key === 'Metal Colour') {
     if (v.toLowerCase() === 'yellow gold') return 'Yellow Gold';
     if (v.toLowerCase() === 'white gold') return 'White Gold';
     if (v.toLowerCase() === 'rose and white gold') return 'Rose and White Gold';
@@ -869,13 +870,25 @@ function cleanProductValue(key, rawVal) {
   }
   if (key === 'Length') {
     v = v.replace(/\s*\(estimated\)\s*/i, '').trim();
-    if (/^not specified$/i.test(v)) return 'Not Specified';
-    return /^\d+(\.\d+)?$/.test(v) ? `${v} Inches` : `${v} Inches`;
+    if (/^not specified$/i.test(v)) return '';
+    return `${v} Inches`;
   }
   if (key === 'Clasp Type') {
     v = v.replace(/\s*\(visual estimate\)\s*/i, '').trim();
     if (/^(not shown|not confirmed)$/i.test(v)) return '';
     return v;
+  }
+  if (key === 'Dimensions') {
+    // Strip internal CAD/estimation caveats while keeping factual millimeter/inch dimensions
+    const parts = v
+      .split(';')
+      .map((s) => s.trim())
+      .filter(
+        (s) =>
+          s &&
+          !/unconfirmed|cad lengths differ|silver cad|^\d+\s*mm length$/i.test(s)
+      );
+    return parts.join('; ');
   }
   if (key === 'Finish') {
     v = v.replace(/\s*\(suggested\)\s*/i, '').trim();
@@ -892,40 +905,145 @@ function hasRealImage(product) {
   return fs.existsSync(path.join(PUBLIC_DIR, rel));
 }
 
-function finalizeAccentStones(item) {
-  if (item.accentRows.length > 0) {
-    let totalCt = 0;
-    const settings = new Set();
-    const colors = new Set();
-    const clarities = new Set();
+function formatShapesLabel(rows) {
+  const shapes = [];
+  for (const r of rows) {
+    const s = String(r.shape || '').trim();
+    if (s && !shapes.includes(s)) shapes.push(s);
+  }
+  if (shapes.length === 0) return '';
+  if (shapes.length === 1) return shapes[0];
+  if (shapes.length === 2) return `${shapes[0]} & ${shapes[1]}`;
+  return `${shapes.slice(0, -1).join(', ')} & ${shapes[shapes.length - 1]}`;
+}
 
-    for (const row of item.accentRows) {
-      const wt = Number(row.rowCt);
-      if (!Number.isNaN(wt) && wt > 0) totalCt += wt;
-      if (row.setting && !/not specified/i.test(row.setting)) {
-        settings.add(row.setting);
-      }
-      if (row.color && !/not specified|mixed/i.test(row.color)) {
-        colors.add(row.color.replace(/D–E/g, 'DE'));
-      }
-      if (row.clarity && !/not specified/i.test(row.clarity)) {
-        clarities.add(row.clarity);
+function normalizeSettingTokens(rows) {
+  const tokens = new Set();
+  for (const r of rows) {
+    const raw = String(r.setting || '').trim();
+    if (!raw || /not specified/i.test(raw)) continue;
+    for (const part of raw.split('/')) {
+      const p = part.trim();
+      if (!p) continue;
+      if (p.toLowerCase() === 'prong') tokens.add('Prong');
+      else if (p.toLowerCase() === 'pavé' || p.toLowerCase() === 'pave') tokens.add('Pavé');
+      else tokens.add(p);
+    }
+  }
+  return [...tokens].join(' / ');
+}
+
+function summarizeStoneGroup(rows) {
+  if (rows.length === 0) return null;
+  let totalNum = 0;
+  let rangeText = '';
+  const colors = new Set();
+  const clarities = new Set();
+
+  for (const row of rows) {
+    const rawCt = String(row.rowCt || '').trim();
+    if (rawCt) {
+      const n = Number(rawCt);
+      if (!Number.isNaN(n) && n > 0) {
+        totalNum += n;
+      } else if (/^\d+(\.\d+)?[–-]\d+(\.\d+)?$/.test(rawCt)) {
+        rangeText = rawCt;
       }
     }
+    const c = String(row.color || '').trim();
+    if (c && !/not specified|mixed/i.test(c)) {
+      colors.add(c.replace(/D–E/g, 'DE'));
+    }
+    const cl = String(row.clarity || '').trim();
+    if (cl && !/not specified/i.test(cl)) {
+      clarities.add(cl);
+    }
+  }
 
-    return {
-      'Total Weight': totalCt > 0 ? `Approx. ${Number(totalCt.toFixed(3))} CT` : '0.00 CT',
-      'Setting': settings.size > 0 ? [...settings].join(' / ') : 'Not Applicable',
-      'Color': colors.size > 0 ? [...colors].join(', ') : 'Not Applicable',
-      'Clarity': clarities.size > 0 ? [...clarities].join(', ') : 'Not Applicable',
-    };
+  let totalWeight = '';
+  if (totalNum > 0) {
+    totalWeight = `Approx. ${Number(totalNum.toFixed(3))} CT`;
+  } else if (rangeText) {
+    totalWeight = `Approx. ${rangeText} CT`;
   }
 
   return {
-    'Total Weight': '0.00 CT',
-    'Setting': 'Not Applicable',
-    'Color': 'Not Applicable',
-    'Clarity': 'Not Applicable',
+    shapesLabel: formatShapesLabel(rows),
+    stoneType: String(rows[0].stoneType || '').trim(),
+    totalWeight,
+    setting: normalizeSettingTokens(rows),
+    color: [...colors].join(', '),
+    clarity: [...clarities].join(', '),
+  };
+}
+
+function buildNecklaceDetails(item) {
+  const raw = item.rawInfo;
+  const centerSummary = summarizeStoneGroup(item.centerRows);
+  const accentSummary = summarizeStoneGroup(item.accentRows);
+
+  const purityOrder = ['9KT', '10KT', '14KT', '18KT', 'Platinum'];
+  const purities = purityOrder.filter((p) => item.purities.has(p));
+
+  const info = {};
+  if (raw['Product Name']) info['Product Name'] = raw['Product Name'];
+  if (raw['Product Code']) info['Product Code'] = raw['Product Code'];
+  if (raw['Metal Colour']) info['Metal Colour'] = raw['Metal Colour'];
+  if (purities.length > 0) info['Metal Purity'] = purities.join(' / ');
+
+  if (centerSummary) {
+    let mainStone = centerSummary.shapesLabel;
+    if (/blue topaz/i.test(centerSummary.stoneType)) {
+      mainStone = `Blue Topaz (${centerSummary.shapesLabel})`;
+    } else if (centerSummary.color && !/^DE$/i.test(centerSummary.color)) {
+      mainStone = `${centerSummary.color} ${centerSummary.shapesLabel}`;
+    } else if (/inlay/i.test(centerSummary.stoneType)) {
+      mainStone = `${centerSummary.shapesLabel} Inlay`;
+    } else if (mainStone) {
+      mainStone = `${mainStone} Diamonds`;
+    }
+    info['Main Stone'] = mainStone;
+    if (centerSummary.totalWeight) info['Main Stone Weight'] = centerSummary.totalWeight;
+    if (centerSummary.color) info['Stone Color'] = centerSummary.color;
+    if (centerSummary.clarity) info['Stone Clarity'] = centerSummary.clarity;
+  } else {
+    info['Main Stone'] = 'Not Applicable';
+  }
+
+  if (accentSummary) {
+    const sideShapes = accentSummary.shapesLabel;
+    info['Side Stones'] = /pearl/i.test(item.accentRows.map((r) => r.stoneType).join(' '))
+      ? `${sideShapes} & Pearl`
+      : `${sideShapes} Diamonds`;
+  } else {
+    info['Side Stones'] = 'Not Applicable';
+  }
+
+  if (raw['Setting Type']) info['Setting Type'] = raw['Setting Type'];
+  if (raw['Product Style']) info['Product Style'] = raw['Product Style'];
+  if (raw['Chain Type']) info['Chain Type'] = raw['Chain Type'];
+  if (raw['Length']) info['Length'] = raw['Length'];
+  if (raw['Dimensions']) info['Profile / Dimensions'] = raw['Dimensions'];
+  if (raw['Clasp Type']) info['Clasp Type'] = raw['Clasp Type'];
+  if (raw['Finish']) info['Finish'] = raw['Finish'];
+
+  const accentStones = accentSummary
+    ? {
+        'Total Weight': accentSummary.totalWeight || '0.00 CT',
+        'Setting': accentSummary.setting || 'Not Applicable',
+        'Color': accentSummary.color || 'Not Applicable',
+        'Clarity': accentSummary.clarity || 'Not Applicable',
+      }
+    : {
+        'Total Weight': '0.00 CT',
+        'Setting': 'Not Applicable',
+        'Color': 'Not Applicable',
+        'Clarity': 'Not Applicable',
+      };
+
+  return {
+    productInformation: info,
+    accentStones,
   };
 }
 
@@ -946,20 +1064,23 @@ function parseNecklacesCsv(csv) {
     if (!c1 && cols.slice(1).every((x) => !x)) {
       if (upper0 === 'PRODUCT DETAILS') {
         current = {
-          productInformation: {},
+          rawInfo: {},
+          centerRows: [],
           accentRows: [],
+          purities: new Set(),
         };
         items.push(current);
         activeSection = 'PRODUCT_DETAILS';
+      } else if (upper0 === 'CENTER STONE DETAILS') {
+        activeSection = 'CENTER_STONES';
       } else if (upper0 === 'ACCENT STONE DETAILS') {
         activeSection = 'ACCENT_STONES';
       } else if (
-        upper0 === 'CENTER STONE DETAILS' ||
         upper0.startsWith('METAL WEIGHT') ||
-        upper0.startsWith('FINISHED METAL WEIGHT') ||
-        upper0 === 'PRODUCT DESCRIPTION' ||
-        upper0 === 'NOTES'
+        upper0.startsWith('FINISHED METAL WEIGHT')
       ) {
+        activeSection = 'METAL_WEIGHT';
+      } else if (upper0 === 'PRODUCT DESCRIPTION' || upper0 === 'NOTES') {
         activeSection = 'SKIP';
       }
       continue;
@@ -972,9 +1093,9 @@ function parseNecklacesCsv(csv) {
       if (!outKey) continue;
       const cleaned = cleanProductValue(outKey, c1);
       if (cleaned) {
-        current.productInformation[outKey] = cleaned;
+        current.rawInfo[outKey] = cleaned;
       }
-    } else if (activeSection === 'ACCENT_STONES') {
+    } else if (activeSection === 'CENTER_STONES' || activeSection === 'ACCENT_STONES') {
       if (
         upper0 === 'STONE TYPE' ||
         upper0 === 'STONE DETAILS' ||
@@ -983,22 +1104,27 @@ function parseNecklacesCsv(csv) {
       ) {
         continue;
       }
-      // Stone table row: Stone type,Shape,Size,Qty,SingleCt,TotalRowCt,Setting,Color,Clarity,Basis
       if (cols[1] && cols.length >= 9) {
-        current.accentRows.push({
+        const rowObj = {
+          stoneType: cols[0],
+          shape: cols[1],
           rowCt: cols[5],
           setting: cols[6],
           color: cols[7],
           clarity: cols[8],
-        });
+        };
+        if (activeSection === 'CENTER_STONES') current.centerRows.push(rowObj);
+        else current.accentRows.push(rowObj);
+      }
+    } else if (activeSection === 'METAL_WEIGHT') {
+      if (/^(9KT|10KT|14KT|18KT|PLATINUM)$/i.test(c0)) {
+        const norm = c0.toLowerCase() === 'platinum' ? 'Platinum' : c0.toUpperCase();
+        current.purities.add(norm);
       }
     }
   }
 
-  return items.map((item) => ({
-    productInformation: item.productInformation,
-    accentStones: finalizeAccentStones(item),
-  }));
+  return items.map(buildNecklaceDetails);
 }
 
 async function main() {
