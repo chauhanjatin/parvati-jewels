@@ -1,7 +1,23 @@
-/** Paths under public/products (and public/assets/dummy-data). */
-export function productImageUrl(url) {
+export const IMAGEKIT_ENDPOINT = 'https://ik.imagekit.io/l3pq8stbq';
+const MAIN_FOLDERS = new Set(['ring', 'earring', 'bracelet', 'necklace', 'pendant']);
+
+function appendImageKitTransform(url, { width = 800, quality = 80 } = {}) {
+  if (!url.startsWith(IMAGEKIT_ENDPOINT)) return url;
+  if (/[?&]tr=/.test(url)) return url;
+  const trParts = ['f-auto', `q-${quality}`];
+  if (width) trParts.push(`w-${width}`);
+  const sep = url.includes('?') ? '&' : '?';
+  return `${url}${sep}tr=${trParts.join(',')}`;
+}
+
+/** Paths under ImageKit CDN, public/products (and public/assets/dummy-data). */
+export function productImageUrl(url, options) {
   if (!url) return '';
   let normalized = url.replace(/\\/g, '/').trim();
+
+  if (normalized.startsWith(IMAGEKIT_ENDPOINT)) {
+    return appendImageKitTransform(normalized, options);
+  }
 
   // If path starts with /src/assets/ or src/assets/
   if (normalized.startsWith('/src/assets/')) {
@@ -15,6 +31,16 @@ export function productImageUrl(url) {
     normalized = normalized.replace('../assets/', '/assets/');
   } else if (normalized.startsWith('./assets/')) {
     normalized = normalized.replace('./assets/', '/assets/');
+  }
+
+  // Convert local 5-category asset paths cleanly to ImageKit CDN
+  const ikMatch = normalized.match(/^\/?assets\/dummy-data\/([^/]+)\/(.+)$/i);
+  if (ikMatch && MAIN_FOLDERS.has(ikMatch[1].toLowerCase())) {
+    const subpath = `${ikMatch[1].toLowerCase()}/${ikMatch[2]}`
+      .split('/')
+      .map((seg) => encodeURIComponent(seg))
+      .join('/');
+    return appendImageKitTransform(`${IMAGEKIT_ENDPOINT}/assets/${subpath}`, options);
   }
 
   // Handle public/products

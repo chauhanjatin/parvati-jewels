@@ -233,10 +233,12 @@ function Productdetails({ setInquiryState }) {
               <img
                 src={
                   images[activeIndex]?.imageUrl
-                    ? productImageUrl(images[activeIndex].imageUrl)
+                    ? productImageUrl(images[activeIndex].imageUrl, { width: 1200, quality: 85 })
                     : fallbackDummyImg
                 }
                 alt="Main product view"
+                fetchPriority="high"
+                decoding="async"
                 onError={(e) => {
                   if (e.currentTarget.getAttribute("src") !== fallbackDummyImg) {
                     e.currentTarget.src = fallbackDummyImg;
@@ -284,10 +286,12 @@ function Productdetails({ setInquiryState }) {
                     <img
                       src={
                         item.imageUrl
-                          ? productImageUrl(item.imageUrl)
+                          ? productImageUrl(item.imageUrl, { width: 240, quality: 75 })
                           : fallbackDummyImg
                       }
                       alt={`Thumbnail ${index + 1}`}
+                      loading="lazy"
+                      decoding="async"
                       onError={(e) => {
                         if (
                           e.currentTarget.getAttribute("src") !==

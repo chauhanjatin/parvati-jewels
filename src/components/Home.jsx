@@ -192,7 +192,7 @@ function Home({ setInquiryState }) {
           {/* 6 Cards Grid: 3 cards per line, 2 lines */}
           <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
             {artDecoProducts.slice(0, 6).map((item, index) => {
-              const imgUrl = productImageUrl(item.primaryImage || item.image);
+              const imgUrl = productImageUrl(item.primaryImage || item.image, { width: 600, quality: 80 });
               const displayName =
                 item.productDetails?.productInformation?.["Product Name"] ||
                 item.name ||

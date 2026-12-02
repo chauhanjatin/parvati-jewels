@@ -199,8 +199,10 @@ function Productlist() {
                       </div>
                     )}
                     <img
-                      src={product.primaryImage ? productImageUrl(product.primaryImage) : getDummyFallbackImage(product.category || categorySlug)}
+                      src={product.primaryImage ? productImageUrl(product.primaryImage, { width: 600, quality: 80 }) : getDummyFallbackImage(product.category || categorySlug)}
                       alt={product.name}
+                      loading="lazy"
+                      decoding="async"
                       onError={(e) => {
                         const fallback = getDummyFallbackImage(product.category || categorySlug);
                         if (e.currentTarget.getAttribute('src') !== fallback) {

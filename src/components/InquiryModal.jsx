@@ -441,10 +441,11 @@ const InquiryModal = ({ inquiryState, setInquiryState }) => {
                   <img
                     src={
                       product?.primaryImage || product?.images?.[0]?.imageUrl
-                        ? productImageUrl(product?.primaryImage || product.images[0].imageUrl)
+                        ? productImageUrl(product?.primaryImage || product.images[0].imageUrl, { width: 400, quality: 80 })
                         : getDummyFallbackImage(product?.category?.slug || product?.category)
                     }
                     alt="Product"
+                    decoding="async"
                     onError={(e) => {
                       const fb = getDummyFallbackImage(product?.category?.slug || product?.category);
                       if (e.currentTarget.getAttribute("src") !== fb) {
