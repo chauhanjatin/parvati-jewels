@@ -39,6 +39,20 @@ const KARAT_OPTIONS = [
   { id: "18kt", label: "18KT" },
 ];
 
+function formatDetailValue(val, valueClass) {
+  const text = String(val ?? "");
+  const match = text.match(/^\s*(approx\.?)\s+(.+?)\s*$/i);
+  if (!match) {
+    return <span className={valueClass}>{text}</span>;
+  }
+  const [, approxWord, restValue] = match;
+  return (
+    <span className={valueClass}>
+      {restValue} <span className="italic font-normal">{approxWord}</span>
+    </span>
+  );
+}
+
 function Productdetails({ setInquiryState }) {
   const { slug } = useParams();
   const [activeIndex, setActiveIndex] = useState(0);
@@ -453,15 +467,12 @@ function Productdetails({ setInquiryState }) {
                                     <span className="font-medium text-[#1A1A1A]">
                                       {key}:
                                     </span>{" "}
-                                    <span
-                                      className={
-                                        isTotalWeight
-                                          ? col.totalWeightClass
-                                          : "text-[#555555]"
-                                      }
-                                    >
-                                      {val}
-                                    </span>
+                                    {formatDetailValue(
+                                      val,
+                                      isTotalWeight
+                                        ? col.totalWeightClass
+                                        : "text-[#555555]",
+                                    )}
                                   </div>
                                 );
                               })}
