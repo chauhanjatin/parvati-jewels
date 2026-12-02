@@ -1,8 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
-import weddingMain from "../assets/ring-detail/wedding-main.png";
 import starIcon from "../assets/icons/star.svg";
 import { fetchJson } from "../lib/api";
-import { productImageUrl } from "../lib/productImage";
+import { productImageUrl, getDummyFallbackImage } from "../lib/productImage";
 
 const InquiryModal = ({ inquiryState, setInquiryState }) => {
   const { isOpen, type, product } = inquiryState || {
@@ -441,11 +440,17 @@ const InquiryModal = ({ inquiryState, setInquiryState }) => {
                 <div className="2xl:h-[195px] md:h-[185px] h-[150px] 2xl:w-[195px] md:w-[185px] w-[150px] flex-shrink-0 bg-[#F5F5F5] mx-auto sm:mx-0">
                   <img
                     src={
-                      product?.images?.[0]?.imageUrl
-                        ? productImageUrl(product.images[0].imageUrl)
-                        : weddingMain
+                      product?.primaryImage || product?.images?.[0]?.imageUrl
+                        ? productImageUrl(product?.primaryImage || product.images[0].imageUrl)
+                        : getDummyFallbackImage(product?.category?.slug || product?.category)
                     }
                     alt="Product"
+                    onError={(e) => {
+                      const fb = getDummyFallbackImage(product?.category?.slug || product?.category);
+                      if (e.currentTarget.getAttribute("src") !== fb) {
+                        e.currentTarget.src = fb;
+                      }
+                    }}
                     className="h-full w-full object-cover mix-blend-multiply"
                   />
                 </div>
