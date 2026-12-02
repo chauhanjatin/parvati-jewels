@@ -1,16 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import logo from '../assets/icons/logo.svg'
-import roundDropdown from '../assets/icons/round-dropdown.svg'
-import princessDropdown from '../assets/icons/princess-dropdown.svg'
-import emeraldDropdown from '../assets/icons/emerald-dropdown.svg'
-import asscherDropdown from '../assets/icons/asscher-dropdown.svg'
-import cushionDropdown from '../assets/icons/cushion-dropdown.svg'
-import marquiseDropdown from '../assets/icons/marquise-dropdown.svg'
-import radiantDropdown from '../assets/icons/radiant-dropdown.svg'
-import ovalDropdown from '../assets/icons/oval-dropdown.svg'
-import pearDropdown from '../assets/icons/pear-dropdown.svg'
-import heartDropdown from '../assets/icons/heart-dropdown.svg'
 
 function Header({ setInquiryState }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -18,7 +8,6 @@ function Header({ setInquiryState }) {
   const [searchParams] = useSearchParams();
   const pathname = location.pathname.toLowerCase();
   const currentSubCategory = searchParams.get('subCategory') || '';
-  const currentShape = searchParams.get('shape') || '';
   const stateCategory = location.state?.category?.toLowerCase();
 
   const isCategoryActive = (slugs) => {
@@ -28,14 +17,6 @@ function Header({ setInquiryState }) {
       pathname.startsWith(`/category/${slug}/`) ||
       (pathname.startsWith('/products/') && stateCategory && list.includes(stateCategory))
     );
-  };
-
-  const isDiamondsActive = () => {
-    return pathname === '/diamonds' || pathname.startsWith('/diamonds') || pathname === '/category/diamonds';
-  };
-
-  const isGiftsActive = () => {
-    return pathname === '/category/gifts' || pathname.startsWith('/category/gifts') || pathname === '/gifts';
   };
 
   const getNavLinkClass = (isActive, extraClasses = '') =>
@@ -123,59 +104,9 @@ function Header({ setInquiryState }) {
             </div>
           </div>
 
-          {/* Diamonds Dropdown */}
-          <div className="relative group h-full flex items-center">
-            <Link to="/diamonds" className={getNavLinkClass(isDiamondsActive(), 'py-4')}>Diamonds</Link>
+          <Link to="#" className={getNavLinkClass(isCategoryActive(['necklaces', 'necklace']), 'py-4')}>Diamonds </Link>
+          <Link to="#" className={getNavLinkClass(isCategoryActive(['necklaces', 'necklace']), 'py-4')}>Gifts</Link>
 
-            <div className="absolute top-[100%] pt-2 left-1/2 -translate-x-1/2 w-[420px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 pointer-events-none group-hover:pointer-events-auto z-50">
-              <div className="bg-white shadow-[0_10px_40px_rgba(0,0,0,0.08)]">
-                <div className="grid grid-cols-2 gap-x-7 gap-y-6 p-5">
-                  <Link to="/diamonds?shape=Round" className="flex items-center gap-4 group/item">
-                    <img src={roundDropdown} alt="Round" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'round' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Round</span>
-                  </Link>
-                  <Link to="/diamonds?shape=Marquise" className="flex items-center gap-4 group/item">
-                    <img src={marquiseDropdown} alt="Marquise" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'marquise' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Marquise</span>
-                  </Link>
-                  <Link to="/diamonds?shape=Princess" className="flex items-center gap-4 group/item">
-                    <img src={princessDropdown} alt="Princess" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'princess' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Princess</span>
-                  </Link>
-                  <Link to="/diamonds?shape=Radiant" className="flex items-center gap-4 group/item">
-                    <img src={radiantDropdown} alt="Radiant" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'radiant' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Radiant</span>
-                  </Link>
-                  <Link to="/diamonds?shape=Emerald" className="flex items-center gap-4 group/item">
-                    <img src={emeraldDropdown} alt="Emerald" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'emerald' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Emerald</span>
-                  </Link>
-                  <Link to="/diamonds?shape=Oval" className="flex items-center gap-4 group/item">
-                    <img src={ovalDropdown} alt="Oval" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'oval' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Oval</span>
-                  </Link>
-                  <Link to="/diamonds?shape=Asscher" className="flex items-center gap-4 group/item">
-                    <img src={asscherDropdown} alt="Asscher" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'asscher' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Asscher</span>
-                  </Link>
-                  <Link to="/diamonds?shape=Pear" className="flex items-center gap-4 group/item">
-                    <img src={pearDropdown} alt="Pear" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'pear' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Pear</span>
-                  </Link>
-                  <Link to="/diamonds?shape=Cushion" className="flex items-center gap-4 group/item">
-                    <img src={cushionDropdown} alt="Cushion" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'cushion' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Cushion</span>
-                  </Link>
-                  <Link to="/diamonds?shape=Heart" className="flex items-center gap-4 group/item">
-                    <img src={heartDropdown} alt="Heart" className="" />
-                    <span className={`text-[14px] transition-colors ${isDiamondsActive() && currentShape.toLowerCase() === 'heart' ? 'text-[#12798C] font-semibold' : 'text-[#1A1A1A] group-hover/item:text-[#12798C]'}`}>Heart</span>
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <Link to="/category/gifts" className={getNavLinkClass(isGiftsActive(), 'py-4')}>Gifts</Link>
         </nav>
 
         <div className="hidden lg:flex items-center space-x-4">
@@ -228,8 +159,6 @@ function Header({ setInquiryState }) {
           <Link to="/category/bracelets" onClick={() => setIsMenuOpen(false)} className={getNavLinkClass(isCategoryActive(['bracelets', 'bracelet']))}>Bracelets</Link>
           <Link to="/category/necklaces" onClick={() => setIsMenuOpen(false)} className={getNavLinkClass(isCategoryActive(['necklaces', 'necklace']))}>Necklaces</Link>
           <Link to="/category/pendants" onClick={() => setIsMenuOpen(false)} className={getNavLinkClass(isCategoryActive(['pendants', 'pendant']))}>Pendants</Link>
-          <Link to="/diamonds" onClick={() => setIsMenuOpen(false)} className={getNavLinkClass(isDiamondsActive())}>Diamonds</Link>
-          <Link to="/category/gifts" onClick={() => setIsMenuOpen(false)} className={getNavLinkClass(isGiftsActive())}>Gifts</Link>
           <div className="flex flex-col space-y-3 pt-4 border-t border-gray-100">
             <Link
               to="/contact"

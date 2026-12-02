@@ -345,7 +345,7 @@ function Productdetails({ setInquiryState }) {
             {/* Metal Selection Section */}
             <div className="mb-4 p-3.5 sm:p-4 bg-[#FBFBFB] border border-gray-200/80 rounded-lg">
               <div className="flex items-center gap-2 mb-3">
-                <span className="text-[12px] 2xl:text-[14px] font-semibold text-[#1A1A1A] uppercase tracking-wider">
+                <span className="text-[12px] 2xl:text-[14px] font-semibold text-gray-400 uppercase tracking-wider">
                   Metal:
                 </span>
               </div>
@@ -418,15 +418,9 @@ function Productdetails({ setInquiryState }) {
             <button
               type="button"
               onClick={openProductInquiry}
-              className="w-full inline-flex items-center justify-center gap-2.5 bg-white border border-gray-300 hover:border-[#12798C] text-[#12798C] px-5 py-2.5 sm:py-3 rounded-md text-[14px] sm:text-[15px] 2xl:text-[16px] font-semibold tracking-wide transition-colors duration-200 mb-3.5 cursor-pointer"
+              className="w-full inline-flex items-center justify-center gap-2.5 bg-[#12798c33] border-0  hover:border-[#12798C] text-[#12798C] px-5 py-2.5 sm:py-3 rounded-md text-[14px] sm:text-[15px] 2xl:text-[16px] font-semibold tracking-wide transition-colors duration-200 mb-3.5 cursor-pointer"
             >
-              <span
-                className="w-3.5 h-3.5 rounded-full border shrink-0"
-                style={{
-                  backgroundColor: activeMetalOption?.color || "#E2E6E9",
-                  borderColor: activeMetalOption?.border || "#CBD5E1",
-                }}
-              />
+             
               <span>{selectedMetalLabel}</span>
             </button>
 
@@ -462,7 +456,7 @@ function Productdetails({ setInquiryState }) {
                                 return (
                                   <div
                                     key={key}
-                                    className="text-[#1A1A1A] border-b border-gray-300 pb-2"
+                                    className="text-[#1A1A1A] border-b border-gray-200 pb-2"
                                   >
                                     <span className="font-medium text-[#1A1A1A]">
                                       {key}:

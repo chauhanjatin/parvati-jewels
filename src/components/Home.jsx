@@ -278,20 +278,17 @@ function Home({ setInquiryState }) {
                 delay={100}
                 className="w-1/2 md:w-1/3 lg:w-auto"
               >
-                <Link
-                  to={`/diamonds?shape=${diamond.name}`}
-                  className="group flex flex-col items-center gap-5 xl:gap-6 cursor-pointer relative transition-transform duration-300 ease-out hover:-translate-y-2 hover:scale-110 hover:z-10"
-                >
+                <div className="flex flex-col items-center gap-5 xl:gap-6 relative">
                   <img
                     src={diamond.icon}
                     alt={diamond.name}
-                    className="drop-shadow-sm transition-all duration-300 group-hover:drop-shadow-md"
+                    className="drop-shadow-sm"
                   />
 
-                  <p className="text-[#1A1A1A] text-[15px] xl:text-[20px] transition-colors duration-300 group-hover:text-[#0C758C]">
+                  <p className="text-[#1A1A1A] text-[15px] xl:text-[20px]">
                     {diamond.name}
                   </p>
-                </Link>
+                </div>
               </ScrollReveal>
             ))}
           </div>
@@ -348,18 +345,15 @@ function Home({ setInquiryState }) {
               </div>
 
               <ScrollReveal animation="fade-up" delay={250}>
-                <Link to="/diamonds">
-                  <div className="bg-[#e0dbd6]  relative overflow-hidden flex justify-end 3xl:w-[500px] xl:w-[490px] 2xl:w-[536px] group">
-                    <img
-                      src={diamondsImg}
-                      alt=""
-                      className="group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <span className="text-[13px] 2xl:text-[16px] font-medium text-center text-gray-700 z-10 absolute xl:bottom-2 bottom-1 xl:left-56 left-32">
-                      Diamond's
-                    </span>
-                  </div>
-                </Link>
+                <div className="bg-[#e0dbd6] relative overflow-hidden flex justify-end 3xl:w-[500px] xl:w-[490px] 2xl:w-[536px]">
+                  <img
+                    src={diamondsImg}
+                    alt=""
+                  />
+                  <span className="text-[13px] 2xl:text-[16px] font-medium text-center text-gray-700 z-10 absolute xl:bottom-2 bottom-1 xl:left-56 left-32">
+                    Diamond's
+                  </span>
+                </div>
               </ScrollReveal>
             </div>
 
@@ -406,18 +400,15 @@ function Home({ setInquiryState }) {
 
               <div className="flex flex-row 3xl:gap-[20px] 2xl:gap-[30px] gap-[20px]">
                 <ScrollReveal animation="zoom-in" delay={400}>
-                  <Link to="/">
-                    <div className="bg-[#e5decc]  relative overflow-hidden flex justify-end 3xl:w-[242px] xl:w-[240px] 2xl:w-[255px] group">
-                      <img
-                        src={gifts}
-                        alt=""
-                        className="group-hover:scale-105 transition-transform duration-500"
-                      />
-                      <span className="text-[13px] 2xl:text-[16px] font-medium text-center text-gray-700 z-10 absolute xl:bottom-2 bottom-1 xl:right-27 right-8">
-                        Gifts
-                      </span>
-                    </div>
-                  </Link>
+                  <div className="bg-[#e5decc] relative overflow-hidden flex justify-end 3xl:w-[242px] xl:w-[240px] 2xl:w-[255px]">
+                    <img
+                      src={gifts}
+                      alt=""
+                    />
+                    <span className="text-[13px] 2xl:text-[16px] font-medium text-center text-gray-700 z-10 absolute xl:bottom-2 bottom-1 xl:right-27 right-8">
+                      Gifts
+                    </span>
+                  </div>
                 </ScrollReveal>
 
                 <ScrollReveal animation="zoom-in" delay={500}>
