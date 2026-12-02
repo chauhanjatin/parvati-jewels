@@ -160,6 +160,23 @@ function Productdetails({ setInquiryState }) {
   const currentCategory = parentCategory || product.category;
   const currentSubCategory = parentCategory ? product.category : null;
 
+  const activeMetalOption = METAL_OPTIONS.find((m) => m.id === selectedColor);
+  const selectedMetalLabel =
+    selectedColor === "pt950"
+      ? "Platinum (pt950)"
+      : `${selectedKarat.toUpperCase()} ${activeMetalOption?.name || "White Gold"}`;
+
+  const openProductInquiry = () => {
+    setInquiryState({
+      isOpen: true,
+      type: "product",
+      product: {
+        ...product,
+        selectedMetal: selectedMetalLabel,
+      },
+    });
+  };
+
   return (
     <div>
       {/* Hero Section */}
@@ -312,18 +329,10 @@ function Productdetails({ setInquiryState }) {
             )}
 
             {/* Metal Selection Section */}
-            <div className="mb-6 p-3.5 sm:p-4 bg-[#FBFBFB] border border-gray-200/80 rounded-lg">
+            <div className="mb-4 p-3.5 sm:p-4 bg-[#FBFBFB] border border-gray-200/80 rounded-lg">
               <div className="flex items-center gap-2 mb-3">
                 <span className="text-[12px] 2xl:text-[14px] font-medium text-gray-500 uppercase tracking-wider">
                   Metal:
-                </span>
-                <span className="text-[13px] sm:text-[14px] 2xl:text-[16px] font-semibold text-[#12798C]">
-                  {selectedColor === "pt950"
-                    ? "Platinum (pt950)"
-                    : `${selectedKarat.toUpperCase()} ${
-                        METAL_OPTIONS.find((m) => m.id === selectedColor)
-                          ?.name || "White Gold"
-                      }`}
                 </span>
               </div>
 
@@ -391,25 +400,26 @@ function Productdetails({ setInquiryState }) {
               )}
             </div>
 
+            {/* Selected Metal Normal Button above Inquiry */}
+            <button
+              type="button"
+              onClick={openProductInquiry}
+              className="w-full inline-flex items-center justify-center gap-2.5 bg-white border border-gray-300 hover:border-[#12798C] text-[#12798C] px-5 py-2.5 sm:py-3 rounded-md text-[14px] sm:text-[15px] 2xl:text-[16px] font-semibold tracking-wide transition-colors duration-200 mb-3.5 cursor-pointer"
+            >
+              <span
+                className="w-3.5 h-3.5 rounded-full border shrink-0"
+                style={{
+                  backgroundColor: activeMetalOption?.color || "#E2E6E9",
+                  borderColor: activeMetalOption?.border || "#CBD5E1",
+                }}
+              />
+              <span>{selectedMetalLabel}</span>
+            </button>
+
             {/* Inquiry Button */}
             <button
-              onClick={() =>
-                setInquiryState({
-                  isOpen: true,
-                  type: "product",
-                  product: {
-                    ...product,
-                    selectedMetal:
-                      selectedColor === "pt950"
-                        ? "Platinum (pt950)"
-                        : `${selectedKarat.toUpperCase()} ${
-                            METAL_OPTIONS.find((m) => m.id === selectedColor)
-                              ?.name || "White Gold"
-                          }`,
-                  },
-                })
-              }
-              className="btn-luxury w-full bg-[#1A1A1A] text-white py-3.5 xl:py-4 text-[16px] 2xl:text-[20px] font-medium hover:bg-[#12798C] 2xl:mb-8 xl:mb-6 mb-6 cursor-pointer tracking-wider uppercase mt-5"
+              onClick={openProductInquiry}
+              className="btn-luxury w-full bg-[#1A1A1A] text-white py-3.5 xl:py-4 text-[16px] 2xl:text-[20px] font-medium hover:bg-[#12798C] 2xl:mb-8 xl:mb-6 mb-6 cursor-pointer tracking-wider uppercase"
             >
               Inquiry
             </button>
